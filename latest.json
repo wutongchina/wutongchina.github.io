@@ -1,46 +1,98 @@
 {
   "issue": {
     "date": "2026 年 12 月 1 日 · 星期二",
-    "span": "覆盖 11 月 29–30 日公开报道",
-    "updated": "上线首期"
+    "span": "覆盖截至 12 月 1 日早间的近 24 小时公开报道（北京时间）",
+    "updated": "北京时间 07:43 更新"
   },
   "news": [
     {
-      "t": "Anthropic 给前沿模型参与下一代研发设 14 天等待期",
-      "f": "路透社 11 月 30 日报道，Anthropic 将在把新的前沿模型用于提升后续模型能力之前，设置 14 天等待期。公司也把下一代模型的预训练至少推迟六周，以加强安全措施。",
-      "k": "等待期把安全审查放进了内部研发日程。接下来值得关注的是，等待期结束后由谁评估、什么情形会触发延期。",
+      "t": "AWS Quick 推出文档、表格和演示工具，支持 AI 智能体协作编辑",
+      "f": "亚马逊 11 月 30 日宣布推出 Quick Docs、Quick Sheets 和 Quick Slides。按 AWS 的介绍，智能体可在文件内发表评论、留下可审阅的修订，并连接企业数据源更新表格或文档里的数据。",
+      "k": "值得关注的是，企业能否按员工权限限制智能体读取和修改数据，以及能否查清某项内容由谁、依据什么信息改动。",
+      "fs": [
+        [
+          "亚马逊官方",
+          "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Anthropic 推迟下一代模型预训练，为前沿模型参与研发设置等待期",
+      "f": "据路透社 11 月 30 日报道，Anthropic 首席执行官达里奥·阿莫代伊表示，公司将下一代模型的预训练从 11 月推迟至次年 1 月，至少延后六周，以加强安全措施。公司还将要求新的前沿模型等待 14 天，才可用于提高后续模型的能力。",
+      "k": "这两个安排分别约束训练启动和模型参与内部研发。后续可观察公司会公布哪些评估标准，以及何时会延长等待期。",
       "fs": [
         [
           "路透社",
-          "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+          "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "腾讯上线四端语音助手 Chatterfly",
+      "f": "据 IT 之家和新浪科技 11 月 30 日报道，腾讯发布 AI 语音助手 Chatterfly，首批提供 Windows、macOS、Android 和 iOS 版本。它可以把语音转成文字，也提供翻译、内容整理和语音指令等功能。",
+      "k": "减少说完之后手动整理的时间，是这类工具的实际价值。日常体验可以用店名、人名、中英混说和嘈杂环境下的口述来检验。",
+      "fs": [
+        [
+          "IT之家",
+          "https://www.ithome.com/1/034/342.htm",
+          0
         ],
         [
-          "金融时报",
-          "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73"
+          "新浪科技",
+          "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzm3301075.shtml",
+          0
         ]
-      ]
+      ],
+      "ks": [],
+      "p": 0
     },
     {
-      "t": "英伟达计划增设合规高管职位，加强先进芯片出口管控",
-      "f": "The Verge 11 月 30 日报道，英伟达宣布增设首席合规官、首席安全官等岗位，并计划要求美国以外的部分云服务客户使用 Fleet Intelligence，追踪所购芯片的去向。",
-      "k": "新增岗位表明合规责任正在往公司高层集中。工具能否有效追踪芯片，还要看覆盖范围，以及发现异常后公司如何处理。",
+      "t": "英伟达与合作伙伴计划在以色列分批部署逾 20 万块 GPU",
+      "f": "英伟达 11 月 30 日宣布，Crusoe、Highrise AI、Nebius 和 SDS AI 将在以色列建设 AI 数据中心，计划部署超过 20 万块英伟达 GPU，包含 Blackwell 和 Rubin 平台。项目预计分批上线，持续至 2030 年。",
+      "k": "这是多年建设计划。判断当地新增算力供给，应重点看各批次何时通电、投入运营，以及正式对客户开放的规模。",
       "fs": [
         [
-          "The Verge",
-          "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+          "英伟达官方",
+          "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          1
         ]
-      ]
+      ],
+      "ks": [],
+      "p": 0
     },
     {
-      "t": "AI 编程平台 Rocket 通知用户将在 12 月 31 日关闭",
-      "f": "据 TechCrunch 11 月 29 日报道，Rocket 已通过邮件通知用户，服务将在 12 月 31 日关闭，并提醒用户提前下载代码和数据。平台也已停止接受新订购。",
-      "k": "使用托管式 AI 编程平台时，定期导出代码只是第一步。还应确认构建和部署能脱离原平台运行，尤其是依赖平台托管数据库的项目。",
+      "t": "OpenAI 请求德里高等法院限制印度版权法对境外模型训练的适用",
+      "f": "据路透社 11 月 30 日报道，OpenAI 在 11 月 21 日提交的文件中，就印度通讯社 ANI 提起的诉讼提出异议。OpenAI 主张印度版权法不应覆盖其在境外服务器完成的训练。ANI 则认为内容取自其印度网站，印度法应适用。",
+      "k": "这个案件值得关注的是法院会把哪些环节视为与印度有关，例如获取内容和训练模型分别在哪里发生。双方主张仍有待裁判。",
       "fs": [
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+          "路透社",
+          "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+          0
         ]
-      ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Reflection AI 开放 Beam 相关安全评估，并提出开放权重模型标准建议",
+      "f": "Reflection AI 11 月 30 日宣布开源 Iris Safety Evaluations 评估基准，并发布两项安全防护工具。公司同日提出政策建议，希望美国国家标准与技术研究院为开放权重模型制定自愿性安全标准。",
+      "k": "公开评估便于第三方复测和比较。部署方还需要用自己的真实业务场景验证覆盖范围，尤其是长对话和多步骤任务。",
+      "fs": [
+        [
+          "Reflection AI 官方",
+          "https://reflection.ai/blog/iris-safety-release",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
     }
   ]
 }
