@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 与科技日报</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#002FA7;--hair:#e3e5ea}*{box-sizing:border-box}body{margin:0;background:white;color:#111;font:17px/1.8 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:1120px;margin:auto;padding:0 max(5vw,18px) 56px}header{text-align:center;padding:32px 0 14px}h1,h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif}h1{font-size:clamp(28px,5vw,44px);font-weight:900;line-height:1.1;margin:0}#date{margin:8px 0 0;font-size:14px;color:#62666f}hr{border:0;border-top:3px solid;border-bottom:1px solid;height:6px;margin:0 0 8px}article{padding:30px 0;border-bottom:1px solid var(--hair)}h2{font-size:clamp(20px,2.6vw,24px);line-height:1.45;margin:0 0 14px;text-wrap:balance}.n,b,.flag{color:var(--blue)}.n{margin-right:10px}.flag{display:inline-block;white-space:nowrap;margin-left:10px;padding:0 8px;border:1px solid;font:700 13px/1.6 "Noto Sans SC",sans-serif;vertical-align:3px}article p{margin:0 0 10px}.take{padding:10px 14px;background:#f3f5fa;margin:0}.chip{display:inline-block;margin-left:6px;padding:1px 10px;border:1px solid var(--hair);border-radius:999px;background:#f2f3f6;color:#62666f;font-size:13px;line-height:1.6;text-decoration:none}.primary{background:var(--blue);border-color:var(--blue);color:white}a:focus-visible,a:hover{outline:2px solid var(--blue);outline-offset:2px}footer{color:#62666f;font-size:13px;padding-top:22px}@media(max-width:480px){article{padding:24px 0}article p{font-size:16px}}
+</style></head><body><div class="wrap"><header><h1>AI 与科技日报</h1><p id="date">2026 年 12 月 1 日 · 星期二 · 上线首期</p></header><hr><main id="list">
+<article><h2><span class="n">1.</span>Anthropic 给前沿模型参与下一代研发设 14 天等待期</h2><p><b>事实：</b>路透社 11 月 30 日报道，Anthropic 将在把新的前沿模型用于提升后续模型能力之前设置 14 天等待期，并将下一代模型的预训练至少推迟六周，以加强安全措施。<a class="chip" href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/" target="_blank" rel="noopener noreferrer">路透社</a></p><p class="take"><b>解读：</b>等待期把安全审查放进了内部研发日程。接下来值得关注的是谁负责评估，以及什么条件会触发延期。</p></article>
+<article><h2><span class="n">2.</span>英伟达计划增设合规高管职位，加强先进芯片出口管控</h2><p><b>事实：</b>The Verge 11 月 30 日报道，英伟达宣布增设首席合规官、首席安全官等岗位，并计划要求美国以外的部分云服务客户使用 Fleet Intelligence，追踪所购芯片的去向。<a class="chip" href="https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance" target="_blank" rel="noopener noreferrer">The Verge</a></p><p class="take"><b>解读：</b>合规责任正在向高层集中。实际效果要看工具的覆盖范围，以及发现异常后公司如何处理。</p></article>
+<article><h2><span class="n">3.</span>AI 编程平台 Rocket 通知用户将在 12 月 31 日关闭</h2><p><b>事实：</b>据 TechCrunch 11 月 29 日报道，Rocket 已通过邮件通知用户，服务将在 12 月 31 日关闭，并提醒用户提前下载代码和数据。平台也已停止接受新订购。<a class="chip" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer">TechCrunch</a></p><p class="take"><b>解读：</b>使用托管式 AI 编程平台时，除了导出代码，也要确认构建、部署和数据库能否迁移。</p></article>
+</main><footer>蓝色来源标签为官方或一手资料，灰色为媒体报道。「待确认」表示相关信息仍需核实。</footer></div>
+<script>
+const make=(tag,text='',cls='')=>{const el=document.createElement(tag);el.textContent=text;el.className=cls;return el};
+function row(label,text,links=[],cls=''){
+  const p=make('p','',cls);p.append(make('b',label+'：'),text);
+  for(const [name,href,primary] of links){
+    const url=new URL(href);if(url.protocol!=='https:'||url.username||url.password)continue;
+    const a=make('a',name,primary?'chip primary':'chip');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';p.append(a);
+  }
+  return p;
+}
+async function update(){
+  const response=await fetch('./latest.json',{cache:'no-cache'});
+  if(!response.ok)return;
+  const {issue,news}=await response.json();
+  if(typeof issue?.date!=='string'||!issue.date.trim()||!Array.isArray(news)||news.length<1||news.length>10)return;
+  const articles=news.map(({t,f,k,fs,ks,p},i)=>{
+    if(![t,f,k].every(v=>typeof v==='string'&&v.trim()))throw new Error('Invalid issue');
+    const article=make('article'),h=make('h2');
+    h.append(make('span',(i+1)+'.','n'),t);if(p)h.append(make('span','待确认','flag'));
+    article.append(h,row('事实',f,fs),row('解读',k,ks,'take'));return article;
+  });
+  document.getElementById('list').replaceChildren(...articles);
+  document.getElementById('date').textContent=[issue.date,issue.span,issue.updated].filter(Boolean).join(' · ');
+}
+update().catch(()=>{});
+</script></body></html>
