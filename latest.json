@@ -1,18 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 1 日 · 星期二",
-    "span": "覆盖截至 12 月 1 日早间的近 24 小时公开报道（北京时间）",
-    "updated": "北京时间 07:43 更新"
+    "date": "2026 年 12 月 2 日 · 星期三",
+    "span": "覆盖 12 月 1 日早间至 12 月 2 日早间公开报道（北京时间）",
+    "updated": "北京时间 07:35 更新"
   },
   "news": [
     {
-      "t": "AWS Quick 推出文档、表格和演示工具，支持 AI 智能体协作编辑",
-      "f": "亚马逊 11 月 30 日宣布推出 Quick Docs、Quick Sheets 和 Quick Slides。按 AWS 的介绍，智能体可在文件内发表评论、留下可审阅的修订，并连接企业数据源更新表格或文档里的数据。",
-      "k": "值得关注的是，企业能否按员工权限限制智能体读取和修改数据，以及能否查清某项内容由谁、依据什么信息改动。",
+      "t": "亚马逊推出开放权重模型 Ergo 和推理芯片方案 Trainium3SR",
+      "f": "亚马逊 12 月 1 日公布 Ergo，面向软件开发和智能体任务。官方称该混合专家模型共有 1.1 万亿参数，每个词元激活约 550 亿参数。搭配 Trainium3SR 的特定配置下，官方测得最高每秒输出 2,200 个词元。该加速模式处于有限预览。",
+      "k": "开发者比较推理速度时，还要看首个词元等待时间、任务成功率和实际价格。官方的峰值速度只对应公布的配置。",
       "fs": [
         [
-          "亚马逊官方",
-          "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "亚马逊·Ergo",
+          "https://www.aboutamazon.com/amazon-ergo",
+          1
+        ],
+        [
+          "亚马逊·Trainium3SR",
+          "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
           1
         ]
       ],
@@ -20,13 +25,23 @@
       "p": 0
     },
     {
-      "t": "Anthropic 推迟下一代模型预训练，为前沿模型参与研发设置等待期",
-      "f": "据路透社 11 月 30 日报道，Anthropic 首席执行官达里奥·阿莫代伊表示，公司将下一代模型的预训练从 11 月推迟至次年 1 月，至少延后六周，以加强安全措施。公司还将要求新的前沿模型等待 14 天，才可用于提高后续模型的能力。",
-      "k": "这两个安排分别约束训练启动和模型参与内部研发。后续可观察公司会公布哪些评估标准，以及何时会延长等待期。",
+      "t": "Meta 的 Muse Charm 开售，美国官网标价 299 美元",
+      "f": "Meta 美国官网列出 Muse Charm 的 299 美元售价，并提供通过 Muse 购买的入口。The Verge 12 月 1 日报道，设备兼容 iPhone 和 Android，随附 12 个月 Verizon 5G 服务。Meta 的设置指南写明，初次设置需通过 Meta AI 应用配对，再到 Muse 应用完成智能体设置。",
+      "k": "这款硬件让用户可以按键直接调用 Muse。它能否比手机应用更方便，取决于离开手机时的联网表现，以及日程、记录等任务在实际使用中能省多少步骤。",
       "fs": [
         [
-          "路透社",
-          "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+          "Meta 产品页",
+          "https://www.meta.com/muse-charm/",
+          1
+        ],
+        [
+          "Meta 设置指南",
+          "https://www.meta.com/help/muse-charm/1400878372121018/",
+          1
+        ],
+        [
+          "The Verge",
+          "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
           0
         ]
       ],
@@ -34,18 +49,37 @@
       "p": 0
     },
     {
-      "t": "腾讯上线四端语音助手 Chatterfly",
-      "f": "据 IT 之家和新浪科技 11 月 30 日报道，腾讯发布 AI 语音助手 Chatterfly，首批提供 Windows、macOS、Android 和 iOS 版本。它可以把语音转成文字，也提供翻译、内容整理和语音指令等功能。",
-      "k": "减少说完之后手动整理的时间，是这类工具的实际价值。日常体验可以用店名、人名、中英混说和嘈杂环境下的口述来检验。",
+      "t": "OpenAI 扩大与 AWS 合作，Bedrock 托管智能体进入公开预览",
+      "f": "OpenAI 12 月 1 日宣布扩大与 AWS 的合作，并表示 Amazon Bedrock Managed Agents for OpenAI 已进入公开预览，面向需要在长任务中延续上下文的团队。AWS 同日还宣布，AgentCore 正预览按智能体和会话查看成本估算的功能。",
+      "k": "企业可以把两个问题放在一起测试：智能体能否持续完成长任务，以及每次成功任务究竟花了多少钱。成本预览有助于发现异常开销，估算值仍需与实际账单核对。",
       "fs": [
         [
-          "IT之家",
-          "https://www.ithome.com/1/034/342.htm",
+          "OpenAI 官方",
+          "https://openai.com/index/openai-aws-reinvent-2026/",
+          1
+        ],
+        [
+          "AWS 官方",
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "黄仁勋赴美众议院闭门作证，芯片出口合规受到追问",
+      "f": "路透社 12 月 1 日刊出了黄仁勋在众议院闭门作证前准备的陈述。同日，路透社根据查阅的文件报道，Megaspeed 记录了约 133 亿美元的英伟达 AI 硬件相关合同。路透社指出，这些文件未显示硬件运抵中国，也未说明最终用户是谁。",
+      "k": "合约规模、设备实际交付和算力最终由谁使用，是三个需要分别查证的问题。后续可关注国会是否公开访谈记录，以及监管调查有无新增证据。",
+      "fs": [
+        [
+          "路透社·陈述稿",
+          "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
           0
         ],
         [
-          "新浪科技",
-          "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzm3301075.shtml",
+          "路透社·文件调查",
+          "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
           0
         ]
       ],
@@ -53,42 +87,14 @@
       "p": 0
     },
     {
-      "t": "英伟达与合作伙伴计划在以色列分批部署逾 20 万块 GPU",
-      "f": "英伟达 11 月 30 日宣布，Crusoe、Highrise AI、Nebius 和 SDS AI 将在以色列建设 AI 数据中心，计划部署超过 20 万块英伟达 GPU，包含 Blackwell 和 Rubin 平台。项目预计分批上线，持续至 2030 年。",
-      "k": "这是多年建设计划。判断当地新增算力供给，应重点看各批次何时通电、投入运营，以及正式对客户开放的规模。",
-      "fs": [
-        [
-          "英伟达官方",
-          "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "OpenAI 请求德里高等法院限制印度版权法对境外模型训练的适用",
-      "f": "据路透社 11 月 30 日报道，OpenAI 在 11 月 21 日提交的文件中，就印度通讯社 ANI 提起的诉讼提出异议。OpenAI 主张印度版权法不应覆盖其在境外服务器完成的训练。ANI 则认为内容取自其印度网站，印度法应适用。",
-      "k": "这个案件值得关注的是法院会把哪些环节视为与印度有关，例如获取内容和训练模型分别在哪里发生。双方主张仍有待裁判。",
+      "t": "谷歌希望缩短芯片、数据中心和电力的交付周期",
+      "f": "路透社 12 月 1 日报道，谷歌 AI 基础设施负责人 Amin Vahdat 在 Reuters NEXT 会议上表示，谷歌正努力压缩芯片、数据中心和电力的建设及交付周期。他举例称，如果能将需求预测提前期缩短至 12 至 18 个月，规划会更好做。",
+      "k": "提前多年预测需求，容易遇到设备更迭或用电条件变化。能否压缩周期，要看芯片供货、机房建设和并网能否同步推进。",
       "fs": [
         [
           "路透社",
-          "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+          "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/",
           0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Reflection AI 开放 Beam 相关安全评估，并提出开放权重模型标准建议",
-      "f": "Reflection AI 11 月 30 日宣布开源 Iris Safety Evaluations 评估基准，并发布两项安全防护工具。公司同日提出政策建议，希望美国国家标准与技术研究院为开放权重模型制定自愿性安全标准。",
-      "k": "公开评估便于第三方复测和比较。部署方还需要用自己的真实业务场景验证覆盖范围，尤其是长对话和多步骤任务。",
-      "fs": [
-        [
-          "Reflection AI 官方",
-          "https://reflection.ai/blog/iris-safety-release",
-          1
         ]
       ],
       "ks": [],
