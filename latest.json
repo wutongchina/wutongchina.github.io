@@ -1,23 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 2 日 · 星期三",
-    "span": "覆盖 12 月 1 日早间至 12 月 2 日早间公开报道（北京时间）",
-    "updated": "北京时间 07:35 更新"
+    "date": "2026 年 12 月 3 日 · 星期四",
+    "span": "覆盖 12 月 2 日早间至 12 月 3 日早间公开报道（北京时间）",
+    "updated": "北京时间 07:58 更新"
   },
   "news": [
     {
-      "t": "亚马逊推出开放权重模型 Ergo 和推理芯片方案 Trainium3SR",
-      "f": "亚马逊 12 月 1 日公布 Ergo，面向软件开发和智能体任务。官方称该混合专家模型共有 1.1 万亿参数，每个词元激活约 550 亿参数。搭配 Trainium3SR 的特定配置下，官方测得最高每秒输出 2,200 个词元。该加速模式处于有限预览。",
-      "k": "开发者比较推理速度时，还要看首个词元等待时间、任务成功率和实际价格。官方的峰值速度只对应公布的配置。",
+      "t": "ChatGPT 将个人助理 Dot 扩展至 Plus，按账号逐步开放",
+      "f": "OpenAI 12 月 2 日宣布，把可持续处理任务的个人助理 Dot 扩展到 ChatGPT Plus，并将可用范围扩展至欧洲经济区、英国和瑞士。官方帮助中心说明，Plus 正在逐步开放，部分账号暂时还看不到入口。",
+      "k": "这种助理适合跟进需要反复检查的任务，例如搜集候选信息、更新资料和整理进展。实际能处理哪些环节，取决于用户连接的应用，以及哪些动作需要用户确认。",
       "fs": [
         [
-          "亚马逊·Ergo",
-          "https://www.aboutamazon.com/amazon-ergo",
+          "OpenAI 公告",
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
           1
         ],
         [
-          "亚马逊·Trainium3SR",
-          "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "OpenAI 帮助中心",
+          "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           1
         ]
       ],
@@ -25,42 +25,13 @@
       "p": 0
     },
     {
-      "t": "Meta 的 Muse Charm 开售，美国官网标价 299 美元",
-      "f": "Meta 美国官网列出 Muse Charm 的 299 美元售价，并提供通过 Muse 购买的入口。The Verge 12 月 1 日报道，设备兼容 iPhone 和 Android，随附 12 个月 Verizon 5G 服务。Meta 的设置指南写明，初次设置需通过 Meta AI 应用配对，再到 Muse 应用完成智能体设置。",
-      "k": "这款硬件让用户可以按键直接调用 Muse。它能否比手机应用更方便，取决于离开手机时的联网表现，以及日程、记录等任务在实际使用中能省多少步骤。",
+      "t": "谷歌发布 Gemini 4 Live 与实时翻译模型",
+      "f": "谷歌 12 月 2 日发布 Gemini 4 Live 和 Gemini 4 Live Translate。按谷歌公布的测试，前者的首段音频响应时间约为上一代 Gemini 3.8 Live 的三分之一或更短。后者支持 70 多种语言的实时语音翻译。谷歌列出的体验入口包括 Gemini 应用、Google 翻译和 Google AI Studio。",
+      "k": "等待时间缩短，有望让交谈和翻译更连贯。实际体验还取决于网络、口音、背景噪声，以及多人交替讲话时系统能否准确区分发言。",
       "fs": [
         [
-          "Meta 产品页",
-          "https://www.meta.com/muse-charm/",
-          1
-        ],
-        [
-          "Meta 设置指南",
-          "https://www.meta.com/help/muse-charm/1400878372121018/",
-          1
-        ],
-        [
-          "The Verge",
-          "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "OpenAI 扩大与 AWS 合作，Bedrock 托管智能体进入公开预览",
-      "f": "OpenAI 12 月 1 日宣布扩大与 AWS 的合作，并表示 Amazon Bedrock Managed Agents for OpenAI 已进入公开预览，面向需要在长任务中延续上下文的团队。AWS 同日还宣布，AgentCore 正预览按智能体和会话查看成本估算的功能。",
-      "k": "企业可以把两个问题放在一起测试：智能体能否持续完成长任务，以及每次成功任务究竟花了多少钱。成本预览有助于发现异常开销，估算值仍需与实际账单核对。",
-      "fs": [
-        [
-          "OpenAI 官方",
-          "https://openai.com/index/openai-aws-reinvent-2026/",
-          1
-        ],
-        [
-          "AWS 官方",
-          "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+          "谷歌官方",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
           1
         ]
       ],
@@ -68,32 +39,46 @@
       "p": 0
     },
     {
-      "t": "黄仁勋赴美众议院闭门作证，芯片出口合规受到追问",
-      "f": "路透社 12 月 1 日刊出了黄仁勋在众议院闭门作证前准备的陈述。同日，路透社根据查阅的文件报道，Megaspeed 记录了约 133 亿美元的英伟达 AI 硬件相关合同。路透社指出，这些文件未显示硬件运抵中国，也未说明最终用户是谁。",
-      "k": "合约规模、设备实际交付和算力最终由谁使用，是三个需要分别查证的问题。后续可关注国会是否公开访谈记录，以及监管调查有无新增证据。",
+      "t": "Ai2 发布三种规模的视觉网页智能体 MolmoWeb 2",
+      "f": "Ai2 12 月 2 日发布 MolmoWeb 2，提供从 40 亿到 270 亿参数的三种规模，并公开模型权重、训练数据和代码。该系列以网页界面为操作对象，面向需要跨页面查找和比较信息的多步骤任务。",
+      "k": "开放训练资料让开发者有机会复测并针对自己的业务改进。跨网页的实际完成率，还要在不同页面布局、弹窗和登录状态下检验。",
       "fs": [
         [
-          "路透社·陈述稿",
-          "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
-          0
-        ],
-        [
-          "路透社·文件调查",
-          "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
-          0
+          "Ai2 官方",
+          "https://allenai.org/blog/molmoweb2",
+          1
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "谷歌希望缩短芯片、数据中心和电力的交付周期",
-      "f": "路透社 12 月 1 日报道，谷歌 AI 基础设施负责人 Amin Vahdat 在 Reuters NEXT 会议上表示，谷歌正努力压缩芯片、数据中心和电力的建设及交付周期。他举例称，如果能将需求预测提前期缩短至 12 至 18 个月，规划会更好做。",
-      "k": "提前多年预测需求，容易遇到设备更迭或用电条件变化。能否压缩周期，要看芯片供货、机房建设和并网能否同步推进。",
+      "t": "美国三机构就前沿 AI 对部分密码系统的影响发表联合声明",
+      "f": "美国国家网络总监办公室、国家安全局和网络安全与基础设施安全局 12 月 2 日联合表示，近期部分发现涉及在用密码技术，但当前评估认为尚未构成立即且广泛的威胁。声明没有点名受影响的具体系统。",
+      "k": "公开信息暂不足以判断哪些产品需要临时调整。接下来值得关注的是主管机构是否会给出受影响范围和明确的迁移指引。",
       "fs": [
+        [
+          "三机构联合声明",
+          "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+          1
+        ],
         [
           "路透社",
-          "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/",
+          "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "美参议院银行委员会拟于 12 月 17 日闭门问询商务部长卢特尼克",
+      "f": "美联社 12 月 2 日援引美国参议院银行委员会发言人称，商务部长霍华德·卢特尼克将于 12 月 17 日接受宣誓问询并形成文字记录。美联社报道，这次问询改为闭门举行，背景是国会持续审查英伟达芯片出口及商务部的许可决定。",
+      "k": "后续可关注国会是否公布问询记录，以及问询是否引出针对芯片出口许可的具体提案。",
+      "fs": [
+        [
+          "美联社",
+          "https://apnews.com/article/41df241a65648a3757b325502ce51dba",
           0
         ]
       ],
