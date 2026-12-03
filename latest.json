@@ -1,70 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 3 日 · 星期四",
-    "span": "覆盖 12 月 2 日早间至 12 月 3 日早间公开报道（北京时间）",
-    "updated": "北京时间 07:58 更新"
+    "date": "2026 年 12 月 4 日 · 星期五",
+    "span": "覆盖 12 月 3 日早间至 12 月 4 日早间公开报道（北京时间）",
+    "updated": "北京时间 07:45 更新"
   },
   "news": [
     {
-      "t": "ChatGPT 将个人助理 Dot 扩展至 Plus，按账号逐步开放",
-      "f": "OpenAI 12 月 2 日宣布，把可持续处理任务的个人助理 Dot 扩展到 ChatGPT Plus，并将可用范围扩展至欧洲经济区、英国和瑞士。官方帮助中心说明，Plus 正在逐步开放，部分账号暂时还看不到入口。",
-      "k": "这种助理适合跟进需要反复检查的任务，例如搜集候选信息、更新资料和整理进展。实际能处理哪些环节，取决于用户连接的应用，以及哪些动作需要用户确认。",
+      "t": "OpenAI 与 SpaceX 达成新协议，原 Cursor 将继续提供 OpenAI 模型",
+      "f": "OpenAI 在美西时间 12 月 2 日晚披露的新协议中表示，旗下模型将继续在 Grok Build（原 Cursor）提供，并计划扩大开发者及企业对 Astra 模型的访问。OpenAI 表示，新协议对模型及其输出的使用增加了限制。",
+      "k": "对依赖这类编程工具的团队，近期最直接的变化是保留了模型选择。公告没有列出具体开放范围，实际仍要看各套餐可选的模型及使用条款。",
       "fs": [
         [
           "OpenAI 公告",
-          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
           1
         ],
         [
-          "OpenAI 帮助中心",
-          "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "谷歌发布 Gemini 4 Live 与实时翻译模型",
-      "f": "谷歌 12 月 2 日发布 Gemini 4 Live 和 Gemini 4 Live Translate。按谷歌公布的测试，前者的首段音频响应时间约为上一代 Gemini 3.8 Live 的三分之一或更短。后者支持 70 多种语言的实时语音翻译。谷歌列出的体验入口包括 Gemini 应用、Google 翻译和 Google AI Studio。",
-      "k": "等待时间缩短，有望让交谈和翻译更连贯。实际体验还取决于网络、口音、背景噪声，以及多人交替讲话时系统能否准确区分发言。",
-      "fs": [
-        [
-          "谷歌官方",
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Ai2 发布三种规模的视觉网页智能体 MolmoWeb 2",
-      "f": "Ai2 12 月 2 日发布 MolmoWeb 2，提供从 40 亿到 270 亿参数的三种规模，并公开模型权重、训练数据和代码。该系列以网页界面为操作对象，面向需要跨页面查找和比较信息的多步骤任务。",
-      "k": "开放训练资料让开发者有机会复测并针对自己的业务改进。跨网页的实际完成率，还要在不同页面布局、弹窗和登录状态下检验。",
-      "fs": [
-        [
-          "Ai2 官方",
-          "https://allenai.org/blog/molmoweb2",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国三机构就前沿 AI 对部分密码系统的影响发表联合声明",
-      "f": "美国国家网络总监办公室、国家安全局和网络安全与基础设施安全局 12 月 2 日联合表示，近期部分发现涉及在用密码技术，但当前评估认为尚未构成立即且广泛的威胁。声明没有点名受影响的具体系统。",
-      "k": "公开信息暂不足以判断哪些产品需要临时调整。接下来值得关注的是主管机构是否会给出受影响范围和明确的迁移指引。",
-      "fs": [
-        [
-          "三机构联合声明",
-          "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/",
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
           0
         ]
       ],
@@ -72,13 +25,65 @@
       "p": 0
     },
     {
-      "t": "美参议院银行委员会拟于 12 月 17 日闭门问询商务部长卢特尼克",
-      "f": "美联社 12 月 2 日援引美国参议院银行委员会发言人称，商务部长霍华德·卢特尼克将于 12 月 17 日接受宣誓问询并形成文字记录。美联社报道，这次问询改为闭门举行，背景是国会持续审查英伟达芯片出口及商务部的许可决定。",
-      "k": "后续可关注国会是否公布问询记录，以及问询是否引出针对芯片出口许可的具体提案。",
+      "t": "欧盟委员会初步认定 Meta 对诈骗广告的防护不足",
+      "f": "欧盟委员会 12 月 3 日公布初步调查结果，认为 Meta 在 Facebook 和 Instagram 上对诈骗广告的风险评估和缓解措施不足，涉嫌违反《数字服务法》。委员会称，调查涉及的欺骗性广告在欧盟获得数十亿次展示。",
+      "k": "监管关注的是平台如何识别风险、减少诈骗广告传播并衡量措施成效。初步调查结果仍待后续程序确认。",
       "fs": [
         [
+          "欧盟委员会",
+          "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "长鑫芯越拟出资 9 亿元，认购翱捷科技定制芯片子公司约 20% 股权",
+      "f": "翱捷科技披露，控股子公司翱捷创芯拟引入长鑫芯越和万容基金，两家合计拟增资 10 亿元。长鑫芯越拟现金认购 9 亿元，增资后预计持股 20%。翱捷科技预计仍直接持股 62.78%，子公司仍纳入合并报表。",
+      "k": "资金到位后有望支持定制芯片业务独立运营。公告所列股比是交易完成后的预计值，下一步要看缴款、工商登记以及量产和客户项目的后续披露。",
+      "fs": [
+        [
+          "翱捷科技公告",
+          "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702411.PDF#page=2",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "AWS 将 Claude 和 OpenAI 模型推理带入客户自有数据中心",
+      "f": "AWS 与 Anthropic 公布，企业可通过 AWS AI Factories 和 Amazon Bedrock，在自有数据中心运行 Claude 等模型的推理。该方案由 AWS 建设和运营，客户提供场地、电力和冷却条件。AWS 表示，具体可用模型因地区而异。",
+      "k": "这种部署给有数据驻留要求的企业多了一种选择。采购时仍需逐项核对模型版本、当地供给，以及日志、运维和数据访问的合同边界。",
+      "fs": [
+        [
+          "AWS 公告",
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+          1
+        ],
+        [
+          "Anthropic 公告",
+          "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "黄仁勋出席美国参议院公开听证会，议员追问先进芯片出口",
+      "f": "美国参议院银行委员会 12 月 3 日举行关于美国出口管制监督的公开听证会，英伟达首席执行官黄仁勋到场作证。美联社报道，议员追问了先进芯片流向和公司的合规问题。此次公开听证在本周众议院闭门问询之后举行。",
+      "k": "公开作证能让外界看到议员的关注点。判断出口规则是否收紧，仍需关注立法文本、监管公告和许可政策的后续变化。",
+      "fs": [
+        [
+          "美国参议院银行委员会",
+          "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+          1
+        ],
+        [
           "美联社",
-          "https://apnews.com/article/41df241a65648a3757b325502ce51dba",
+          "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df",
           0
         ]
       ],
