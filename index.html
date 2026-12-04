@@ -22,7 +22,7 @@ async function update(){
   const response=await fetch('./latest.json',{cache:'no-cache'});
   if(!response.ok)return;
   const {issue,news}=await response.json();
-  if(typeof issue?.date!=='string'||!issue.date.trim()||!Array.isArray(news)||news.length<1||news.length>10)return;
+  if(typeof issue?.date!=='string'||!issue.date.trim()||!Array.isArray(news)||news.length<1||news.length>12)return;
   const articles=news.map(({t,f,k,fs,ks,p},i)=>{
     if(![t,f,k].every(v=>typeof v==='string'&&v.trim()))throw new Error('Invalid issue');
     const article=make('article'),h=make('h2');
