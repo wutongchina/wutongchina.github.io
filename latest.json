@@ -1,23 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 4 日 · 星期五",
-    "span": "覆盖 12 月 3 日早间至 12 月 4 日早间公开报道（北京时间）",
-    "updated": "北京时间 07:45 更新"
+    "date": "2026 年 12 月 5 日 · 星期六",
+    "span": "覆盖 12 月 4 日 07:30 至 12 月 5 日 07:30（北京时间）",
+    "updated": "北京时间 08:14 更新"
   },
   "news": [
     {
-      "t": "OpenAI 与 SpaceX 达成新协议，原 Cursor 将继续提供 OpenAI 模型",
-      "f": "OpenAI 在美西时间 12 月 2 日晚披露的新协议中表示，旗下模型将继续在 Grok Build（原 Cursor）提供，并计划扩大开发者及企业对 Astra 模型的访问。OpenAI 表示，新协议对模型及其输出的使用增加了限制。",
-      "k": "对依赖这类编程工具的团队，近期最直接的变化是保留了模型选择。公告没有列出具体开放范围，实际仍要看各套餐可选的模型及使用条款。",
+      "t": "台积电亚利桑那州第五座晶圆厂动工，扩大美国先进制程布局",
+      "f": "台积电在美国当地时间 12 月 4 日宣布，亚利桑那州第五座先进晶圆厂正式动工，凤凰城南园区同日举行启用仪式。公司将新厂列为扩大美国先进半导体制造布局的一部分。",
+      "k": "对希望提高美国本土芯片供应比例的客户，新厂扩充了未来选择。实际可采购的产能要等设备进场、制程和客户验证通过，再看量产爬坡进度。",
       "fs": [
         [
-          "OpenAI 公告",
-          "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "台积电公告",
+          "https://pr.tsmc.com/schinese/news/3358",
           1
         ],
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "The Verge",
+          "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
           0
         ]
       ],
@@ -25,66 +25,156 @@
       "p": 0
     },
     {
-      "t": "欧盟委员会初步认定 Meta 对诈骗广告的防护不足",
-      "f": "欧盟委员会 12 月 3 日公布初步调查结果，认为 Meta 在 Facebook 和 Instagram 上对诈骗广告的风险评估和缓解措施不足，涉嫌违反《数字服务法》。委员会称，调查涉及的欺骗性广告在欧盟获得数十亿次展示。",
-      "k": "监管关注的是平台如何识别风险、减少诈骗广告传播并衡量措施成效。初步调查结果仍待后续程序确认。",
+      "t": "英伟达延期提交季报，披露财务报告内控存在重大缺陷",
+      "f": "英伟达 12 月 4 日提交 Form 12b-25，称无法按期递交截至 10 月 25 日的季度报告。公司称，董事会调查仍在进行，调查范围包括是否存在违反出口管制规则的情况。公司识别出财务报告内控的重大缺陷，并表示这些缺陷未导致此前已发布的历史合并财报错报。",
+      "k": "对投资者，延迟意味着需要等待完整季报和内控整改披露。对采购方，调查涉及出口合规，值得跟进正式许可与实际交货安排是否变化。",
       "fs": [
         [
-          "欧盟委员会",
-          "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "长鑫芯越拟出资 9 亿元，认购翱捷科技定制芯片子公司约 20% 股权",
-      "f": "翱捷科技披露，控股子公司翱捷创芯拟引入长鑫芯越和万容基金，两家合计拟增资 10 亿元。长鑫芯越拟现金认购 9 亿元，增资后预计持股 20%。翱捷科技预计仍直接持股 62.78%，子公司仍纳入合并报表。",
-      "k": "资金到位后有望支持定制芯片业务独立运营。公告所列股比是交易完成后的预计值，下一步要看缴款、工商登记以及量产和客户项目的后续披露。",
-      "fs": [
-        [
-          "翱捷科技公告",
-          "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702411.PDF#page=2",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "AWS 将 Claude 和 OpenAI 模型推理带入客户自有数据中心",
-      "f": "AWS 与 Anthropic 公布，企业可通过 AWS AI Factories 和 Amazon Bedrock，在自有数据中心运行 Claude 等模型的推理。该方案由 AWS 建设和运营，客户提供场地、电力和冷却条件。AWS 表示，具体可用模型因地区而异。",
-      "k": "这种部署给有数据驻留要求的企业多了一种选择。采购时仍需逐项核对模型版本、当地供给，以及日志、运维和数据访问的合同边界。",
-      "fs": [
-        [
-          "AWS 公告",
-          "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+          "英伟达向 SEC 提交的通知",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf",
           1
         ],
         [
-          "Anthropic 公告",
-          "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "黄仁勋出席美国参议院公开听证会，议员追问先进芯片出口",
-      "f": "美国参议院银行委员会 12 月 3 日举行关于美国出口管制监督的公开听证会，英伟达首席执行官黄仁勋到场作证。美联社报道，议员追问了先进芯片流向和公司的合规问题。此次公开听证在本周众议院闭门问询之后举行。",
-      "k": "公开作证能让外界看到议员的关注点。判断出口规则是否收紧，仍需关注立法文本、监管公告和许可政策的后续变化。",
-      "fs": [
-        [
-          "美国参议院银行委员会",
-          "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
-          1
-        ],
-        [
-          "美联社",
-          "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df",
+          "MarketWatch",
+          "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f",
           0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "阿里开放 Qwen4-35B-A3B 权重，支持图像、视频和百万词元上下文",
+      "f": "阿里千问团队 12 月 4 日开放 Qwen4-35B-A3B 权重，采用 Apache 2.0 许可证。Hugging Face 的技术说明显示，它原生支持文本、图像和视频，支持 100 万词元上下文。该模型每词元激活约 38 亿参数，计入额外嵌入参数后的总量约 560 亿。",
+      "k": "对有私有部署需求的团队，新权重提供了处理长文档和视频的可选方案。稀疏激活有利于减少每步计算，长上下文的显存和等待时间仍需要用真实负载验证。",
+      "fs": [
+        [
+          "千问团队代码库",
+          "https://github.com/QwenLM/qwen4",
+          1
+        ],
+        [
+          "Hugging Face 发布说明",
+          "https://huggingface.co/blog/qwen4",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "荷兰首相公开反对美国 MATCH Act，点名 ASML 或受影响",
+      "f": "荷兰首相罗布·耶滕 12 月 4 日在内阁会议后的记者会上反对美国国会正在考虑的 MATCH Act，称现有规则和协议已经存在，新提案可能显著影响包括 ASML 在内的欧洲半导体企业。他表示，荷兰与欧洲将在接下来几天继续展开外交沟通。",
+      "k": "对已经使用相关设备的晶圆厂，政策变化可能影响后续维护和设备使用周期。下一步看最终文本是否进入国防授权立法，以及许可安排如何界定。",
+      "fs": [
+        [
+          "荷兰政府记者会实录",
+          "https://www.rijksoverheid.nl/documenten/2026/12/04/letterlijke-tekst-persconferentie-na-ministerraad-4-december-2026",
+          1
+        ],
+        [
+          "彭博法律",
+          "https://news.bloomberglaw.com/international-trade/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "彭博报道 OpenAI 将近期收入增长提到更优先的位置",
+      "f": "彭博 12 月 4 日援引前一天发给员工的内部备忘录称，OpenAI 总裁格雷格·布罗克曼要求各团队更重视对收入的贡献，并拟用考虑收入兑现时间的指标衡量业务增长。《华尔街日报》同日援引知情人士报道，11 月年化收入指标约 500 亿美元，低于内部预期。",
+      "k": "若这套指标落实，更容易短期创收的产品和功能可能优先获得资源。判断方向是否兑现，可以看后续套餐权益、API 定价和企业功能的发布节奏。",
+      "fs": [
+        [
+          "彭博报道（Yahoo Finance 转载）",
+          "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html",
+          0
+        ],
+        [
+          "华尔街日报",
+          "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "YouTube 开始将完全由 AI 生成的歌曲排除出订阅分成",
+      "f": "YouTube 12 月 4 日宣布，正逐步将完全由 AI 生成的曲目排除出音乐订阅分成。平台也宣布为参与的艺人提供声音仿冒检测，帮助他们发现和举报疑似模仿本人声音的内容。",
+      "k": "依赖订阅分成的音乐发行商需要关注平台如何认定完全由 AI 生成，以及混合制作作品如何举证。",
+      "fs": [
+        [
+          "YouTube 官方博客",
+          "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          1
+        ],
+        [
+          "金融时报",
+          "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "AirTrunk 计划在日本投入约 3 万亿日元建设数据中心",
+      "f": "AirTrunk 12 月 4 日公布计划，拟在大阪、大东京地区及日本其他地区投资约 3 万亿日元（约 200 亿美元），合计新增约 900 兆瓦 IT 容量，用于支持云计算与 AI 基础设施需求。",
+      "k": "区域项目仍有待公布选址和合作伙伴。对当地算力用户，能否按期获得更多容量取决于用电接入、分期建设和交付。",
+      "fs": [
+        [
+          "AirTrunk 公告",
+          "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+          1
+        ],
+        [
+          "路透社（MarketScreener 转载）",
+          "https://www.marketscreener.com/news/blackstone-backed-airtrunk-to-invest-another-20-billion-in-japan-data-centres-ce7851ddd080ff2c",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "金融时报报道 TeraWulf 寻求约 50 亿美元债务融资建设 Anthropic 数据中心",
+      "f": "《金融时报》12 月 4 日报道，TeraWulf 寻求约 50 亿美元债务融资，并拟投入约 10 亿美元股权资金，用于肯塔基州的数据中心项目。报道指该项目计划于 2028 年交付，按约为 Anthropic 提供 401 兆瓦容量，租期 20 年。",
+      "k": "长租约提高了项目收入的可预见性。对未来算力交付，更直接的观察点是融资能否完成，以及工程和供电能否按期交付。",
+      "fs": [
+        [
+          "金融时报",
+          "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Anthropic 公布预训练损失趋势，建议结合能力评测判断模型进展",
+      "f": "Anthropic 首席科学家贾里德·卡普兰 12 月 4 日公布该公司的模型预训练损失趋势，并讨论能否用该指标辅助设定前沿 AI 研发的能力门槛。文章指出，不同实验室使用不同数据，数值无法直接比较，而且后训练可能显著改变模型能力。",
+      "k": "若要把预训练损失用作安全评估触发条件，监管方和实验室仍需约定可复用的评测，并补上对后训练带来的能力变化的检查。",
+      "fs": [
+        [
+          "Anthropic 研究文章",
+          "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "铠侠披露最高 2.2 万亿日元回购额度，与美国存托股份发行安排衔接",
+      "f": "日本 NAND 闪存厂商铠侠控股 12 月 4 日公告设立普通股回购额度，金额上限为 2.2 万亿日元、股数上限为 4 亿股。公司在公告中将回购与同日披露的美国存托股份发行安排联系起来。",
+      "k": "这是存储厂商的资本安排。对投资者，后续值得核对实际发行与回购执行的规模，才能判断流通股数和持股稀释如何变化。",
+      "fs": [
+        [
+          "铠侠控股回购公告",
+          "https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf",
+          1
         ]
       ],
       "ks": [],
