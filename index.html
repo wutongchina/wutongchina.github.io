@@ -1,36 +1,285 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 与科技日报</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--blue:#002FA7;--hair:#e3e5ea}*{box-sizing:border-box}body{margin:0;background:white;color:#111;font:17px/1.8 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:1120px;margin:auto;padding:0 max(5vw,18px) 56px}header{text-align:center;padding:32px 0 14px}h1,h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif}h1{font-size:clamp(28px,5vw,44px);font-weight:900;line-height:1.1;margin:0}#date{margin:8px 0 0;font-size:14px;color:#62666f}hr{border:0;border-top:3px solid;border-bottom:1px solid;height:6px;margin:0 0 8px}article{padding:30px 0;border-bottom:1px solid var(--hair)}h2{font-size:clamp(20px,2.6vw,24px);line-height:1.45;margin:0 0 14px;text-wrap:balance}.n,b,.flag{color:var(--blue)}.n{margin-right:10px}.flag{display:inline-block;white-space:nowrap;margin-left:10px;padding:0 8px;border:1px solid;font:700 13px/1.6 "Noto Sans SC",sans-serif;vertical-align:3px}article p{margin:0 0 10px}.take{padding:10px 14px;background:#f3f5fa;margin:0}.chip{display:inline-block;margin-left:6px;padding:1px 10px;border:1px solid var(--hair);border-radius:999px;background:#f2f3f6;color:#62666f;font-size:13px;line-height:1.6;text-decoration:none}.primary{background:var(--blue);border-color:var(--blue);color:white}a:focus-visible,a:hover{outline:2px solid var(--blue);outline-offset:2px}footer{color:#62666f;font-size:13px;padding-top:22px}@media(max-width:480px){article{padding:24px 0}article p{font-size:16px}}
-</style></head><body><div class="wrap"><header><h1>AI 与科技日报</h1><p id="date">2026 年 12 月 1 日 · 星期二 · 上线首期</p></header><hr><main id="list">
-<article><h2><span class="n">1.</span>Anthropic 给前沿模型参与下一代研发设 14 天等待期</h2><p><b>事实：</b>路透社 11 月 30 日报道，Anthropic 将在把新的前沿模型用于提升后续模型能力之前设置 14 天等待期，并将下一代模型的预训练至少推迟六周，以加强安全措施。<a class="chip" href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/" target="_blank" rel="noopener noreferrer">路透社</a></p><p class="take"><b>解读：</b>等待期把安全审查放进了内部研发日程。接下来值得关注的是谁负责评估，以及什么条件会触发延期。</p></article>
-<article><h2><span class="n">2.</span>英伟达计划增设合规高管职位，加强先进芯片出口管控</h2><p><b>事实：</b>The Verge 11 月 30 日报道，英伟达宣布增设首席合规官、首席安全官等岗位，并计划要求美国以外的部分云服务客户使用 Fleet Intelligence，追踪所购芯片的去向。<a class="chip" href="https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance" target="_blank" rel="noopener noreferrer">The Verge</a></p><p class="take"><b>解读：</b>合规责任正在向高层集中。实际效果要看工具的覆盖范围，以及发现异常后公司如何处理。</p></article>
-<article><h2><span class="n">3.</span>AI 编程平台 Rocket 通知用户将在 12 月 31 日关闭</h2><p><b>事实：</b>据 TechCrunch 11 月 29 日报道，Rocket 已通过邮件通知用户，服务将在 12 月 31 日关闭，并提醒用户提前下载代码和数据。平台也已停止接受新订购。<a class="chip" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener noreferrer">TechCrunch</a></p><p class="take"><b>解读：</b>使用托管式 AI 编程平台时，除了导出代码，也要确认构建、部署和数据库能否迁移。</p></article>
-</main><footer>蓝色来源标签为官方或一手资料，灰色为媒体报道。「待确认」表示相关信息仍需核实。</footer></div>
-<script>
-const make=(tag,text='',cls='')=>{const el=document.createElement(tag);el.textContent=text;el.className=cls;return el};
-function row(label,text,links=[],cls=''){
-  const p=make('p','',cls);p.append(make('b',label+'：'),text);
-  for(const [name,href,primary] of links){
-    const url=new URL(href);if(url.protocol!=='https:'||url.username||url.password)continue;
-    const a=make('a',name,primary?'chip primary':'chip');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';p.append(a);
-  }
-  return p;
-}
-async function update(){
-  const response=await fetch('./latest.json',{cache:'no-cache'});
-  if(!response.ok)return;
-  const {issue,news}=await response.json();
-  if(typeof issue?.date!=='string'||!issue.date.trim()||!Array.isArray(news)||news.length<1||news.length>12)return;
-  const articles=news.map(({t,f,k,fs,ks,p},i)=>{
-    if(![t,f,k].every(v=>typeof v==='string'&&v.trim()))throw new Error('Invalid issue');
-    const article=make('article'),h=make('h2');
-    h.append(make('span',(i+1)+'.','n'),t);if(p)h.append(make('span','待确认','flag'));
-    article.append(h,row('事实',f,fs),row('解读',k,ks,'take'));return article;
-  });
-  document.getElementById('list').replaceChildren(...articles);
-  document.getElementById('date').textContent=[issue.date,issue.span,issue.updated].filter(Boolean).join(' · ');
-}
-update().catch(()=>{});
-</script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="每日精选 AI 与科技新闻，每条附事实来源和简短解读。">
+  <title>AI 与科技日报</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#fff, #0b0d14);
+      --ink: light-dark(#111, #eceef4);
+      --mute: light-dark(#62666f, #a8afbd);
+      --hair: light-dark(#e3e5ea, #343b49);
+      --blue: light-dark(#002fa7, #93adff);
+      --chip: light-dark(#f2f3f6, #1a1f2c);
+      --soft: light-dark(#f3f5fa, #151a27);
+      --on-blue: light-dark(#fff, #0b0d14);
+    }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    @supports not (color: light-dark(white, black)) {
+      :root {
+        color-scheme: light;
+        --bg: #fff; --ink: #111; --mute: #62666f; --hair: #e3e5ea;
+        --blue: #002fa7; --chip: #f2f3f6; --soft: #f3f5fa; --on-blue: #fff;
+      }
+      :root[data-theme="dark"] {
+        --bg: #0b0d14; --ink: #eceef4; --mute: #a8afbd; --hair: #343b49;
+        --blue: #93adff; --chip: #1a1f2c; --soft: #151a27; --on-blue: #0b0d14;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.8 "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .wrap { max-width: 1120px; margin: auto; padding: 0 max(5vw, 18px) 48px; }
+    header { text-align: center; padding: 32px 0 14px; }
+    h1, h2 { font-family: "Noto Serif SC", "Songti SC", SimSun, serif; }
+    h1 { font-size: clamp(28px, 5vw, 44px); font-weight: 900; line-height: 1.1; margin: 0; }
+    #date { margin: 8px 0 0; font-size: 14px; color: var(--mute); }
+    #date span + span::before { content: " · "; }
+    hr { border: 0; border-block: 3px solid var(--ink); border-bottom-width: 1px; height: 6px; margin: 0; }
+    .tools { padding: 10px 0; border-bottom: 1px solid var(--hair); font-size: 14px; }
+    .tools > label { float: right; margin-left: 12px; color: var(--mute); }
+    select {
+      min-height: 32px; max-width: 100%; padding: 2px 5px; font: inherit;
+      border: 1px solid var(--hair); border-radius: 4px; background: var(--bg); color: var(--ink);
+    }
+    summary { width: fit-content; min-height: 32px; cursor: pointer; color: var(--blue); padding: 3px 0; }
+    .tools ol { padding-left: 1.6em; margin: 8px 0 4px; clear: both; }
+    .tools li { margin-bottom: 4px; overflow-wrap: anywhere; }
+    .tools::after { content: ""; display: block; clear: both; }
+    a { color: var(--blue); text-underline-offset: 3px; }
+    #status { margin: 14px 0 0; font-size: 14px; color: var(--mute); }
+    article {
+      padding: 30px 0; border-bottom: 1px solid var(--hair);
+      overflow-wrap: anywhere; scroll-margin-top: 16px;
+    }
+    h2 {
+      font-size: clamp(20px, 2.6vw, 24px); font-weight: 700;
+      line-height: 1.45; margin: 0 0 14px; text-wrap: balance;
+    }
+    .n, b, .flag { color: var(--blue); }
+    .n { font-weight: 900; margin-right: 10px; }
+    .flag {
+      display: inline-block; margin-left: 8px; padding: 0 8px; border: 1px solid;
+      font: 700 13px/1.6 "Noto Sans SC", sans-serif; vertical-align: 3px;
+    }
+    article p { margin: 0 0 10px; font-size: 17.5px; }
+    .take { padding: 10px 14px; background: var(--soft); margin: 0; }
+    .chip {
+      display: inline-block; margin: 2px 0 2px 6px; max-width: calc(100% - 6px);
+      padding: 3px 10px; border: 1px solid var(--hair); border-radius: 999px;
+      background: var(--chip); color: var(--mute); font-size: 13px; line-height: 1.6;
+      text-decoration: none; overflow-wrap: anywhere;
+    }
+    .primary { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+    :focus-visible, a:hover { outline: 2px solid var(--blue); outline-offset: 2px; }
+    footer { color: var(--mute); font-size: 13px; padding-top: 18px; }
+    footer p { margin: 0 0 8px; }
+    footer .chip { margin-left: 0; }
+    @media (max-width: 480px) {
+      #date span { display: block; }
+      #date span + span::before { content: none; }
+      article { padding: 24px 0; }
+      article p { font-size: 16px; }
+      .take { padding: 9px 11px; }
+      .chip { padding-block: 5px; }
+    }
+    @media print {
+      :root, :root[data-theme] { color-scheme: light; }
+      .tools, footer > a { display: none; }
+      article h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="wrap">
+    <header>
+      <h1>AI 与科技日报</h1>
+      <p id="date"><span>2026 年 12 月 5 日 · 星期六</span><span>覆盖 12 月 4 日 07:30 至 12 月 5 日 07:30（北京时间）</span><span>北京时间 08:14 更新</span></p>
+    </header>
+    <hr>
+    <div class="tools">
+      <label id="theme-control" hidden>主题
+        <select id="theme">
+          <option value="system">跟随系统</option>
+          <option value="light">浅色</option>
+          <option value="dark">深色</option>
+        </select>
+      </label>
+      <details>
+        <summary>本期目录 <span id="count">· 10 条</span></summary>
+        <nav aria-label="本期目录"><ol id="contents">
+        <li><a href="#news-1">台积电亚利桑那州第五座晶圆厂动工，扩大美国先进制程布局</a></li>
+        <li><a href="#news-2">英伟达延期提交季报，披露财务报告内控存在重大缺陷</a></li>
+        <li><a href="#news-3">阿里开放 Qwen4-35B-A3B 权重，支持图像、视频和百万词元上下文</a></li>
+        <li><a href="#news-4">荷兰首相公开反对美国 MATCH Act，点名 ASML 或受影响</a></li>
+        <li><a href="#news-5">彭博报道 OpenAI 将近期收入增长提到更优先的位置</a></li>
+        <li><a href="#news-6">YouTube 开始将完全由 AI 生成的歌曲排除出订阅分成</a></li>
+        <li><a href="#news-7">AirTrunk 计划在日本投入约 3 万亿日元建设数据中心</a></li>
+        <li><a href="#news-8">金融时报报道 TeraWulf 寻求约 50 亿美元债务融资建设 Anthropic 数据中心</a></li>
+        <li><a href="#news-9">Anthropic 公布预训练损失趋势，建议结合能力评测判断模型进展</a></li>
+        <li><a href="#news-10">铠侠披露最高 2.2 万亿日元回购额度，与美国存托股份发行安排衔接</a></li>
+        </ol></nav>
+      </details>
+    </div>
+    <p id="status" role="status" hidden></p>
+    <noscript><p>当前显示页面内置的日报存档。启用 JavaScript 后可自动读取最新一期。</p></noscript>
+    <main id="list">
+      <article id="news-1"><h2><span class="n">1.</span>台积电亚利桑那州第五座晶圆厂动工，扩大美国先进制程布局</h2><p><b>事实：</b>台积电在美国当地时间 12 月 4 日宣布，亚利桑那州第五座先进晶圆厂正式动工，凤凰城南园区同日举行启用仪式。公司将新厂列为扩大美国先进半导体制造布局的一部分。<a class="chip primary" href="https://pr.tsmc.com/schinese/news/3358" target="_blank" rel="noopener noreferrer">台积电公告</a><a class="chip" href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm" target="_blank" rel="noopener noreferrer">The Verge</a></p><p class="take"><b>解读：</b>对希望提高美国本土芯片供应比例的客户，新厂扩充了未来选择。实际可采购的产能要等设备进场、制程和客户验证通过，再看量产爬坡进度。</p></article>
+      <article id="news-2"><h2><span class="n">2.</span>英伟达延期提交季报，披露财务报告内控存在重大缺陷</h2><p><b>事实：</b>英伟达 12 月 4 日提交 Form 12b-25，称无法按期递交截至 10 月 25 日的季度报告。公司称，董事会调查仍在进行，调查范围包括是否存在违反出口管制规则的情况。公司识别出财务报告内控的重大缺陷，并表示这些缺陷未导致此前已发布的历史合并财报错报。<a class="chip primary" href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf" target="_blank" rel="noopener noreferrer">英伟达向 SEC 提交的通知</a><a class="chip" href="https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f" target="_blank" rel="noopener noreferrer">MarketWatch</a></p><p class="take"><b>解读：</b>对投资者，延迟意味着需要等待完整季报和内控整改披露。对采购方，调查涉及出口合规，值得跟进正式许可与实际交货安排是否变化。</p></article>
+      <article id="news-3"><h2><span class="n">3.</span>阿里开放 Qwen4-35B-A3B 权重，支持图像、视频和百万词元上下文</h2><p><b>事实：</b>阿里千问团队 12 月 4 日开放 Qwen4-35B-A3B 权重，采用 Apache 2.0 许可证。Hugging Face 的技术说明显示，它原生支持文本、图像和视频，支持 100 万词元上下文。该模型每词元激活约 38 亿参数，计入额外嵌入参数后的总量约 560 亿。<a class="chip primary" href="https://github.com/QwenLM/qwen4" target="_blank" rel="noopener noreferrer">千问团队代码库</a><a class="chip primary" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener noreferrer">Hugging Face 发布说明</a></p><p class="take"><b>解读：</b>对有私有部署需求的团队，新权重提供了处理长文档和视频的可选方案。稀疏激活有利于减少每步计算，长上下文的显存和等待时间仍需要用真实负载验证。</p></article>
+      <article id="news-4"><h2><span class="n">4.</span>荷兰首相公开反对美国 MATCH Act，点名 ASML 或受影响</h2><p><b>事实：</b>荷兰首相罗布·耶滕 12 月 4 日在内阁会议后的记者会上反对美国国会正在考虑的 MATCH Act，称现有规则和协议已经存在，新提案可能显著影响包括 ASML 在内的欧洲半导体企业。他表示，荷兰与欧洲将在接下来几天继续展开外交沟通。<a class="chip primary" href="https://www.rijksoverheid.nl/documenten/2026/12/04/letterlijke-tekst-persconferentie-na-ministerraad-4-december-2026" target="_blank" rel="noopener noreferrer">荷兰政府记者会实录</a><a class="chip" href="https://news.bloomberglaw.com/international-trade/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act" target="_blank" rel="noopener noreferrer">彭博法律</a></p><p class="take"><b>解读：</b>对已经使用相关设备的晶圆厂，政策变化可能影响后续维护和设备使用周期。下一步看最终文本是否进入国防授权立法，以及许可安排如何界定。</p></article>
+      <article id="news-5"><h2><span class="n">5.</span>彭博报道 OpenAI 将近期收入增长提到更优先的位置</h2><p><b>事实：</b>彭博 12 月 4 日援引前一天发给员工的内部备忘录称，OpenAI 总裁格雷格·布罗克曼要求各团队更重视对收入的贡献，并拟用考虑收入兑现时间的指标衡量业务增长。《华尔街日报》同日援引知情人士报道，11 月年化收入指标约 500 亿美元，低于内部预期。<a class="chip" href="https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html" target="_blank" rel="noopener noreferrer">彭博报道（Yahoo Finance 转载）</a><a class="chip" href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56" target="_blank" rel="noopener noreferrer">华尔街日报</a></p><p class="take"><b>解读：</b>若这套指标落实，更容易短期创收的产品和功能可能优先获得资源。判断方向是否兑现，可以看后续套餐权益、API 定价和企业功能的发布节奏。</p></article>
+      <article id="news-6"><h2><span class="n">6.</span>YouTube 开始将完全由 AI 生成的歌曲排除出订阅分成</h2><p><b>事实：</b>YouTube 12 月 4 日宣布，正逐步将完全由 AI 生成的曲目排除出音乐订阅分成。平台也宣布为参与的艺人提供声音仿冒检测，帮助他们发现和举报疑似模仿本人声音的内容。<a class="chip primary" href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/" target="_blank" rel="noopener noreferrer">YouTube 官方博客</a><a class="chip" href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2" target="_blank" rel="noopener noreferrer">金融时报</a></p><p class="take"><b>解读：</b>依赖订阅分成的音乐发行商需要关注平台如何认定完全由 AI 生成，以及混合制作作品如何举证。</p></article>
+      <article id="news-7"><h2><span class="n">7.</span>AirTrunk 计划在日本投入约 3 万亿日元建设数据中心</h2><p><b>事实：</b>AirTrunk 12 月 4 日公布计划，拟在大阪、大东京地区及日本其他地区投资约 3 万亿日元（约 200 亿美元），合计新增约 900 兆瓦 IT 容量，用于支持云计算与 AI 基础设施需求。<a class="chip primary" href="https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/" target="_blank" rel="noopener noreferrer">AirTrunk 公告</a><a class="chip" href="https://www.marketscreener.com/news/blackstone-backed-airtrunk-to-invest-another-20-billion-in-japan-data-centres-ce7851ddd080ff2c" target="_blank" rel="noopener noreferrer">路透社（MarketScreener 转载）</a></p><p class="take"><b>解读：</b>区域项目仍有待公布选址和合作伙伴。对当地算力用户，能否按期获得更多容量取决于用电接入、分期建设和交付。</p></article>
+      <article id="news-8"><h2><span class="n">8.</span>金融时报报道 TeraWulf 寻求约 50 亿美元债务融资建设 Anthropic 数据中心</h2><p><b>事实：</b>《金融时报》12 月 4 日报道，TeraWulf 寻求约 50 亿美元债务融资，并拟投入约 10 亿美元股权资金，用于肯塔基州的数据中心项目。报道指该项目计划于 2028 年交付，按约为 Anthropic 提供 401 兆瓦容量，租期 20 年。<a class="chip" href="https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56" target="_blank" rel="noopener noreferrer">金融时报</a></p><p class="take"><b>解读：</b>长租约提高了项目收入的可预见性。对未来算力交付，更直接的观察点是融资能否完成，以及工程和供电能否按期交付。</p></article>
+      <article id="news-9"><h2><span class="n">9.</span>Anthropic 公布预训练损失趋势，建议结合能力评测判断模型进展</h2><p><b>事实：</b>Anthropic 首席科学家贾里德·卡普兰 12 月 4 日公布该公司的模型预训练损失趋势，并讨论能否用该指标辅助设定前沿 AI 研发的能力门槛。文章指出，不同实验室使用不同数据，数值无法直接比较，而且后训练可能显著改变模型能力。<a class="chip primary" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener noreferrer">Anthropic 研究文章</a></p><p class="take"><b>解读：</b>若要把预训练损失用作安全评估触发条件，监管方和实验室仍需约定可复用的评测，并补上对后训练带来的能力变化的检查。</p></article>
+      <article id="news-10"><h2><span class="n">10.</span>铠侠披露最高 2.2 万亿日元回购额度，与美国存托股份发行安排衔接</h2><p><b>事实：</b>日本 NAND 闪存厂商铠侠控股 12 月 4 日公告设立普通股回购额度，金额上限为 2.2 万亿日元、股数上限为 4 亿股。公司在公告中将回购与同日披露的美国存托股份发行安排联系起来。<a class="chip primary" href="https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf" target="_blank" rel="noopener noreferrer">铠侠控股回购公告</a></p><p class="take"><b>解读：</b>这是存储厂商的资本安排。对投资者，后续值得核对实际发行与回购执行的规模，才能判断流通股数和持股稀释如何变化。</p></article>
+    </main>
+    <footer>
+      <p><span class="chip primary">蓝色</span> 为官方或一手资料，<span class="chip">灰色</span> 为媒体报道。「待确认」表示仍需核实。</p>
+      <a href="#top">回到顶部</a>
+    </footer>
+  </div>
+  <script>
+    const get = id => document.getElementById(id);
+    const snapshotDate = get('date').firstElementChild.textContent;
+    const cacheKey = 'ai-tech-daily:last-issue';
+    const themeKey = 'ai-tech-daily:theme';
+    const maxStories = 12;
+
+    function make(tag, text = '', className = '') {
+      const el = document.createElement(tag);
+      el.textContent = text;
+      el.className = className;
+      return el;
+    }
+
+    const hasText = value => typeof value === 'string' && value.trim().length > 0;
+
+    function sourceLink(entry) {
+      if (!Array.isArray(entry)) return null;
+      const [name, href, primary] = entry;
+      if (!hasText(name) || !hasText(href)) return null;
+      let url;
+      try {
+        url = new URL(href);
+      } catch {
+        return null;
+      }
+      if (url.protocol !== 'https:' || url.username || url.password) return null;
+      const link = make('a', name, primary === 1 ? 'chip primary' : 'chip');
+      link.href = url.href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      return link;
+    }
+
+    function row(label, text, sources, className = '') {
+      const paragraph = make('p', '', className);
+      paragraph.append(make('b', label + '：'), text);
+      if (Array.isArray(sources)) {
+        for (const entry of sources) {
+          const link = sourceLink(entry);
+          if (link) paragraph.append(link);
+        }
+      }
+      return paragraph;
+    }
+
+    function showIssue(data) {
+      const {issue, news} = data ?? {};
+      if (!hasText(issue?.date) || !Array.isArray(news) || news.length < 1 || news.length > maxStories) {
+        throw new Error('Invalid issue');
+      }
+      const contents = [];
+      const articles = news.map((story, index) => {
+        const {t, f, k, fs, ks, p} = story ?? {};
+        if (![t, f, k].every(hasText)) throw new Error('Invalid article');
+        const number = index + 1;
+        const article = make('article');
+        article.id = 'news-' + number;
+        const title = make('h2');
+        title.append(make('span', number + '.', 'n'), t);
+        if (p) title.append(make('span', '待确认', 'flag'));
+        article.append(title, row('事实', f, fs), row('解读', k, ks, 'take'));
+        const item = make('li');
+        const anchor = make('a', t);
+        anchor.href = '#' + article.id;
+        item.append(anchor);
+        contents.push(item);
+        return article;
+      });
+      get('date').replaceChildren(...[issue.date, issue.span, issue.updated].filter(hasText).map(text => make('span', text)));
+      get('list').replaceChildren(...articles);
+      get('contents').replaceChildren(...contents);
+      get('count').textContent = '· ' + news.length + ' 条';
+    }
+
+    function dateKey(value) {
+      const match = typeof value === 'string' && value.match(/(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/);
+      return match ? Number(match[1]) * 10000 + Number(match[2]) * 100 + Number(match[3]) : 0;
+    }
+
+    function setupTheme() {
+      const select = get('theme');
+      try {
+        const saved = localStorage.getItem(themeKey);
+        if (saved === 'light' || saved === 'dark') select.value = saved;
+      } catch {}
+      function apply() {
+        if (select.value === 'system') delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = select.value;
+      }
+      apply();
+      get('theme-control').hidden = false;
+      select.addEventListener('change', () => {
+        apply();
+        try {
+          localStorage.setItem(themeKey, select.value);
+        } catch {}
+      });
+    }
+
+    async function update() {
+      try {
+        const response = await fetch('./latest.json', {cache: 'no-cache'});
+        if (!response.ok) throw new Error('Latest issue unavailable');
+        const data = await response.json();
+        if (dateKey(data?.issue?.date) < dateKey(snapshotDate)) throw new Error('Older issue');
+        showIssue(data);
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify(data));
+        } catch {}
+      } catch {
+        let fromCache = false;
+        try {
+          const cached = JSON.parse(localStorage.getItem(cacheKey));
+          if (dateKey(cached?.issue?.date) >= dateKey(snapshotDate)) {
+            showIssue(cached);
+            fromCache = true;
+          }
+        } catch {}
+        const status = get('status');
+        status.textContent = fromCache
+          ? '暂时无法获取最新一期，正在显示此浏览器上次成功加载的日报。'
+          : '暂时无法获取最新一期，正在显示页面内置的日报存档。';
+        status.hidden = false;
+      }
+    }
+
+    setupTheme();
+    update();
+  </script>
+</body>
+</html>
