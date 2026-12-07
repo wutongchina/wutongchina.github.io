@@ -1,23 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 7 日 · 星期一",
-    "span": "覆盖 12 月 6 日 07:30 至 12 月 7 日 07:30（北京时间）",
-    "updated": "北京时间 07:58 更新"
+    "date": "2026 年 12 月 8 日 · 星期二",
+    "span": "覆盖 12 月 7 日 07:30 至 12 月 8 日 07:30（北京时间）",
+    "updated": "北京时间 07:37 更新"
   },
   "news": [
     {
-      "t": "摩尔线程交付两万张 MTT S5000，单体智算集群已点亮",
-      "f": "摩尔线程于北京时间 12 月 6 日晚公开披露，已完成某终端客户主导建设的单体智算集群所需的 20,000 张 MTT S5000 GPU 交付，公告落款为 12 月 7 日。据公司转述，客户反馈集群已完成上架、点亮，后续将主要用于大模型训练，也可支持推理。公司在项目中负责供应 GPU。",
-      "k": "对采购方，两万卡进入同一个项目提供了批量供货和部署的参考。训练团队还需要看端到端训练吞吐、故障恢复和连续运行表现，才能评估可用算力和成本。",
+      "t": "英伟达、OpenAI、微软和 Notion 承诺推动 AI 智能体上下文互通",
+      "f": "12 月 7 日，英伟达、OpenAI、微软和 Notion 发布联名信，承诺扩大对智能体上下文互通标准的支持。联名信把 MCP、AGENTS.md、Agent Skills 等列为已有基础，并提出共同开发当前仍缺失的标准。",
+      "k": "对企业和个人用户，能重用指令、技能和工作上下文，才有机会降低切换智能体的迁移成本。接下来要看哪些产品实际支持互通，以及权限和数据保留规则能否一并迁移。",
       "fs": [
         [
-          "摩尔线程公告",
-          "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
+          "联名信原文",
+          "https://interoperable-context.org/letter",
           1
         ],
         [
-          "每日经济新闻",
-          "https://www.nbd.com.cn/articles/2026-12-06/4671159.html",
+          "The Verge",
+          "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
           0
         ]
       ],
@@ -25,18 +25,37 @@
       "p": 0
     },
     {
-      "t": "MiniMax 计划将下一版模型的强化学习算力占比提高到约一半",
-      "f": "MiniMax 创始人闫俊杰在 12 月 6 日的伙伴日上披露，M4 的预训练约两个月前基本完成，团队继续投入约两个月做强化学习。按其口径，现阶段强化学习使用约 20% 的算力，下一版本计划将这一比例提高到约 50%。",
-      "k": "这把研发资源更多投向模型如何完成长任务和调用工具。对开发者，值得验证的是下一版在真实工作流中的任务完成率、稳定性和成本，算力分配只是研发计划。",
+      "t": "Meta 将个人 AI 智能体 Muse 扩展至欧盟",
+      "f": "Meta 12 月 7 日宣布，欧盟年满 18 岁的用户可以通过 iOS、Android 或 muse.ai 使用 Muse。Meta 称，用户可选择连接邮件和日历等服务，Muse 支持在关闭应用后继续处理部分任务，并会在发送邮件或购买等重要操作前请求批准。AI 眼镜支持仍在计划中。",
+      "k": "欧盟用户现在可以实际体验跨服务代办。真正决定使用价值的是常用服务的接入深度，以及后台任务的进度和授权是否容易查看。",
       "fs": [
         [
-          "东方财富网转载《21世纪经济报道》",
-          "https://finance.eastmoney.com/a/202612063948608875.html",
+          "Meta 官方公告",
+          "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "加州议员提出 ASSURE Act，拟向大型 AI 公司派驻审计人员",
+      "f": "据《华尔街日报》，加州众议员丽贝卡·鲍尔-卡汉于 12 月 7 日提出 ASSURE Act。提案拟安排由州方指定的审计人员持续审查大型 AI 开发商的安全做法，并赋予州官员在紧急情况下暂停相关模型训练、使用或发布的权力。",
+      "k": "若提案通过，受覆盖公司可能需要把持续审计纳入模型开发和发布流程。接下来应看法案审议中的适用门槛、暂停条件和程序保障。",
+      "fs": [
+        [
+          "《华尔街日报》",
+          "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
           0
         ],
         [
-          "东方财富网相关报道",
-          "https://finance.eastmoney.com/a/202612063948563494.html",
+          "Quartz",
+          "https://qz.com/california-assure-act-ai-auditors-model-releases-120726",
           0
         ]
       ],
@@ -44,32 +63,51 @@
       "p": 0
     },
     {
-      "t": "韩国拟为大学生提供生成式 AI 共同订阅，明年计划投入约 200 亿韩元",
-      "f": "韩联社报道，韩国教育部 12 月 6 日宣布，计划从 2027 年 3 月起推进大学生生成式 AI 共同订阅项目，拟在 2027 年向高校提供约 200 亿韩元支持，参与高校也分担部分费用。教育部此前调查显示，167 所高校表达了参与意向。",
-      "k": "对学生，集中采购有机会降低获得付费模型的门槛。实际覆盖哪些学校、能用哪些产品和功能，要等高校联合采购完成后才能确定。",
+      "t": "CoreWeave 为 30 亿美元股权发行定价，Jane Street 拟认购",
+      "f": "CoreWeave 12 月 7 日公布 30 亿美元股权发行定价，证券将由 Jane Street 从承销商处买入。公司预计交易于 12 月 9 日完成，仍需满足惯常交割条件。公司称，这笔融资与其他安排可覆盖截至 2027 年现有订单所需的预期母公司层面资金。",
+      "k": "对算力客户，融资覆盖已有合同可以降低项目缺乏资金的风险。交付仍需要数据中心、设备和电力按期就绪，实际可用时间要看项目进展。",
       "fs": [
         [
-          "韩联社",
-          "https://www.yna.co.kr/view/AKR20261204155200530?section=society/education",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "路透社称美国国家安全局正研究限制 AI 密码分析研究",
-      "f": "路透社于美国当地时间 12 月 6 日援引两名知情人士报道，美国国家安全局正权衡对 AI 公司开展密码分析研究施加限制，包括要求研究人员获得安全许可、让政府提前审阅发现等。报道所述仍是讨论中的选项。",
-      "k": "如果这类安排落地，研究团队向维护方通报新发现的流程可能改变，公开发表的时点也可能推迟。后续要看是否有正式文本，以及它如何规定适用范围和披露时限。",
-      "fs": [
+          "CoreWeave 融资说明",
+          "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+          1
+        ],
         [
           "路透社",
-          "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/",
           0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "MiniMax 安全负责人称 M4 部分能力已限制访问，权重发布推迟",
+      "f": "《南华早报》12 月 7 日援引 MiniMax 新任 AI 安全负责人的说法报道，公司已限制 M4 部分能力的访问，并推迟开放模型权重。该负责人称，高级密码分析能力的访问面向符合条件的研究人员和机构。",
+      "k": "计划本地部署 M4 的团队需要根据实际权重许可和发布时间排期。使用托管服务的用户则应以当前开放的能力和访问条件为准。",
+      "fs": [
+        [
+          "《南华早报》",
+          "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "DatologyAI 完成 1 亿美元 B 轮，面向私有环境提供训练数据工具",
+      "f": "DatologyAI 12 月 7 日宣布完成 1 亿美元 B 轮融资，估值 10 亿美元。公司称，训练数据工具可在客户私有云或本地环境运行，用于筛选、去重和组织训练数据。",
+      "k": "对持有专有数据的企业，本地处理可减少把原始数据移出自有环境的需要。采用前仍要用自己的任务验证数据筛选带来的效果和算力开销。",
+      "fs": [
+        [
+          "DatologyAI 公司新闻稿",
+          "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          1
         ],
         [
           "路透社（Investing.com 转载）",
-          "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+          "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
           0
         ]
       ],
@@ -77,60 +115,70 @@
       "p": 0
     },
     {
-      "t": "美国司法部长称目前没有证据显示英伟达或黄仁勋犯罪",
-      "f": "美国司法部长托德·布兰奇 12 月 6 日接受 CBS 采访时称，就司法部目前掌握的情况，没有证据显示英伟达或黄仁勋犯罪。他表示，相关调查涉及境外证据，若发现犯罪证据将依法起诉。",
-      "k": "这次采访补充了司法部对当前证据的公开判断。对芯片供应商和经销商，实务上仍需以正式的出口许可、执法行动和客户审查要求为准。",
+      "t": "土耳其 Koç 签约收购德国冷却设备商 Güntner 的 75% 股权",
+      "f": "Koç Holding 12 月 7 日宣布签署协议，拟间接收购德国冷却和换热设备供应商 Güntner Group 的 75% 股权。协议以标的全部股权价值 16.85 亿欧元为基础，卖方将保留 25% 股权。",
+      "k": "算力扩建也会拉动机房配套。对数据中心客户，这笔交易的实际影响要等交割后观察设备产能、交期和区域服务覆盖。",
       "fs": [
         [
-          "CBS 访谈全文",
-          "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+          "Koç Holding 公司公告",
+          "https://www.prnewswire.com/news-releases/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group-302959015.html",
           1
         ],
         [
-          "ABC News",
-          "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
-          0
+          "土耳其公共披露平台",
+          "https://kap.org.tr/tr/Bildirim/1707069",
+          1
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "英国商务大臣反对现阶段另立 AI 专法，担心影响前沿模型获取",
-      "f": "英国商务大臣乔纳森·雷诺兹 12 月 6 日接受 BBC 采访时表示，若新立法导致英国失去获取海外前沿模型的机会，措施就会适得其反。《卫报》报道，他是在回应近期加强 AI 监管的呼吁。",
-      "k": "对英国企业，这是部长公开表达的政策取向，具体义务仍取决于政府后续正式安排和现行行业规范。",
+      "t": "Viktor 获 1 亿美元融资，继续开发企业协作智能体",
+      "f": "Viktor 12 月 7 日宣布，由 DST Global 领投的 B 轮融资达 1 亿美元，估值为 20 亿美元。公司把产品定位为能够参与团队工作的 AI 智能体。",
+      "k": "对潜在客户，试用时更值得看它能否在现有权限下持续完成任务，以及出错后能不能追踪和纠正。",
       "fs": [
         [
-          "《卫报》采访报道",
-          "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-          0
+          "Viktor 公司公告",
+          "https://viktor.com/blog/viktor-series-b",
+          1
+        ],
+        [
+          "投资方 Balderton Capital",
+          "https://www.balderton.com/news/viktor-announces-100m-series-b-and-reaches-2bn-valuation/",
+          1
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "小鹏预计通用人形机器人 2027 年 1 月进入硬件量产阶段",
-      "f": "据 IT 之家 12 月 6 日报道，小鹏在 12 月 5 日举行的公司十二周年活动上表示，预计其高阶通用人形机器人于 2027 年 1 月进入硬件量产阶段。",
-      "k": "这个时间点为供应商和试点客户提供了观察节点。实际商用仍要看首批交付、稳定运行能力和维护成本。",
+      "t": "AWS 发布将 Microsoft Copilot 智能体迁往 AWS Quick 的指南",
+      "f": "AWS 12 月 7 日发布迁移指南，说明如何在 AWS Quick 中重新配置 Copilot 智能体的指令、知识来源和工具。指南列出原生连接器、MCP 服务器等适配途径，并提醒迁移人确认管理员权限。",
+      "k": "正在评估跨云迁移的企业可以据此盘点重建工作量。权限、连接器和输出一致性仍需逐项验证。",
       "fs": [
         [
-          "IT之家",
-          "https://m.ithome.com/html/1037777.htm",
-          0
+          "AWS 官方指南",
+          "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+          1
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "36氪报道鹿明机器人完成数亿元 A+ 轮融资",
-      "f": "36氪于北京时间 12 月 6 日 09:00 首发报道，鹿明机器人近日完成数亿元 A+ 轮融资，具体交割日期未披露。报道列出的投资方包括中泰资本、柯力传感和雄安未来产业基金等，资金拟用于机器人技能生产系统研发、本体量产和新产品开发。",
-      "k": "对产业客户，值得跟踪的是这笔投入能否把试点中训练出的技能稳定复用到更多设备和现场。",
+      "t": "QIZ Security 完成 1900 万美元 A 轮，帮助企业迁移加密系统",
+      "f": "据 Axios 和 TechCrunch 12 月 7 日报道，QIZ Security 获得 1900 万美元 A 轮融资，由 Team8 领投。公司面向企业提供加密资产梳理和迁移工具。",
+      "k": "大型企业更新加密机制之前，通常得先确认哪些应用和设备依赖现有配置。此类工具的价值要看它能否发现遗漏的依赖，并支持分批验证替换结果。",
       "fs": [
         [
-          "36氪首发",
-          "https://www.36kr.com/p/4097714827166729",
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          0
+        ],
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/07/qiz-security-post-quantum",
           0
         ]
       ],
