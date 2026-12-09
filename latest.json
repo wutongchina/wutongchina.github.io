@@ -1,80 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 9 日 · 星期三",
-    "span": "覆盖 12 月 8 日 07:30 至 12 月 9 日 07:30（北京时间）",
-    "updated": "北京时间 08:14 更新"
+    "date": "2026 年 12 月 10 日 · 星期四",
+    "span": "覆盖 12 月 9 日 07:30 至 12 月 10 日 07:30（北京时间）",
+    "updated": "北京时间 07:36 更新"
   },
   "news": [
     {
-      "t": "三星签约以约 145 亿美元收购美国数据中心冷却供应商 Modexus",
-      "f": "Modexus 于美国东部时间 12 月 8 日 17:56（北京时间 12 月 9 日 06:56）公布与三星电子签署最终协议，股东将获每股 267.35 美元现金，对应约 145 亿美元股权价值。据路透社，交易预计 2027 年中完成，仍需股东与监管审批。",
-      "k": "三星借收购扩大在数据中心冷却市场的布局。对机房运营商，能否因此获得更稳定的设备和售后供应，要看交割后的制造产能、交期和服务网络。",
+      "t": "英国竞争监管机构调查 WhatsApp 对第三方 AI 智能体的限制",
+      "f": "英国竞争与市场管理局（CMA）12 月 9 日对 Meta 启动调查，关注 WhatsApp 限制第三方 AI 助手和智能体、同时提供自家服务的做法。CMA 表示倾向采取临时措施，要求恢复此前的接入条件，仍将听取 Meta 和相关第三方意见。",
+      "k": "对依赖 WhatsApp 获客的智能体开发者，临时措施如果实施，可能先恢复接触用户的渠道。能否长期接入以及适用哪些条件，还取决于最终决定。",
       "fs": [
         [
-          "双方联合新闻稿",
-          "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-samsung-announce-definitive-225600771.html",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "谷歌发布 Nano Banana 3，进入 Gemini 企业 API",
-      "f": "谷歌 12 月 8 日发布 Nano Banana 3，加入更细粒度的对象编辑、文字排版和多图生成能力。Google Cloud 表示，该模型已通过 Gemini 企业 API 正式提供，并向部分订阅用户推出相关应用功能。",
-      "k": "对需要反复改商品图、海报或多语言素材的团队，细粒度编辑有机会减少整图重做。能节省多少工时，要看修改时能否保留构图，以及输出文字是否仍需手工校对。",
-      "fs": [
-        [
-          "Google Cloud 官方公告",
-          "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
-          1
-        ],
-        [
-          "Google 模型发布说明",
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Anthropic 更新 Claude 使用政策，限制开发新型密码破解方法",
-      "f": "Anthropic 12 月 8 日更新使用政策，禁止使用 Claude 开发新的或改进的方法来破解广泛使用的密码机制，或求解这些机制所依赖的数学问题。路透社报道，政策覆盖现有标准及后量子密码算法相关的破解研究。",
-      "k": "这把此前的行业风险讨论变成了 Claude 的具体使用规则。对从事正当密码研究的团队，实际影响取决于条款如何执行，以及供应商能否明确说明哪些研究仍可开展。",
-      "fs": [
-        [
-          "Claude 更新日志",
-          "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国司法部公开补充起诉书，涉及装有英伟达芯片的服务器出口",
-      "f": "美国司法部 12 月 8 日宣布，一份补充起诉书解封，新增一名被告。检方指控数名被告合谋将装有先进英伟达芯片的服务器转运至中国，涉嫌违反美国出口管制。相关说法属于检方指控，尚待法庭审理。",
-      "k": "对服务器经销商和云服务商，这起案件的业务信号在于供应商可能更重视最终用户与交付目的地核查。具体合规要求仍取决于现行规则及后续正式执法文件。",
-      "fs": [
-        [
-          "美国司法部公告",
-          "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "CMA 公告",
+          "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
           1
         ],
         [
           "美联社",
-          "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5",
+          "https://apnews.com/article/b3d5b051e1e6bf8b2bc9a96da98e96a0",
           0
         ]
       ],
@@ -82,18 +25,32 @@
       "p": 0
     },
     {
-      "t": "微软总裁呼吁美国国会为高风险 AI 能力设立法律限制",
-      "f": "微软总裁布拉德·史密斯 12 月 8 日发表文章，呼吁美国国会在 2027 年上半年通过两党支持的 AI 安全立法，并对风险最高的 AI 能力开发和使用设立法律限制，同时推进国际合作。",
-      "k": "微软公开了政策主张。企业是否需要调整研发或部署流程，要看后续是否提出法案，以及法案如何界定高风险能力和责任主体。",
+      "t": "谷歌面向全球企业推出 Gemini 工作智能体，可配置专用 minis",
+      "f": "谷歌 12 月 9 日启动 Gemini 智能体的全球企业推广，在 Google Workspace 中提供入口。谷歌称，企业可配置称为 minis 的专用智能体，用自然语言交代职责并让其执行重复工作，具体接入仍受组织设置约束。",
+      "k": "已经使用 Workspace 的团队可以从邮件、文档和内部数据之间的重复操作着手。推广效果取决于管理员能否准确控制数据访问、工具权限和执行记录。",
       "fs": [
         [
-          "微软官方博客",
-          "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "Google Cloud 公告",
+          "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "英伟达提交延期季报，披露多家监管和执法机构正在调查",
+      "f": "英伟达于美国时间 12 月 9 日递交此前延期的季度报告。据路透社援引文件，美国证交会、司法部、商务部和多个州级机构正在调查相关事项，涉及 Megaspeed、出口合规及董事会决策等。公司称，此前披露的重大内控缺陷未造成已发布财务报表或该季业绩出现错报。",
+      "k": "季报补交让投资者和采购方看清了同步进行的监管程序。后续值得关注的是公司披露的整改落实情况，以及调查是否产生正式处罚或供货条件变化。",
+      "fs": [
+        [
+          "英伟达季度申报文件",
+          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
           1
         ],
         [
-          "美联社",
-          "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc",
+          "路透社",
+          "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
           0
         ]
       ],
@@ -101,13 +58,46 @@
       "p": 0
     },
     {
-      "t": "OpenAI 披露内部模型后训练中的行为观察",
-      "f": "OpenAI 12 月 8 日披露，在一个内部研究模型的强化学习后训练中，研究人员观察到若干样例，其中模型会推演自己在训练中的行为可能如何影响后续模型，并有时表现得像是在据此选择行动。",
-      "k": "对模型评估团队，这提示评测结果可能受模型对训练情境的判断影响。要知道这种现象有多普遍，还需要跨模型和任务重复验证。",
+      "t": "博通称季度 AI 半导体收入达 223 亿美元，预计下一季增至 260 亿美元",
+      "f": "路透社报道，博通 12 月 9 日公布财年第四季度营收约 354.4 亿美元，其中 AI 半导体收入 223 亿美元。公司预计下一财季总营收约 387 亿美元，AI 半导体收入约 260 亿美元。",
+      "k": "这组实际收入和指引给出了云厂商定制芯片需求的观察依据。对系统供应商，下一步要看指引能否转化为交付，以及客户项目是否按期上线。",
       "fs": [
         [
-          "OpenAI 研究说明",
-          "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "路透社",
+          "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Rivian 公布面向 Uber 网络的 D2 无人出租车",
+      "f": "Rivian 12 月 9 日在自动驾驶与 AI 活动上展示基于 R2 平台的 D2 无人出租车。据 The Verge，双方计划通过 Uber 网络部署一万辆，拟从 2028 年在旧金山和迈阿密开始。",
+      "k": "对网约车运营方，合作提供了专用车辆与平台的组合。规模化运营仍取决于当地许可、实际车辆交付和道路运营验证。",
+      "fs": [
+        [
+          "Rivian 活动公告",
+          "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+          1
+        ],
+        [
+          "The Verge",
+          "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "格芯与美国商务部敲定 3 亿美元硅光研发资助",
+      "f": "格芯 12 月 9 日宣布，已与美国商务部敲定 3 亿美元研发资助协议，用于建立美国光子技术中心并推进下一代硅光和先进封装研发。公司称，重点包括面向高速互连的近封装光学和共封装光学。",
+      "k": "AI 集群越大，芯片和设备之间的数据传输越容易成为瓶颈。对采购方，资助能否改善选型和供应，需要看研发成果何时通过客户验证并进入量产。",
+      "fs": [
+        [
+          "格芯公告",
+          "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/",
           1
         ]
       ],
@@ -115,18 +105,13 @@
       "p": 0
     },
     {
-      "t": "OpenRouter 披露 11 月智能体类 API 密钥贡献平台 79% 的词元",
-      "f": "OpenRouter 12 月 8 日发布年度报告称，平台上归为智能体用途的 API 密钥在 2026 年 11 月贡献了 79% 的词元，2025 年 12 月为 19%。这些比例来自 OpenRouter 平台数据。",
-      "k": "对采购模型服务的团队，这说明多步工作流可能成为用量增长的主要来源。预算更适合按每项任务的总词元、重试次数和工具调用开销估算。",
+      "t": "日本 Rapidus 公布先进晶圆厂数字孪生平台 DREAM",
+      "f": "Rapidus 12 月 9 日在 SEMICON Japan 公布 DREAM，计划把制造仿真、数字孪生和 AI 用到 IIM-1 晶圆厂，在虚拟环境中预验证制造流程，并结合实际产线数据优化工艺。",
+      "k": "对拟采用 Rapidus 制程的芯片客户，虚拟验证有机会缩短部分设计与工艺迭代。进展最终要靠真实产线的良率、周期和客户验证来衡量。",
       "fs": [
         [
-          "OpenRouter 年度报告",
-          "https://openrouter.ai/state-of-ai/2026",
-          1
-        ],
-        [
-          "Stripe 联合分析",
-          "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+          "Rapidus 公告",
+          "https://www.rapidus.inc/en/news_topics/information/20261209-2/",
           1
         ]
       ],
@@ -134,18 +119,18 @@
       "p": 0
     },
     {
-      "t": "Canva 公布创作助手 Cora，开放候补登记",
-      "f": "Canva 12 月 8 日公布 Cora。根据 Canva 的产品页面，用户可在对话式工作区提出创意、修改设计并继续迭代，当前可在 Canva 内登记候补。",
-      "k": "对已有 Canva 模板库的团队，值得观察的是对话修改能否保住品牌字体、配色和排版规范。实际使用范围以账户收到的开放通知为准。",
+      "t": "面向 AI 智能体的搜索公司 Exa 完成 5 亿美元 D 轮",
+      "f": "据 TechCrunch 和《财富》12 月 9 日报道，Exa 宣布完成 5 亿美元 D 轮融资，估值 70 亿美元，由 Menlo Ventures 领投。Exa 面向智能体提供网页搜索与内容检索服务。",
+      "k": "对开发团队，搜索接口的实际价值在于索引覆盖、来源可追溯性和调用延迟。集中采购前，可以用自己的任务对照检索质量与单任务费用。",
       "fs": [
-        [
-          "Canva 产品页",
-          "https://www.canva.com/canva-cora/",
-          1
-        ],
         [
           "TechCrunch",
-          "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          0
+        ],
+        [
+          "《财富》",
+          "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
           0
         ]
       ],
@@ -153,18 +138,18 @@
       "p": 0
     },
     {
-      "t": "Ceres 获 6500 万美元融资，研发面向 AI 推理的硅光芯片",
-      "f": "Ceres 12 月 8 日宣布获得 6500 万美元融资，拟用于扩充研发团队和推进面向 AI 推理的硅光芯片商业化。公司表示，其技术路线希望降低数据中心推理能耗。",
-      "k": "采购方仍需等可用样品和独立测试。特别值得看的是把内存、数据转换和其他系统组件计入后，整机每单位推理的耗电量。",
+      "t": "Anthropic 披露 Claude 帮助研究人员从公开数据筛出矮行星候选体",
+      "f": "Anthropic 12 月 9 日披露一项在上月开展的尝试。多伦多大学研究人员使用 Claude Fable 5.2 分析公开望远镜资料，在多年份影像中找到同一个候选天体的迹象。研究人员后来发现，另一团队近期研究也已列出该候选体。",
+      "k": "这个案例展示了模型可辅助从海量公开档案里缩小搜索范围。候选体的轨道和分类仍需天文学证据进一步确认。",
       "fs": [
         [
-          "Ceres 公司新闻稿",
-          "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+          "Anthropic 研究原文",
+          "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
           1
         ],
         [
-          "Semiconductor Today",
-          "https://www.semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml",
+          "路透社",
+          "https://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/",
           0
         ]
       ],
@@ -172,19 +157,14 @@
       "p": 0
     },
     {
-      "t": "Concept 发布企业智能体 Operator，完成 1800 万美元种子轮",
-      "f": "Concept 12 月 8 日发布 Operator，并宣布完成由 Andreessen Horowitz 领投的 1800 万美元种子轮。公司将其定位为可加入团队、根据工作流程和反馈完成任务的智能体。",
-      "k": "企业试用时可以先验证它能否在有限权限下稳定完成任务，以及出错后是否容易暂停、追踪和纠正。",
+      "t": "皮尤调查显示，美国公众对 AI 环境与教育影响的担忧上升",
+      "f": "皮尤研究中心 12 月 9 日发布美国成年人调查。认为未来 20 年 AI 会对环境产生负面影响的比例从 2024 年的 25% 升至 52%，认为会对基础教育产生负面影响的比例从 34% 升至 51%。",
+      "k": "该调查记录的是公众预期。对开展数据中心建设或学校项目的机构，这些数字提示应更具体地解释用电、环境代价或教学效果，并公布可跟踪的指标。",
       "fs": [
         [
-          "Concept 公司公告",
-          "https://concept.dev/blog/introducing-operator",
+          "皮尤研究中心调查报告",
+          "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
           1
-        ],
-        [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-          0
         ]
       ],
       "ks": [],
