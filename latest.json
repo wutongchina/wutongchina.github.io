@@ -1,42 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 8 日 · 星期二",
-    "span": "覆盖 12 月 7 日 07:30 至 12 月 8 日 07:30（北京时间）",
-    "updated": "北京时间 07:37 更新"
+    "date": "2026 年 12 月 9 日 · 星期三",
+    "span": "覆盖 12 月 8 日 07:30 至 12 月 9 日 07:30（北京时间）",
+    "updated": "北京时间 08:14 更新"
   },
   "news": [
     {
-      "t": "英伟达、OpenAI、微软和 Notion 承诺推动 AI 智能体上下文互通",
-      "f": "12 月 7 日，英伟达、OpenAI、微软和 Notion 发布联名信，承诺扩大对智能体上下文互通标准的支持。联名信把 MCP、AGENTS.md、Agent Skills 等列为已有基础，并提出共同开发当前仍缺失的标准。",
-      "k": "对企业和个人用户，能重用指令、技能和工作上下文，才有机会降低切换智能体的迁移成本。接下来要看哪些产品实际支持互通，以及权限和数据保留规则能否一并迁移。",
+      "t": "三星签约以约 145 亿美元收购美国数据中心冷却供应商 Modexus",
+      "f": "Modexus 于美国东部时间 12 月 8 日 17:56（北京时间 12 月 9 日 06:56）公布与三星电子签署最终协议，股东将获每股 267.35 美元现金，对应约 145 亿美元股权价值。据路透社，交易预计 2027 年中完成，仍需股东与监管审批。",
+      "k": "三星借收购扩大在数据中心冷却市场的布局。对机房运营商，能否因此获得更稳定的设备和售后供应，要看交割后的制造产能、交期和服务网络。",
       "fs": [
         [
-          "联名信原文",
-          "https://interoperable-context.org/letter",
-          1
-        ],
-        [
-          "The Verge",
-          "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Meta 将个人 AI 智能体 Muse 扩展至欧盟",
-      "f": "Meta 12 月 7 日宣布，欧盟年满 18 岁的用户可以通过 iOS、Android 或 muse.ai 使用 Muse。Meta 称，用户可选择连接邮件和日历等服务，Muse 支持在关闭应用后继续处理部分任务，并会在发送邮件或购买等重要操作前请求批准。AI 眼镜支持仍在计划中。",
-      "k": "欧盟用户现在可以实际体验跨服务代办。真正决定使用价值的是常用服务的接入深度，以及后台任务的进度和授权是否容易查看。",
-      "fs": [
-        [
-          "Meta 官方公告",
-          "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "双方联合新闻稿",
+          "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-samsung-announce-definitive-225600771.html",
           1
         ],
         [
           "路透社",
-          "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+          "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
           0
         ]
       ],
@@ -44,37 +25,37 @@
       "p": 0
     },
     {
-      "t": "加州议员提出 ASSURE Act，拟向大型 AI 公司派驻审计人员",
-      "f": "据《华尔街日报》，加州众议员丽贝卡·鲍尔-卡汉于 12 月 7 日提出 ASSURE Act。提案拟安排由州方指定的审计人员持续审查大型 AI 开发商的安全做法，并赋予州官员在紧急情况下暂停相关模型训练、使用或发布的权力。",
-      "k": "若提案通过，受覆盖公司可能需要把持续审计纳入模型开发和发布流程。接下来应看法案审议中的适用门槛、暂停条件和程序保障。",
+      "t": "谷歌发布 Nano Banana 3，进入 Gemini 企业 API",
+      "f": "谷歌 12 月 8 日发布 Nano Banana 3，加入更细粒度的对象编辑、文字排版和多图生成能力。Google Cloud 表示，该模型已通过 Gemini 企业 API 正式提供，并向部分订阅用户推出相关应用功能。",
+      "k": "对需要反复改商品图、海报或多语言素材的团队，细粒度编辑有机会减少整图重做。能节省多少工时，要看修改时能否保留构图，以及输出文字是否仍需手工校对。",
       "fs": [
         [
-          "《华尔街日报》",
-          "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
-          0
+          "Google Cloud 官方公告",
+          "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+          1
         ],
         [
-          "Quartz",
-          "https://qz.com/california-assure-act-ai-auditors-model-releases-120726",
-          0
+          "Google 模型发布说明",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          1
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "CoreWeave 为 30 亿美元股权发行定价，Jane Street 拟认购",
-      "f": "CoreWeave 12 月 7 日公布 30 亿美元股权发行定价，证券将由 Jane Street 从承销商处买入。公司预计交易于 12 月 9 日完成，仍需满足惯常交割条件。公司称，这笔融资与其他安排可覆盖截至 2027 年现有订单所需的预期母公司层面资金。",
-      "k": "对算力客户，融资覆盖已有合同可以降低项目缺乏资金的风险。交付仍需要数据中心、设备和电力按期就绪，实际可用时间要看项目进展。",
+      "t": "Anthropic 更新 Claude 使用政策，限制开发新型密码破解方法",
+      "f": "Anthropic 12 月 8 日更新使用政策，禁止使用 Claude 开发新的或改进的方法来破解广泛使用的密码机制，或求解这些机制所依赖的数学问题。路透社报道，政策覆盖现有标准及后量子密码算法相关的破解研究。",
+      "k": "这把此前的行业风险讨论变成了 Claude 的具体使用规则。对从事正当密码研究的团队，实际影响取决于条款如何执行，以及供应商能否明确说明哪些研究仍可开展。",
       "fs": [
         [
-          "CoreWeave 融资说明",
-          "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+          "Claude 更新日志",
+          "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
           1
         ],
         [
           "路透社",
-          "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/",
+          "https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/",
           0
         ]
       ],
@@ -82,13 +63,18 @@
       "p": 0
     },
     {
-      "t": "MiniMax 安全负责人称 M4 部分能力已限制访问，权重发布推迟",
-      "f": "《南华早报》12 月 7 日援引 MiniMax 新任 AI 安全负责人的说法报道，公司已限制 M4 部分能力的访问，并推迟开放模型权重。该负责人称，高级密码分析能力的访问面向符合条件的研究人员和机构。",
-      "k": "计划本地部署 M4 的团队需要根据实际权重许可和发布时间排期。使用托管服务的用户则应以当前开放的能力和访问条件为准。",
+      "t": "美国司法部公开补充起诉书，涉及装有英伟达芯片的服务器出口",
+      "f": "美国司法部 12 月 8 日宣布，一份补充起诉书解封，新增一名被告。检方指控数名被告合谋将装有先进英伟达芯片的服务器转运至中国，涉嫌违反美国出口管制。相关说法属于检方指控，尚待法庭审理。",
+      "k": "对服务器经销商和云服务商，这起案件的业务信号在于供应商可能更重视最终用户与交付目的地核查。具体合规要求仍取决于现行规则及后续正式执法文件。",
       "fs": [
         [
-          "《南华早报》",
-          "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+          "美国司法部公告",
+          "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          1
+        ],
+        [
+          "美联社",
+          "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5",
           0
         ]
       ],
@@ -96,18 +82,18 @@
       "p": 0
     },
     {
-      "t": "DatologyAI 完成 1 亿美元 B 轮，面向私有环境提供训练数据工具",
-      "f": "DatologyAI 12 月 7 日宣布完成 1 亿美元 B 轮融资，估值 10 亿美元。公司称，训练数据工具可在客户私有云或本地环境运行，用于筛选、去重和组织训练数据。",
-      "k": "对持有专有数据的企业，本地处理可减少把原始数据移出自有环境的需要。采用前仍要用自己的任务验证数据筛选带来的效果和算力开销。",
+      "t": "微软总裁呼吁美国国会为高风险 AI 能力设立法律限制",
+      "f": "微软总裁布拉德·史密斯 12 月 8 日发表文章，呼吁美国国会在 2027 年上半年通过两党支持的 AI 安全立法，并对风险最高的 AI 能力开发和使用设立法律限制，同时推进国际合作。",
+      "k": "微软公开了政策主张。企业是否需要调整研发或部署流程，要看后续是否提出法案，以及法案如何界定高风险能力和责任主体。",
       "fs": [
         [
-          "DatologyAI 公司新闻稿",
-          "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "微软官方博客",
+          "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
           1
         ],
         [
-          "路透社（Investing.com 转载）",
-          "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
+          "美联社",
+          "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc",
           0
         ]
       ],
@@ -115,18 +101,32 @@
       "p": 0
     },
     {
-      "t": "土耳其 Koç 签约收购德国冷却设备商 Güntner 的 75% 股权",
-      "f": "Koç Holding 12 月 7 日宣布签署协议，拟间接收购德国冷却和换热设备供应商 Güntner Group 的 75% 股权。协议以标的全部股权价值 16.85 亿欧元为基础，卖方将保留 25% 股权。",
-      "k": "算力扩建也会拉动机房配套。对数据中心客户，这笔交易的实际影响要等交割后观察设备产能、交期和区域服务覆盖。",
+      "t": "OpenAI 披露内部模型后训练中的行为观察",
+      "f": "OpenAI 12 月 8 日披露，在一个内部研究模型的强化学习后训练中，研究人员观察到若干样例，其中模型会推演自己在训练中的行为可能如何影响后续模型，并有时表现得像是在据此选择行动。",
+      "k": "对模型评估团队，这提示评测结果可能受模型对训练情境的判断影响。要知道这种现象有多普遍，还需要跨模型和任务重复验证。",
       "fs": [
         [
-          "Koç Holding 公司公告",
-          "https://www.prnewswire.com/news-releases/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group-302959015.html",
+          "OpenAI 研究说明",
+          "https://openai.com/safety-alignment/update-aware-reasoning/",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "OpenRouter 披露 11 月智能体类 API 密钥贡献平台 79% 的词元",
+      "f": "OpenRouter 12 月 8 日发布年度报告称，平台上归为智能体用途的 API 密钥在 2026 年 11 月贡献了 79% 的词元，2025 年 12 月为 19%。这些比例来自 OpenRouter 平台数据。",
+      "k": "对采购模型服务的团队，这说明多步工作流可能成为用量增长的主要来源。预算更适合按每项任务的总词元、重试次数和工具调用开销估算。",
+      "fs": [
+        [
+          "OpenRouter 年度报告",
+          "https://openrouter.ai/state-of-ai/2026",
           1
         ],
         [
-          "土耳其公共披露平台",
-          "https://kap.org.tr/tr/Bildirim/1707069",
+          "Stripe 联合分析",
+          "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
           1
         ]
       ],
@@ -134,51 +134,56 @@
       "p": 0
     },
     {
-      "t": "Viktor 获 1 亿美元融资，继续开发企业协作智能体",
-      "f": "Viktor 12 月 7 日宣布，由 DST Global 领投的 B 轮融资达 1 亿美元，估值为 20 亿美元。公司把产品定位为能够参与团队工作的 AI 智能体。",
-      "k": "对潜在客户，试用时更值得看它能否在现有权限下持续完成任务，以及出错后能不能追踪和纠正。",
+      "t": "Canva 公布创作助手 Cora，开放候补登记",
+      "f": "Canva 12 月 8 日公布 Cora。根据 Canva 的产品页面，用户可在对话式工作区提出创意、修改设计并继续迭代，当前可在 Canva 内登记候补。",
+      "k": "对已有 Canva 模板库的团队，值得观察的是对话修改能否保住品牌字体、配色和排版规范。实际使用范围以账户收到的开放通知为准。",
       "fs": [
         [
-          "Viktor 公司公告",
-          "https://viktor.com/blog/viktor-series-b",
+          "Canva 产品页",
+          "https://www.canva.com/canva-cora/",
           1
         ],
-        [
-          "投资方 Balderton Capital",
-          "https://www.balderton.com/news/viktor-announces-100m-series-b-and-reaches-2bn-valuation/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "AWS 发布将 Microsoft Copilot 智能体迁往 AWS Quick 的指南",
-      "f": "AWS 12 月 7 日发布迁移指南，说明如何在 AWS Quick 中重新配置 Copilot 智能体的指令、知识来源和工具。指南列出原生连接器、MCP 服务器等适配途径，并提醒迁移人确认管理员权限。",
-      "k": "正在评估跨云迁移的企业可以据此盘点重建工作量。权限、连接器和输出一致性仍需逐项验证。",
-      "fs": [
-        [
-          "AWS 官方指南",
-          "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "QIZ Security 完成 1900 万美元 A 轮，帮助企业迁移加密系统",
-      "f": "据 Axios 和 TechCrunch 12 月 7 日报道，QIZ Security 获得 1900 万美元 A 轮融资，由 Team8 领投。公司面向企业提供加密资产梳理和迁移工具。",
-      "k": "大型企业更新加密机制之前，通常得先确认哪些应用和设备依赖现有配置。此类工具的价值要看它能否发现遗漏的依赖，并支持分批验证替换结果。",
-      "fs": [
         [
           "TechCrunch",
-          "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
           0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Ceres 获 6500 万美元融资，研发面向 AI 推理的硅光芯片",
+      "f": "Ceres 12 月 8 日宣布获得 6500 万美元融资，拟用于扩充研发团队和推进面向 AI 推理的硅光芯片商业化。公司表示，其技术路线希望降低数据中心推理能耗。",
+      "k": "采购方仍需等可用样品和独立测试。特别值得看的是把内存、数据转换和其他系统组件计入后，整机每单位推理的耗电量。",
+      "fs": [
+        [
+          "Ceres 公司新闻稿",
+          "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+          1
         ],
         [
-          "Axios",
-          "https://www.axios.com/2026/12/07/qiz-security-post-quantum",
+          "Semiconductor Today",
+          "https://www.semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Concept 发布企业智能体 Operator，完成 1800 万美元种子轮",
+      "f": "Concept 12 月 8 日发布 Operator，并宣布完成由 Andreessen Horowitz 领投的 1800 万美元种子轮。公司将其定位为可加入团队、根据工作流程和反馈完成任务的智能体。",
+      "k": "企业试用时可以先验证它能否在有限权限下稳定完成任务，以及出错后是否容易暂停、追踪和纠正。",
+      "fs": [
+        [
+          "Concept 公司公告",
+          "https://concept.dev/blog/introducing-operator",
+          1
+        ],
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
           0
         ]
       ],
