@@ -1,23 +1,18 @@
 {
   "issue": {
-    "date": "2026 年 12 月 10 日 · 星期四",
-    "span": "覆盖 12 月 9 日 07:30 至 12 月 10 日 07:30（北京时间）",
-    "updated": "北京时间 07:36 更新"
+    "date": "2026 年 12 月 11 日 · 星期五",
+    "span": "覆盖 2026 年 12 月 10 日 07:30 至 12 月 11 日 07:30（北京时间）",
+    "updated": "北京时间 07:46 更新"
   },
   "news": [
     {
-      "t": "英国竞争监管机构调查 WhatsApp 对第三方 AI 智能体的限制",
-      "f": "英国竞争与市场管理局（CMA）12 月 9 日对 Meta 启动调查，关注 WhatsApp 限制第三方 AI 助手和智能体、同时提供自家服务的做法。CMA 表示倾向采取临时措施，要求恢复此前的接入条件，仍将听取 Meta 和相关第三方意见。",
-      "k": "对依赖 WhatsApp 获客的智能体开发者，临时措施如果实施，可能先恢复接触用户的渠道。能否长期接入以及适用哪些条件，还取决于最终决定。",
+      "t": "中央经济工作会议部署继续推进「人工智能+」",
+      "f": "中央经济工作会议于 12 月 9 日至 10 日举行。据新华社 10 日发布的通稿，会议提出继续推进「人工智能+」，加强对就业影响的监测评估，并完善人工智能治理。",
+      "k": "应用推广和就业影响评估同时进入政策部署。对用工密集行业，接下来值得跟踪的是行业配套措施会监测哪些岗位、如何衡量岗位或工时变化。",
       "fs": [
         [
-          "CMA 公告",
-          "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-          1
-        ],
-        [
-          "美联社",
-          "https://apnews.com/article/b3d5b051e1e6bf8b2bc9a96da98e96a0",
+          "新华社",
+          "https://www.news.cn/politics/20261210/9b680b6d894b41ca8417ce2331720095/c.html",
           0
         ]
       ],
@@ -25,13 +20,13 @@
       "p": 0
     },
     {
-      "t": "谷歌面向全球企业推出 Gemini 工作智能体，可配置专用 minis",
-      "f": "谷歌 12 月 9 日启动 Gemini 智能体的全球企业推广，在 Google Workspace 中提供入口。谷歌称，企业可配置称为 minis 的专用智能体，用自然语言交代职责并让其执行重复工作，具体接入仍受组织设置约束。",
-      "k": "已经使用 Workspace 的团队可以从邮件、文档和内部数据之间的重复操作着手。推广效果取决于管理员能否准确控制数据访问、工具权限和执行记录。",
+      "t": "Claude Duet 取消候补名单，向多档付费用户开放",
+      "f": "Anthropic 宣布，Claude Duet 结束研究预览，在 150 多个国家和地区向 Pro、Max、Ultra 和 Team 订阅用户开放，用户无需加入候补名单。",
+      "k": "付费团队可以更快用真实工作任务验证智能体的效果。能否扩大使用规模，还取决于团队如何划分应用访问权限，以及哪些操作需要人工确认。",
       "fs": [
         [
-          "Google Cloud 公告",
-          "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "Anthropic",
+          "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
           1
         ]
       ],
@@ -39,32 +34,13 @@
       "p": 0
     },
     {
-      "t": "英伟达提交延期季报，披露多家监管和执法机构正在调查",
-      "f": "英伟达于美国时间 12 月 9 日递交此前延期的季度报告。据路透社援引文件，美国证交会、司法部、商务部和多个州级机构正在调查相关事项，涉及 Megaspeed、出口合规及董事会决策等。公司称，此前披露的重大内控缺陷未造成已发布财务报表或该季业绩出现错报。",
-      "k": "季报补交让投资者和采购方看清了同步进行的监管程序。后续值得关注的是公司披露的整改落实情况，以及调查是否产生正式处罚或供货条件变化。",
-      "fs": [
-        [
-          "英伟达季度申报文件",
-          "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "博通称季度 AI 半导体收入达 223 亿美元，预计下一季增至 260 亿美元",
-      "f": "路透社报道，博通 12 月 9 日公布财年第四季度营收约 354.4 亿美元，其中 AI 半导体收入 223 亿美元。公司预计下一财季总营收约 387 亿美元，AI 半导体收入约 260 亿美元。",
-      "k": "这组实际收入和指引给出了云厂商定制芯片需求的观察依据。对系统供应商，下一步要看指引能否转化为交付，以及客户项目是否按期上线。",
+      "t": "融资延迟，Nscale 暂停西弗吉尼亚 AI 园区施工",
+      "f": "路透社 12 月 10 日报道，Nscale 因融资延迟，将暂时停止为 Anthropic 建设的西弗吉尼亚州 AI 园区施工。报道未给出确定的复工日期。",
+      "k": "融资进度会直接影响这批算力何时能交付。判断影响范围，需要看融资能否落实、施工何时恢复，以及客户是否调整算力采购安排。",
       "fs": [
         [
           "路透社",
-          "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+          "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
           0
         ]
       ],
@@ -72,18 +48,84 @@
       "p": 0
     },
     {
-      "t": "Rivian 公布面向 Uber 网络的 D2 无人出租车",
-      "f": "Rivian 12 月 9 日在自动驾驶与 AI 活动上展示基于 R2 平台的 D2 无人出租车。据 The Verge，双方计划通过 Uber 网络部署一万辆，拟从 2028 年在旧金山和迈阿密开始。",
-      "k": "对网约车运营方，合作提供了专用车辆与平台的组合。规模化运营仍取决于当地许可、实际车辆交付和道路运营验证。",
+      "t": "英国发布前沿 AI 安全最佳实践草案",
+      "f": "英国人工智能安全研究所发布三份自愿性最佳实践草案，涉及高风险内部部署的监测、AI 研发自动化的披露，以及如何记录模型风险。",
+      "k": "草案把开发商内部使用模型及其风险记录纳入讨论。实际影响取决于企业是否自愿采用，以及这些做法是否进入后续正式规则。",
       "fs": [
         [
-          "Rivian 活动公告",
-          "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+          "英国政府",
+          "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
           1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "谷歌推出实时与批量两款 Gemini 转写模型",
+      "f": "谷歌发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别用于实时流式转写和长音频批量转写。两款均支持最多 1,000 个自定义词条，可通过 API 和 Google AI Studio 使用。",
+      "k": "客服字幕和录音处理可以分别选择低延迟与批量方案。专有词条对人名和行业术语较多的场景尤其有用，仍需用真实录音评估噪声和多人交谈下的误识别率。",
+      "fs": [
+        [
+          "Google",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          1
+        ],
+        [
+          "Google DeepMind 模型卡",
+          "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Meta 为商用 Muse 接入 Adobe、HubSpot 等工具",
+      "f": "Meta 公布面向企业的 Muse 新集成，合作平台包括 Adobe、HubSpot、Zendesk 和 Hootsuite。Meta 还计划测试提供更高用量的 Meta One 专业方案。",
+      "k": "连接覆盖营销、销售和客服，可能减少在应用之间搬运信息的工作。采购方可以先核对各连接能读取或修改哪些数据，再评估是否接入客户资料。",
+      "fs": [
+        [
+          "Meta",
+          "https://te-in.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse",
+          1
+        ],
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Black Forest Labs 收购 mimic robotics，成立机器人业务",
+      "f": "Black Forest Labs 宣布收购瑞士机器人公司 mimic robotics，并成立 Black Forest Labs Robotics。公司计划为制造商开发端到端系统，并通过开放权重和 API 等形式提供 FLUX 世界与动作模型。",
+      "k": "这为制造商提供了新的模型和系统供应选项。能否用于产线，仍要看实际工位的成功率、故障恢复和部署成本。",
+      "fs": [
+        [
+          "Black Forest Labs",
+          "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Apple HomeView 27.3 开放第三方对话式应用",
+      "f": "据 9to5Mac 和 The Verge 报道，Apple 发布 HomeView 27.3，新增对第三方对话式应用的支持。报道列举了 ChatGPT、Claude 和 Gemini 等可适配的服务。",
+      "k": "更新为家庭屏幕增加了选择，但各服务的实际可用性仍取决于对应应用的适配和上线。",
+      "fs": [
+        [
+          "9to5Mac",
+          "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+          0
         ],
         [
           "The Verge",
-          "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+          "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
           0
         ]
       ],
@@ -91,65 +133,18 @@
       "p": 0
     },
     {
-      "t": "格芯与美国商务部敲定 3 亿美元硅光研发资助",
-      "f": "格芯 12 月 9 日宣布，已与美国商务部敲定 3 亿美元研发资助协议，用于建立美国光子技术中心并推进下一代硅光和先进封装研发。公司称，重点包括面向高速互连的近封装光学和共封装光学。",
-      "k": "AI 集群越大，芯片和设备之间的数据传输越容易成为瓶颈。对采购方，资助能否改善选型和供应，需要看研发成果何时通过客户验证并进入量产。",
+      "t": "金融 AI 公司 Rogo 融资 4 亿美元",
+      "f": "Rogo 宣布完成 4 亿美元 E 轮融资，并称其年度经常性收入已超过 1 亿美元。路透社报道，本轮融资对应估值为 37.5 亿美元。",
+      "k": "融资规模和公司披露的收入指标反映了投资者对金融专业工具的预期。产品能否持续进入机构核心流程，还要看续约、使用范围以及数据访问和审计要求。",
       "fs": [
         [
-          "格芯公告",
-          "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "日本 Rapidus 公布先进晶圆厂数字孪生平台 DREAM",
-      "f": "Rapidus 12 月 9 日在 SEMICON Japan 公布 DREAM，计划把制造仿真、数字孪生和 AI 用到 IIM-1 晶圆厂，在虚拟环境中预验证制造流程，并结合实际产线数据优化工艺。",
-      "k": "对拟采用 Rapidus 制程的芯片客户，虚拟验证有机会缩短部分设计与工艺迭代。进展最终要靠真实产线的良率、周期和客户验证来衡量。",
-      "fs": [
-        [
-          "Rapidus 公告",
-          "https://www.rapidus.inc/en/news_topics/information/20261209-2/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "面向 AI 智能体的搜索公司 Exa 完成 5 亿美元 D 轮",
-      "f": "据 TechCrunch 和《财富》12 月 9 日报道，Exa 宣布完成 5 亿美元 D 轮融资，估值 70 亿美元，由 Menlo Ventures 领投。Exa 面向智能体提供网页搜索与内容检索服务。",
-      "k": "对开发团队，搜索接口的实际价值在于索引覆盖、来源可追溯性和调用延迟。集中采购前，可以用自己的任务对照检索质量与单任务费用。",
-      "fs": [
-        [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-          0
-        ],
-        [
-          "《财富》",
-          "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Anthropic 披露 Claude 帮助研究人员从公开数据筛出矮行星候选体",
-      "f": "Anthropic 12 月 9 日披露一项在上月开展的尝试。多伦多大学研究人员使用 Claude Fable 5.2 分析公开望远镜资料，在多年份影像中找到同一个候选天体的迹象。研究人员后来发现，另一团队近期研究也已列出该候选体。",
-      "k": "这个案例展示了模型可辅助从海量公开档案里缩小搜索范围。候选体的轨道和分类仍需天文学证据进一步确认。",
-      "fs": [
-        [
-          "Anthropic 研究原文",
-          "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "Rogo",
+          "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
           1
         ],
         [
           "路透社",
-          "https://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/",
+          "https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/",
           0
         ]
       ],
@@ -157,13 +152,13 @@
       "p": 0
     },
     {
-      "t": "皮尤调查显示，美国公众对 AI 环境与教育影响的担忧上升",
-      "f": "皮尤研究中心 12 月 9 日发布美国成年人调查。认为未来 20 年 AI 会对环境产生负面影响的比例从 2024 年的 25% 升至 52%，认为会对基础教育产生负面影响的比例从 34% 升至 51%。",
-      "k": "该调查记录的是公众预期。对开展数据中心建设或学校项目的机构，这些数字提示应更具体地解释用电、环境代价或教学效果，并公布可跟踪的指标。",
+      "t": "企业 AI 智能体管理平台 Runlayer 融资 9,000 万美元",
+      "f": "Runlayer 宣布完成由 ICONIQ 领投的 9,000 万美元 B 轮融资，累计融资 1.32 亿美元。公司面向企业提供 AI 智能体的集中管理和运行可见性工具。",
+      "k": "企业同时使用多个部门采购的智能体时，统一查看各工具能访问哪些系统、做过哪些操作，可以减少分散审计的工作。产品价值取决于它能覆盖多少真实工作流。",
       "fs": [
         [
-          "皮尤研究中心调查报告",
-          "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+          "Runlayer",
+          "https://www.runlayer.com/blog/series-b",
           1
         ]
       ],
