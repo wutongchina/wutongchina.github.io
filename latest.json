@@ -1,18 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 11 日 · 星期五",
-    "span": "覆盖 2026 年 12 月 10 日 07:30 至 12 月 11 日 07:30（北京时间）",
-    "updated": "北京时间 07:46 更新"
+    "date": "2026 年 12 月 12 日 · 星期六",
+    "span": "覆盖 2026 年 12 月 11 日 07:30 至 12 月 12 日 07:30（北京时间）",
+    "updated": "北京时间 08:07 更新"
   },
   "news": [
     {
-      "t": "中央经济工作会议部署继续推进「人工智能+」",
-      "f": "中央经济工作会议于 12 月 9 日至 10 日举行。据新华社 10 日发布的通稿，会议提出继续推进「人工智能+」，加强对就业影响的监测评估，并完善人工智能治理。",
-      "k": "应用推广和就业影响评估同时进入政策部署。对用工密集行业，接下来值得跟踪的是行业配套措施会监测哪些岗位、如何衡量岗位或工时变化。",
+      "t": "OpenAI 发布 GPT‑6.3 Astra，加入长时任务模式",
+      "f": "OpenAI 于美国当地时间 12 月 11 日发布 GPT‑6.3 Astra，开始在 ChatGPT、Codex 和 API 推出。模型可直接理解视频画面和声音，新增长时任务模式，可在同一问题上持续工作超过一天。",
+      "k": "研发团队可以尝试把需要反复运行、检查和修正的任务交给同一会话，减少中途重建上下文的成本。持续运行时间只是上限，是否值得替代人工分段操作，还要比较验收通过率和完成同类任务的总费用。",
       "fs": [
         [
-          "新华社",
-          "https://www.news.cn/politics/20261210/9b680b6d894b41ca8417ce2331720095/c.html",
+          "OpenAI",
+          "https://openai.com/index/introducing-gpt-6-3-astra/",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
           0
         ]
       ],
@@ -20,27 +25,32 @@
       "p": 0
     },
     {
-      "t": "Claude Duet 取消候补名单，向多档付费用户开放",
-      "f": "Anthropic 宣布，Claude Duet 结束研究预览，在 150 多个国家和地区向 Pro、Max、Ultra 和 Team 订阅用户开放，用户无需加入候补名单。",
-      "k": "付费团队可以更快用真实工作任务验证智能体的效果。能否扩大使用规模，还取决于团队如何划分应用访问权限，以及哪些操作需要人工确认。",
+      "t": "美国公布量子与半导体技术出口许可新规预览",
+      "f": "美国商务部工业与安全局于 12 月 11 日公开临时最终规则预览，拟对特定大型氦制冷系统、低温电子设计自动化软件、超稳谐振腔及背面供电相关软件和技术实施全球出口许可要求。预览文本显示，规则计划于 12 月 15 日正式刊登，并于刊登之日生效。",
+      "k": "受影响的供应商包括设备厂商，也包括向海外客户交付设计软件或提供技术支持的团队。具体订单是否需要许可，要看正式文本的技术门槛和适用例外。",
       "fs": [
         [
-          "Anthropic",
-          "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "美国《联邦公报》预览",
+          "https://public-inspection.federalregister.gov/2026-25447.pdf",
           1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+          0
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "融资延迟，Nscale 暂停西弗吉尼亚 AI 园区施工",
-      "f": "路透社 12 月 10 日报道，Nscale 因融资延迟，将暂时停止为 Anthropic 建设的西弗吉尼亚州 AI 园区施工。报道未给出确定的复工日期。",
-      "k": "融资进度会直接影响这批算力何时能交付。判断影响范围，需要看融资能否落实、施工何时恢复，以及客户是否调整算力采购安排。",
+      "t": "OpenAI 与 Anthropic 已回复欧盟 AI 办公室的信息要求",
+      "f": "欧盟委员会发言人 12 月 11 日表示，欧盟 AI 办公室已收到 OpenAI 与 Anthropic 对信息要求的回复，正在评估。路透社报道了这一进展。",
+      "k": "监管程序进入审阅企业材料的阶段，下一步要看欧盟是否公开评估结论或提出进一步要求。企业采购团队可以据此跟踪供应商可能新增的合规披露。",
       "fs": [
         [
           "路透社",
-          "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+          "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
           0
         ]
       ],
@@ -48,13 +58,32 @@
       "p": 0
     },
     {
-      "t": "英国发布前沿 AI 安全最佳实践草案",
-      "f": "英国人工智能安全研究所发布三份自愿性最佳实践草案，涉及高风险内部部署的监测、AI 研发自动化的披露，以及如何记录模型风险。",
-      "k": "草案把开发商内部使用模型及其风险记录纳入讨论。实际影响取决于企业是否自愿采用，以及这些做法是否进入后续正式规则。",
+      "t": "OpenAI 在上海设立中国内地首家子公司",
+      "f": "据科创板日报与路透社 12 月 11 日报道，奥链（上海）供应链管理有限公司已于 10 月 12 日在上海自贸区注册成立。OpenAI 发言人向路透社表示，设立该公司是为了支持供应链运营。",
+      "k": "本地实体可为采购和供应商协调提供落点。要判断硬件业务实际推进到哪一步，还要看后续的采购合作、产品公告和交付安排。",
       "fs": [
         [
-          "英国政府",
-          "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+          "科创板日报",
+          "https://api3.cls.cn/share/article/2560254?app=stib&os=ios&selected=&source=&sv=815",
+          0
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "ChatGPT 自定义 GPT 到达常规停用时间",
+      "f": "OpenAI 帮助中心列出的自定义 GPT 常规停用时间为北京时间 12 月 12 日 02:00。部分获准延期的企业工作区适用较晚日期，官方列出的迁移选项包括插件，部分长期工作也可迁入项目。",
+      "k": "依赖共享 GPT 的团队应验证替代方案的文件、访问权限和外部应用连接。旧配置能迁移多少，取决于账号和工作区可用的功能。",
+      "fs": [
+        [
+          "OpenAI 帮助中心",
+          "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
           1
         ]
       ],
@@ -62,104 +91,66 @@
       "p": 0
     },
     {
-      "t": "谷歌推出实时与批量两款 Gemini 转写模型",
-      "f": "谷歌发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别用于实时流式转写和长音频批量转写。两款均支持最多 1,000 个自定义词条，可通过 API 和 Google AI Studio 使用。",
-      "k": "客服字幕和录音处理可以分别选择低延迟与批量方案。专有词条对人名和行业术语较多的场景尤其有用，仍需用真实录音评估噪声和多人交谈下的误识别率。",
+      "t": "MiniMax 向特定机构和研究人员开放内部模型内测",
+      "f": "MiniMax 12 月 11 日宣布，内部模型 MIM 开启小范围内测，面向受信任的机构、企业和研究人员。公司表示，将在内测中继续评估模型能力并完善防护。",
+      "k": "定向开放让外部团队有机会补充评测。应用范围是否扩大，要看内测反馈和公司后续公布的准入条件。",
       "fs": [
         [
-          "Google",
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "MiniMax 投资者关系",
+          "https://ir.minimax.cn/news-events/new-releases",
           1
         ],
         [
-          "Google DeepMind 模型卡",
-          "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
-          1
+          "澎湃新闻",
+          "https://m.thepaper.cn/expressNews?contId=34591742",
+          0
         ]
       ],
       "ks": [],
       "p": 0
     },
     {
-      "t": "Meta 为商用 Muse 接入 Adobe、HubSpot 等工具",
-      "f": "Meta 公布面向企业的 Muse 新集成，合作平台包括 Adobe、HubSpot、Zendesk 和 Hootsuite。Meta 还计划测试提供更高用量的 Meta One 专业方案。",
-      "k": "连接覆盖营销、销售和客服，可能减少在应用之间搬运信息的工作。采购方可以先核对各连接能读取或修改哪些数据，再评估是否接入客户资料。",
+      "t": "美国临时拨款法案包含版权局负责人任命条款",
+      "f": "路透社 12 月 11 日报道，美国国会审议的临时拨款法案包含一项条款，拟授权总统任命美国版权局负责人。版权局此前曾就受版权保护的作品用于生成式 AI 训练发布报告。",
+      "k": "若条款成为法律，人事变动可能影响版权局后续研究和政策意见。具体训练争议仍由法院按案件事实裁判。",
       "fs": [
         [
-          "Meta",
-          "https://te-in.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse",
-          1
+          "路透社",
+          "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "雷鸟发布眼镜专用模型 RayNeo 4B，展示 iO+ 智能眼镜",
+      "f": "第一财经报道，雷鸟创新于 12 月 11 日发布面向智能眼镜的 40 亿参数模型 RayNeo 4B，并亮相第四代彩色光学系统。搭载该光学系统的双目全彩眼镜 iO+ 也在会上亮相，计划于 2027 年春季正式发布。",
+      "k": "眼镜能结合声音和实时环境理解请求，价值在于用户少掏一次手机。发布后值得验证的是复杂环境下的识别准确率、延迟和整机续航。",
+      "fs": [
+        [
+          "第一财经",
+          "https://www.yicai.com/brief/103479405.html",
+          0
         ],
+        [
+          "IT之家",
+          "https://www.ithome.com/1/040/750.htm",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Instinct 推出独立安卓应用，并开放 iOS 测试",
+      "f": "TechCrunch 于北京时间 12 月 11 日报道，AI 助手 Instinct 已推出独立安卓应用，并开放 iOS 测试版早期访问。公司称，其助手计划于 12 月 14 日在部分市场退出 WhatsApp，已有其他消息渠道可用。",
+      "k": "独立应用能降低单一消息平台政策变化带来的分发风险。用户迁移是否顺畅，还要看原有对话和功能能否衔接。",
+      "fs": [
         [
           "TechCrunch",
-          "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
           0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Black Forest Labs 收购 mimic robotics，成立机器人业务",
-      "f": "Black Forest Labs 宣布收购瑞士机器人公司 mimic robotics，并成立 Black Forest Labs Robotics。公司计划为制造商开发端到端系统，并通过开放权重和 API 等形式提供 FLUX 世界与动作模型。",
-      "k": "这为制造商提供了新的模型和系统供应选项。能否用于产线，仍要看实际工位的成功率、故障恢复和部署成本。",
-      "fs": [
-        [
-          "Black Forest Labs",
-          "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Apple HomeView 27.3 开放第三方对话式应用",
-      "f": "据 9to5Mac 和 The Verge 报道，Apple 发布 HomeView 27.3，新增对第三方对话式应用的支持。报道列举了 ChatGPT、Claude 和 Gemini 等可适配的服务。",
-      "k": "更新为家庭屏幕增加了选择，但各服务的实际可用性仍取决于对应应用的适配和上线。",
-      "fs": [
-        [
-          "9to5Mac",
-          "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
-          0
-        ],
-        [
-          "The Verge",
-          "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "金融 AI 公司 Rogo 融资 4 亿美元",
-      "f": "Rogo 宣布完成 4 亿美元 E 轮融资，并称其年度经常性收入已超过 1 亿美元。路透社报道，本轮融资对应估值为 37.5 亿美元。",
-      "k": "融资规模和公司披露的收入指标反映了投资者对金融专业工具的预期。产品能否持续进入机构核心流程，还要看续约、使用范围以及数据访问和审计要求。",
-      "fs": [
-        [
-          "Rogo",
-          "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "企业 AI 智能体管理平台 Runlayer 融资 9,000 万美元",
-      "f": "Runlayer 宣布完成由 ICONIQ 领投的 9,000 万美元 B 轮融资，累计融资 1.32 亿美元。公司面向企业提供 AI 智能体的集中管理和运行可见性工具。",
-      "k": "企业同时使用多个部门采购的智能体时，统一查看各工具能访问哪些系统、做过哪些操作，可以减少分散审计的工作。产品价值取决于它能覆盖多少真实工作流。",
-      "fs": [
-        [
-          "Runlayer",
-          "https://www.runlayer.com/blog/series-b",
-          1
         ]
       ],
       "ks": [],
