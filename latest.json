@@ -1,141 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 12 日 · 星期六",
-    "span": "覆盖 2026 年 12 月 11 日 07:30 至 12 月 12 日 07:30（北京时间）",
-    "updated": "北京时间 08:07 更新"
+    "date": "2026 年 12 月 13 日 · 星期日",
+    "span": "覆盖 2026 年 12 月 12 日 07:30 至 12 月 13 日 07:30（北京时间）",
+    "updated": "北京时间 07:41 更新"
   },
   "news": [
     {
-      "t": "OpenAI 发布 GPT‑6.3 Astra，加入长时任务模式",
-      "f": "OpenAI 于美国当地时间 12 月 11 日发布 GPT‑6.3 Astra，开始在 ChatGPT、Codex 和 API 推出。模型可直接理解视频画面和声音，新增长时任务模式，可在同一问题上持续工作超过一天。",
-      "k": "研发团队可以尝试把需要反复运行、检查和修正的任务交给同一会话，减少中途重建上下文的成本。持续运行时间只是上限，是否值得替代人工分段操作，还要比较验收通过率和完成同类任务的总费用。",
-      "fs": [
-        [
-          "OpenAI",
-          "https://openai.com/index/introducing-gpt-6-3-astra/",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国公布量子与半导体技术出口许可新规预览",
-      "f": "美国商务部工业与安全局于 12 月 11 日公开临时最终规则预览，拟对特定大型氦制冷系统、低温电子设计自动化软件、超稳谐振腔及背面供电相关软件和技术实施全球出口许可要求。预览文本显示，规则计划于 12 月 15 日正式刊登，并于刊登之日生效。",
-      "k": "受影响的供应商包括设备厂商，也包括向海外客户交付设计软件或提供技术支持的团队。具体订单是否需要许可，要看正式文本的技术门槛和适用例外。",
-      "fs": [
-        [
-          "美国《联邦公报》预览",
-          "https://public-inspection.federalregister.gov/2026-25447.pdf",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "OpenAI 与 Anthropic 已回复欧盟 AI 办公室的信息要求",
-      "f": "欧盟委员会发言人 12 月 11 日表示，欧盟 AI 办公室已收到 OpenAI 与 Anthropic 对信息要求的回复，正在评估。路透社报道了这一进展。",
-      "k": "监管程序进入审阅企业材料的阶段，下一步要看欧盟是否公开评估结论或提出进一步要求。企业采购团队可以据此跟踪供应商可能新增的合规披露。",
-      "fs": [
-        [
-          "路透社",
-          "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "OpenAI 在上海设立中国内地首家子公司",
-      "f": "据科创板日报与路透社 12 月 11 日报道，奥链（上海）供应链管理有限公司已于 10 月 12 日在上海自贸区注册成立。OpenAI 发言人向路透社表示，设立该公司是为了支持供应链运营。",
-      "k": "本地实体可为采购和供应商协调提供落点。要判断硬件业务实际推进到哪一步，还要看后续的采购合作、产品公告和交付安排。",
-      "fs": [
-        [
-          "科创板日报",
-          "https://api3.cls.cn/share/article/2560254?app=stib&os=ios&selected=&source=&sv=815",
-          0
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "ChatGPT 自定义 GPT 到达常规停用时间",
-      "f": "OpenAI 帮助中心列出的自定义 GPT 常规停用时间为北京时间 12 月 12 日 02:00。部分获准延期的企业工作区适用较晚日期，官方列出的迁移选项包括插件，部分长期工作也可迁入项目。",
-      "k": "依赖共享 GPT 的团队应验证替代方案的文件、访问权限和外部应用连接。旧配置能迁移多少，取决于账号和工作区可用的功能。",
-      "fs": [
-        [
-          "OpenAI 帮助中心",
-          "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "MiniMax 向特定机构和研究人员开放内部模型内测",
-      "f": "MiniMax 12 月 11 日宣布，内部模型 MIM 开启小范围内测，面向受信任的机构、企业和研究人员。公司表示，将在内测中继续评估模型能力并完善防护。",
-      "k": "定向开放让外部团队有机会补充评测。应用范围是否扩大，要看内测反馈和公司后续公布的准入条件。",
-      "fs": [
-        [
-          "MiniMax 投资者关系",
-          "https://ir.minimax.cn/news-events/new-releases",
-          1
-        ],
-        [
-          "澎湃新闻",
-          "https://m.thepaper.cn/expressNews?contId=34591742",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国临时拨款法案包含版权局负责人任命条款",
-      "f": "路透社 12 月 11 日报道，美国国会审议的临时拨款法案包含一项条款，拟授权总统任命美国版权局负责人。版权局此前曾就受版权保护的作品用于生成式 AI 训练发布报告。",
-      "k": "若条款成为法律，人事变动可能影响版权局后续研究和政策意见。具体训练争议仍由法院按案件事实裁判。",
-      "fs": [
-        [
-          "路透社",
-          "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "雷鸟发布眼镜专用模型 RayNeo 4B，展示 iO+ 智能眼镜",
-      "f": "第一财经报道，雷鸟创新于 12 月 11 日发布面向智能眼镜的 40 亿参数模型 RayNeo 4B，并亮相第四代彩色光学系统。搭载该光学系统的双目全彩眼镜 iO+ 也在会上亮相，计划于 2027 年春季正式发布。",
-      "k": "眼镜能结合声音和实时环境理解请求，价值在于用户少掏一次手机。发布后值得验证的是复杂环境下的识别准确率、延迟和整机续航。",
+      "t": "华为披露今年昇腾发货量已突破百万",
+      "f": "华为轮值董事长徐直军在 2026 全球核心供应伙伴大会致辞中表示，2026 年昇腾发货量已经突破百万，超过年初预期。第一财经和彭博社于 12 月 12 日报道了这项公司披露。",
+      "k": "对需要部署国产算力的云厂商和模型团队，发货规模扩大有助于增加采购选择。各型号供货、集群交付和软件适配决定了这些产品能在多大程度上转化为可用算力。",
       "fs": [
         [
           "第一财经",
-          "https://www.yicai.com/brief/103479405.html",
+          "https://www.yicai.com/news/103479632.html",
           0
         ],
         [
-          "IT之家",
-          "https://www.ithome.com/1/040/750.htm",
+          "彭博社（Moneycontrol 转载）",
+          "https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html",
           0
         ]
       ],
@@ -143,13 +25,132 @@
       "p": 0
     },
     {
-      "t": "Instinct 推出独立安卓应用，并开放 iOS 测试",
-      "f": "TechCrunch 于北京时间 12 月 11 日报道，AI 助手 Instinct 已推出独立安卓应用，并开放 iOS 测试版早期访问。公司称，其助手计划于 12 月 14 日在部分市场退出 WhatsApp，已有其他消息渠道可用。",
-      "k": "独立应用能降低单一消息平台政策变化带来的分发风险。用户迁移是否顺畅，还要看原有对话和功能能否衔接。",
+      "t": "美国签署拨款法案，版权局负责人任命程序改变",
+      "f": "白宫确认，美国总统于当地时间 12 月 12 日签署 H.R. 1520。法案纳入 H.R. 10204 的相关条款，规定美国版权局负责人由总统任命，并须经参议院同意。上一期报道的是法案审议，本次更新为签署成法。",
+      "k": "任命程序改变后，版权所有者与模型开发商可以关注新负责人提名及版权局后续政策意见。训练数据是否构成侵权，仍需由法院结合具体案件裁判。",
       "fs": [
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "白宫",
+          "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+          1
+        ],
+        [
+          "美国政府出版局",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/xhtml/BILLS-119hr1520eah.html",
+          1
+        ],
+        [
+          "美国国会记录",
+          "https://www.govinfo.gov/content/pkg/CREC-2026-09-14/pdf/CREC-2026-09-14.pdf#page=19",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "OpenAI 确认消费硬件推迟到 2027 年亮相",
+      "f": "《财富》报道，OpenAI 确认将原定于 2026 年进行的首款消费硬件公开展示推迟到 2027 年。该报道发表于北京时间 12 月 12 日，路透社随后跟进。",
+      "k": "推迟的是产品亮相，公开信息还不足以判断发售是否延后。对供应商和开发者，规格、供货节奏和配套接口仍要等正式公告。",
+      "fs": [
+        [
+          "财富",
+          "https://www.fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+          0
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "美国白宫发布联邦网络防御备忘录",
+      "f": "白宫于美国当地时间 12 月 11 日晚发布第 19 号国家安全总统备忘录，要求联邦机构在 30 天内建立并持续维护面向互联网的系统清单，在 90 天内评估清单内系统的风险。备忘录也部署了使用 AI 加强网络防御的相关工作。",
+      "k": "联邦机构需要先梳理资产并按风险排定整改顺序。后续对关键基础设施运营商的实际影响，要看相关部门发布的实施细则与资金条件。",
+      "fs": [
+        [
+          "白宫",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+          1
+        ],
+        [
+          "Federal News Network",
+          "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/?readmore=1",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "纳斯达克公布年度调整名单，CoreWeave 将被移出纳斯达克 100",
+      "f": "纳斯达克公布纳斯达克 100 指数年度调整名单，AI 云算力公司 CoreWeave 将被移出，Anthropic 将纳入，调整于 12 月 21 日美股开盘前生效。Anthropic 纳入此前已预告，本次新信息包括完整调入和调出名单。",
+      "k": "跟踪该指数的基金将按新名单调整持仓。对 CoreWeave 而言，指数资金变动和实际算力订单需要分别观察。",
+      "fs": [
+        [
+          "纳斯达克",
+          "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Axios 梳理两家头部 AI 实验室的模型发布节奏",
+      "f": "Axios 于 12 月 12 日发布一项基于公开公告的统计，将 OpenAI 与 Anthropic 分别命名的模型及不同档位独立计数。在这两家公司的样本中，9 月发布最密集。",
+      "k": "对频繁切换模型版本的团队，发布快意味着回归测试和迁移更频繁。统计将同系列不同档位分开计算，适合观察上线节奏，不能据此衡量每轮升级幅度。",
+      "fs": [
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/12/ai-models-pace-pinpoint",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "国际电子器件会议在旧金山进入首日议程",
+      "f": "IEEE 国际电子器件会议（IEDM）定于当地时间 12 月 12 日至 16 日举行，12 日中午起安排专题教程。大会预告的研究涉及先进晶体管和芯片堆叠等方向。",
+      "k": "这些研究关系到未来芯片的功耗、密度与封装方式。从论文走向产品，还需验证制造良率、可靠性和成本。",
+      "fs": [
+        [
+          "IEEE IEDM 议程",
+          "https://ieee-iedm.org/program/",
+          1
+        ],
+        [
+          "IEEE IEDM 预告",
+          "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Lead-Release-FINAL.pdf",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "白宫官员披露中美元首 G20 晚宴安排，先进芯片管制仍待后续动向",
+      "f": "路透社和美联社 12 月 12 日援引美方官员报道，美国总统将于佛罗里达州 G20 峰会结束时设晚宴，中美元首预计出席。美方官员称，预计不会在晚宴上发布重大消息。",
+      "k": "对芯片厂商和海外云服务商，短期采购安排仍取决于现行许可条件。若后续有政策调整，应以正式公告或许可文件为准。",
+      "fs": [
+        [
+          "路透社",
+          "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/",
+          0
+        ],
+        [
+          "美联社",
+          "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58",
           0
         ]
       ],
