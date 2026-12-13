@@ -1,66 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 13 日 · 星期日",
-    "span": "覆盖 2026 年 12 月 12 日 07:30 至 12 月 13 日 07:30（北京时间）",
-    "updated": "北京时间 07:41 更新"
+    "date": "2026 年 12 月 14 日 · 星期一",
+    "span": "覆盖 2026 年 12 月 13 日 07:30 至 12 月 14 日 07:30（北京时间）",
+    "updated": "北京时间 07:58 更新"
   },
   "news": [
     {
-      "t": "华为披露今年昇腾发货量已突破百万",
-      "f": "华为轮值董事长徐直军在 2026 全球核心供应伙伴大会致辞中表示，2026 年昇腾发货量已经突破百万，超过年初预期。第一财经和彭博社于 12 月 12 日报道了这项公司披露。",
-      "k": "对需要部署国产算力的云厂商和模型团队，发货规模扩大有助于增加采购选择。各型号供货、集群交付和软件适配决定了这些产品能在多大程度上转化为可用算力。",
+      "t": "三星缩小与 SK 海力士在高带宽内存市场的份额差距",
+      "f": "韩联社 12 月 13 日援引 Counterpoint Research 数据称，按 2026 年第三季度全球高带宽内存（HBM）收入计，SK 海力士占 44%，三星占 35%，美光占 21%。三星与 SK 海力士的差距由上年同期的 33 个百分点缩小至 9 个百分点。",
+      "k": "收入份额反映了产品组合和价格的共同变化。对 AI 加速卡厂商，采购选择能扩大多少，还要看不同供应商的 HBM4 产品能否通过客户认证并稳定交付。",
       "fs": [
         [
-          "第一财经",
-          "https://www.yicai.com/news/103479632.html",
+          "韩联社",
+          "https://en.yna.co.kr/view/AEN20261213001500320?section=economy-finance%2Feconomy",
           0
         ],
         [
-          "彭博社（Moneycontrol 转载）",
-          "https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国签署拨款法案，版权局负责人任命程序改变",
-      "f": "白宫确认，美国总统于当地时间 12 月 12 日签署 H.R. 1520。法案纳入 H.R. 10204 的相关条款，规定美国版权局负责人由总统任命，并须经参议院同意。上一期报道的是法案审议，本次更新为签署成法。",
-      "k": "任命程序改变后，版权所有者与模型开发商可以关注新负责人提名及版权局后续政策意见。训练数据是否构成侵权，仍需由法院结合具体案件裁判。",
-      "fs": [
-        [
-          "白宫",
-          "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
-          1
-        ],
-        [
-          "美国政府出版局",
-          "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/xhtml/BILLS-119hr1520eah.html",
-          1
-        ],
-        [
-          "美国国会记录",
-          "https://www.govinfo.gov/content/pkg/CREC-2026-09-14/pdf/CREC-2026-09-14.pdf#page=19",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "OpenAI 确认消费硬件推迟到 2027 年亮相",
-      "f": "《财富》报道，OpenAI 确认将原定于 2026 年进行的首款消费硬件公开展示推迟到 2027 年。该报道发表于北京时间 12 月 12 日，路透社随后跟进。",
-      "k": "推迟的是产品亮相，公开信息还不足以判断发售是否延后。对供应商和开发者，规格、供货节奏和配套接口仍要等正式公告。",
-      "fs": [
-        [
-          "财富",
-          "https://www.fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
-          0
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+          "韩国中央日报",
+          "https://www.koreajoongangdaily.com/business/samsung-narrows-gap-with-sk-hynix-in-hbm-market-in-q3-data/13020139",
           0
         ]
       ],
@@ -68,70 +25,23 @@
       "p": 0
     },
     {
-      "t": "美国白宫发布联邦网络防御备忘录",
-      "f": "白宫于美国当地时间 12 月 11 日晚发布第 19 号国家安全总统备忘录，要求联邦机构在 30 天内建立并持续维护面向互联网的系统清单，在 90 天内评估清单内系统的风险。备忘录也部署了使用 AI 加强网络防御的相关工作。",
-      "k": "联邦机构需要先梳理资产并按风险排定整改顺序。后续对关键基础设施运营商的实际影响，要看相关部门发布的实施细则与资金条件。",
+      "t": "英国公布 G20 人工智能安全议程，澳大利亚与 AI 企业会谈",
+      "f": "英国首相办公室 12 月 13 日确认，首相安迪·伯纳姆赴迈阿密参加二十国集团峰会，并把 AI 安全列为议题。澳大利亚总理办公室当天也公布了总理阿尔巴尼斯与 AI 企业会谈的发言，涉及人类对 AI 的控制、透明度及网络防御。",
+      "k": "本次公开信息明确了各方推动讨论的议题。对模型开发商，下一步值得关注的是峰会文本是否写入可核验的承诺，例如风险信息如何披露、依据什么标准评估。",
       "fs": [
         [
-          "白宫",
-          "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-          1
-        ],
-        [
-          "Federal News Network",
-          "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/?readmore=1",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "纳斯达克公布年度调整名单，CoreWeave 将被移出纳斯达克 100",
-      "f": "纳斯达克公布纳斯达克 100 指数年度调整名单，AI 云算力公司 CoreWeave 将被移出，Anthropic 将纳入，调整于 12 月 21 日美股开盘前生效。Anthropic 纳入此前已预告，本次新信息包括完整调入和调出名单。",
-      "k": "跟踪该指数的基金将按新名单调整持仓。对 CoreWeave 而言，指数资金变动和实际算力订单需要分别观察。",
-      "fs": [
-        [
-          "纳斯达克",
-          "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
+          "英国首相办公室",
+          "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami",
           1
         ],
         [
           "路透社",
-          "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+          "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/",
           0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Axios 梳理两家头部 AI 实验室的模型发布节奏",
-      "f": "Axios 于 12 月 12 日发布一项基于公开公告的统计，将 OpenAI 与 Anthropic 分别命名的模型及不同档位独立计数。在这两家公司的样本中，9 月发布最密集。",
-      "k": "对频繁切换模型版本的团队，发布快意味着回归测试和迁移更频繁。统计将同系列不同档位分开计算，适合观察上线节奏，不能据此衡量每轮升级幅度。",
-      "fs": [
-        [
-          "Axios",
-          "https://www.axios.com/2026/12/12/ai-models-pace-pinpoint",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "国际电子器件会议在旧金山进入首日议程",
-      "f": "IEEE 国际电子器件会议（IEDM）定于当地时间 12 月 12 日至 16 日举行，12 日中午起安排专题教程。大会预告的研究涉及先进晶体管和芯片堆叠等方向。",
-      "k": "这些研究关系到未来芯片的功耗、密度与封装方式。从论文走向产品，还需验证制造良率、可靠性和成本。",
-      "fs": [
-        [
-          "IEEE IEDM 议程",
-          "https://ieee-iedm.org/program/",
-          1
         ],
         [
-          "IEEE IEDM 预告",
-          "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Lead-Release-FINAL.pdf",
+          "澳大利亚总理办公室",
+          "https://www.pm.gov.au/media/remarks-miami-usa-0",
           1
         ]
       ],
@@ -139,19 +49,90 @@
       "p": 0
     },
     {
-      "t": "白宫官员披露中美元首 G20 晚宴安排，先进芯片管制仍待后续动向",
-      "f": "路透社和美联社 12 月 12 日援引美方官员报道，美国总统将于佛罗里达州 G20 峰会结束时设晚宴，中美元首预计出席。美方官员称，预计不会在晚宴上发布重大消息。",
-      "k": "对芯片厂商和海外云服务商，短期采购安排仍取决于现行许可条件。若后续有政策调整，应以正式公告或许可文件为准。",
+      "t": "OpenAI 的扩展黎曼假设手稿获得外部形式化检查",
+      "f": "OpenAI 于美国当地时间 12 月 12 日公开一批由内部模型生成的数学手稿，其中一篇声称证明了关于戴德金 ζ 函数的扩展黎曼假设，并附 Lean 形式化材料。外部研究者公布了部分形式化检查结果。12 月 13 日，The Decoder 报道了数学家对证明思路的初步评议。",
+      "k": "形式化检查可以复核已写成形式语言的命题能否由设定的公理推出。数论专家仍需审阅命题是否准确对应原问题，以及手稿论证和形式化版本的对应关系。",
       "fs": [
         [
-          "路透社",
-          "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/",
+          "OpenAI 数学手稿",
+          "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md",
+          1
+        ],
+        [
+          "滑铁卢大学研究者核验页",
+          "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+          1
+        ],
+        [
+          "The Decoder",
+          "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "软通动力与华为发布基于 MindAgent 的智能体一体机",
+      "f": "据证券时报和 IT 之家 12 月 13 日报道，软通动力与华为在 12 月 12 日的昇腾开源软件大会上发布智能体一体机。产品基于华为 MindAgent，配有技能库、业务系统连接器和企业知识检索能力。",
+      "k": "一体机把硬件与智能体平台放到同一交付范围内，可能减少企业的集成工作。实际部署仍取决于它能接入多少现有系统，以及能否按岗位控制查询和操作权限。",
+      "fs": [
+        [
+          "证券时报",
+          "https://www.stcn.com/article/detail/4378900.html",
           0
         ],
         [
-          "美联社",
-          "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58",
+          "IT之家",
+          "https://www.ithome.com/1/041/172.htm",
           0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "国盾量子发布量子计算操作系统 ez-Q OS",
+      "f": "国盾量子 12 月 13 日在合肥举行的 2026 量子科技和产业大会上发布 ez-Q OS。该系统技术源于中国科学技术大学，提供自动校准、实验测量和任务调度等功能，支持多台量子计算整机的资源调度。",
+      "k": "对实验团队，自动校准和调度可以减少重复的仪器操作。下一步需要看系统能支持多少设备型号，以及多机任务能否稳定复现。",
+      "fs": [
+        [
+          "人民网",
+          "https://ah.people.com.cn/n2/2026/1213/c227131-41777889.html",
+          0
+        ],
+        [
+          "证券时报",
+          "https://www.stcn.com/article/detail/4378952.html",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "《金融时报》报道，中美正式 AI 对话筹备遇阻",
+      "f": "《金融时报》12 月 13 日援引三名知情人士报道，拟在迈阿密 G20 峰会期间安排的中美正式 AI 对话筹备遇阻。报道援引其中两人称，美国对远程访问先进芯片的新限制是复杂因素之一。",
+      "k": "对使用跨境云算力的公司，现行许可规则仍是安排采购的依据。后续可关注双方是否公布正式对话机制或调整许可要求。",
+      "fs": [
+        [
+          "金融时报",
+          "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "LG Display 公布人形机器人专用显示方案的展示计划",
+      "f": "LG Display 于韩国当地时间 12 月 13 日宣布，将在 2027 年 1 月的 CES 展示专为人形机器人设计的 Real-Face Display。公司把它定位为机器人用于表达和互动的面部显示方案。",
+      "k": "这一部件瞄准服务机器人与人交互的场景。是否适合整机量产，还要看实物演示、功耗以及耐用性。",
+      "fs": [
+        [
+          "LG Display",
+          "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5605",
+          1
         ]
       ],
       "ks": [],
