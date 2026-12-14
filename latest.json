@@ -1,47 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 14 日 · 星期一",
-    "span": "覆盖 2026 年 12 月 13 日 07:30 至 12 月 14 日 07:30（北京时间）",
-    "updated": "北京时间 07:58 更新"
+    "date": "2026 年 12 月 15 日 · 星期二",
+    "span": "覆盖 2026 年 12 月 14 日 07:30 至 12 月 15 日 07:30（北京时间）",
+    "updated": "北京时间 07:40 更新"
   },
   "news": [
     {
-      "t": "三星缩小与 SK 海力士在高带宽内存市场的份额差距",
-      "f": "韩联社 12 月 13 日援引 Counterpoint Research 数据称，按 2026 年第三季度全球高带宽内存（HBM）收入计，SK 海力士占 44%，三星占 35%，美光占 21%。三星与 SK 海力士的差距由上年同期的 33 个百分点缩小至 9 个百分点。",
-      "k": "收入份额反映了产品组合和价格的共同变化。对 AI 加速卡厂商，采购选择能扩大多少，还要看不同供应商的 HBM4 产品能否通过客户认证并稳定交付。",
+      "t": "DeepSeek 更新 V4.1 Flash，披露英伟达与昇腾芯片联合训练",
+      "f": "DeepSeek 12 月 14 日发布 V4.1 Flash-1214，更新 Flash API 所用模型并公开权重。公司称，该模型由英伟达芯片和华为昇腾 950DT 联合训练。",
+      "k": "国产加速器参与了公开发布模型的训练，为模型团队评估混合算力集群提供了一个实例。实际采购仍要看两种芯片分别承担了多少计算量，以及同等训练规模下的耗时、成本和稳定性。",
       "fs": [
         [
-          "韩联社",
-          "https://en.yna.co.kr/view/AEN20261213001500320?section=economy-finance%2Feconomy",
-          0
-        ],
-        [
-          "韩国中央日报",
-          "https://www.koreajoongangdaily.com/business/samsung-narrows-gap-with-sk-hynix-in-hbm-market-in-q3-data/13020139",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "英国公布 G20 人工智能安全议程，澳大利亚与 AI 企业会谈",
-      "f": "英国首相办公室 12 月 13 日确认，首相安迪·伯纳姆赴迈阿密参加二十国集团峰会，并把 AI 安全列为议题。澳大利亚总理办公室当天也公布了总理阿尔巴尼斯与 AI 企业会谈的发言，涉及人类对 AI 的控制、透明度及网络防御。",
-      "k": "本次公开信息明确了各方推动讨论的议题。对模型开发商，下一步值得关注的是峰会文本是否写入可核验的承诺，例如风险信息如何披露、依据什么标准评估。",
-      "fs": [
-        [
-          "英国首相办公室",
-          "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami",
+          "DeepSeek API 更新日志",
+          "https://api-docs.deepseek.com/updates/",
           1
         ],
         [
-          "路透社",
-          "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/",
-          0
-        ],
-        [
-          "澳大利亚总理办公室",
-          "https://www.pm.gov.au/media/remarks-miami-usa-0",
+          "DeepSeek 模型卡",
+          "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
           1
         ]
       ],
@@ -49,90 +25,146 @@
       "p": 0
     },
     {
-      "t": "OpenAI 的扩展黎曼假设手稿获得外部形式化检查",
-      "f": "OpenAI 于美国当地时间 12 月 12 日公开一批由内部模型生成的数学手稿，其中一篇声称证明了关于戴德金 ζ 函数的扩展黎曼假设，并附 Lean 形式化材料。外部研究者公布了部分形式化检查结果。12 月 13 日，The Decoder 报道了数学家对证明思路的初步评议。",
-      "k": "形式化检查可以复核已写成形式语言的命题能否由设定的公理推出。数论专家仍需审阅命题是否准确对应原问题，以及手稿论证和形式化版本的对应关系。",
+      "t": "Google 推出 Gemini 智能体，升级移动端 Gemini Live",
+      "f": "Google 12 月 14 日宣布，Gemini 应用中的 Agent 标签页率先在美国、加拿大、澳大利亚和韩国推出。基于 Gemini 4 Live 的新功能也开始在 Android 和 iOS 推出，在 Gemini Live 已覆盖的市场支持 70 多种语言或方言，并可在用户结束语音会话后继续处理交办的任务。",
+      "k": "移动端用户可以在看着实物或共享屏幕时交代任务，随后离开语音界面等待结果。实际能完成的操作取决于所在地区和已连接的服务，Agent 标签页与 Live 功能的开放范围也不同。",
       "fs": [
         [
-          "OpenAI 数学手稿",
-          "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md",
+          "Google",
+          "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Cloudflare 签下逾 86 亿美元 AI 基础设施协议",
+      "f": "Cloudflare 12 月 14 日宣布与一家未具名的美国 AI 公司签订七年期协议，总额超过 86 亿美元。协议包括 79 亿美元的 CPU 算力基础设施合同和逾 7.5 亿美元的云服务承诺。",
+      "k": "这笔订单把智能体执行工作流所需的通用算力单独列了出来。签约金额跨越七年，近期收入贡献仍取决于算力交付和上线节奏。",
+      "fs": [
+        [
+          "Cloudflare",
+          "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
           1
         ],
         [
-          "滑铁卢大学研究者核验页",
-          "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+          "美国证交会披露文件",
+          "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "英国监管机构要求 Meta 暂时允许竞品 AI 智能体接入 WhatsApp",
+      "f": "英国竞争与市场管理局（CMA）12 月 14 日发布临时措施，要求 Meta 在英国允许第三方 AI 智能体按 12 月 9 日调查启动前适用的条件在 WhatsApp 上运营。监管机构仍在调查 Meta 是否违反英国竞争法。",
+      "k": "在英国运营的第三方服务因此可以暂时保留原有分发入口。长期接入条件仍取决于调查结论，其他市场的可用性需看当地规则。",
+      "fs": [
+        [
+          "英国竞争与市场管理局",
+          "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "OpenAI 开始向部分 Mac 用户推出桌面操作功能 Skydive",
+      "f": "OpenAI 12 月 14 日宣布，Skydive 开始在 macOS 版 ChatGPT 推出，可观察屏幕并在应用中点击、输入和操作。首批覆盖欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户。",
+      "k": "只能通过图形界面操作的旧软件也有机会进入自动化流程。OpenAI 公布的提速来自自测，实际使用时还需验证应用兼容性和操作出错后的恢复能力。",
+      "fs": [
+        [
+          "OpenAI",
+          "https://openai.com/index/meet-skydive/",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "甲骨文云基础设施季收入达 100 亿美元，得州 AI 园区完工",
+      "f": "甲骨文在 12 月 14 日公布的 2027 财年第二财季财报中披露，云基础设施收入达 100 亿美元，同比增长 146%。公司同时宣布，得州阿比林的吉瓦级 AI 数据中心园区已经完工，部分云容量提前交付。",
+      "k": "园区完工给客户提供了可核对的交付节点。后续能带来多少持续收入，还要看已部署算力的使用率、运营成本和回款。",
+      "fs": [
+        [
+          "甲骨文投资者关系",
+          "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
           1
         ],
         [
-          "The Decoder",
-          "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "软通动力与华为发布基于 MindAgent 的智能体一体机",
-      "f": "据证券时报和 IT 之家 12 月 13 日报道，软通动力与华为在 12 月 12 日的昇腾开源软件大会上发布智能体一体机。产品基于华为 MindAgent，配有技能库、业务系统连接器和企业知识检索能力。",
-      "k": "一体机把硬件与智能体平台放到同一交付范围内，可能减少企业的集成工作。实际部署仍取决于它能接入多少现有系统，以及能否按岗位控制查询和操作权限。",
-      "fs": [
-        [
-          "证券时报",
-          "https://www.stcn.com/article/detail/4378900.html",
-          0
-        ],
-        [
-          "IT之家",
-          "https://www.ithome.com/1/041/172.htm",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "国盾量子发布量子计算操作系统 ez-Q OS",
-      "f": "国盾量子 12 月 13 日在合肥举行的 2026 量子科技和产业大会上发布 ez-Q OS。该系统技术源于中国科学技术大学，提供自动校准、实验测量和任务调度等功能，支持多台量子计算整机的资源调度。",
-      "k": "对实验团队，自动校准和调度可以减少重复的仪器操作。下一步需要看系统能支持多少设备型号，以及多机任务能否稳定复现。",
-      "fs": [
-        [
-          "人民网",
-          "https://ah.people.com.cn/n2/2026/1213/c227131-41777889.html",
-          0
-        ],
-        [
-          "证券时报",
-          "https://www.stcn.com/article/detail/4378952.html",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "《金融时报》报道，中美正式 AI 对话筹备遇阻",
-      "f": "《金融时报》12 月 13 日援引三名知情人士报道，拟在迈阿密 G20 峰会期间安排的中美正式 AI 对话筹备遇阻。报道援引其中两人称，美国对远程访问先进芯片的新限制是复杂因素之一。",
-      "k": "对使用跨境云算力的公司，现行许可规则仍是安排采购的依据。后续可关注双方是否公布正式对话机制或调整许可要求。",
-      "fs": [
-        [
-          "金融时报",
-          "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "LG Display 公布人形机器人专用显示方案的展示计划",
-      "f": "LG Display 于韩国当地时间 12 月 13 日宣布，将在 2027 年 1 月的 CES 展示专为人形机器人设计的 Real-Face Display。公司把它定位为机器人用于表达和互动的面部显示方案。",
-      "k": "这一部件瞄准服务机器人与人交互的场景。是否适合整机量产，还要看实物演示、功耗以及耐用性。",
-      "fs": [
-        [
-          "LG Display",
-          "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5605",
+          "美国证交会披露文件",
+          "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
           1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "商汤发布 SenseNova 6.9 Flash，API 输入每百万词元 1 元",
+      "f": "商汤 12 月 14 日发布 SenseNova 6.9 Flash，提供三维及动态视觉创作等能力。官方公布的 API 价格为每百万词元输入 1 元、输出 4 元，命中缓存的输入为 0.1 元。",
+      "k": "反复使用相同参考资料的应用更容易受益于缓存价。成本评估还要把生成长度、返工次数和实际缓存命中率算进去。",
+      "fs": [
+        [
+          "商汤科技",
+          "https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+          1
+        ],
+        [
+          "科创板日报",
+          "https://api3.cls.cn/share/article/2561799?app=&os=ios&sv=861",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "G20 首场会议讨论 AI 风险，英国提出明年推动全球协议",
+      "f": "美联社报道，12 月 14 日在迈阿密举行的 G20 首场会议上，英国、芬兰等国领导人发言讨论 AI 风险。英国首相伯纳姆表示，希望各方在 2027 年曼彻斯特峰会上签署全球 AI 协议。",
+      "k": "首场会议明确了英国推动协议的时间目标。对跨国部署 AI 的企业，更直接的变化要等联合文本和各国落实措施公开。",
+      "fs": [
+        [
+          "美联社",
+          "https://apnews.com/article/16f0bec01ed72b81d1e79657cd195fb4",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "联合国独立科学小组发布 AI 与儿童权利报告",
+      "f": "联合国人工智能独立国际科学小组于 12 月 14 日发布专题报告，梳理与 AI 有关的 10 类儿童风险，并把现有证据与《儿童权利公约》所列权利对应。报告也覆盖儿童并未直接使用 AI 时受到的影响。",
+      "k": "平台和学校可用这份报告检查设计与采购中的风险。不同风险的证据成熟度有差异，后续政策和产品措施仍需分别验证效果。",
+      "fs": [
+        [
+          "联合国独立国际科学小组",
+          "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "苹果推迟 Siri Recap 与 Live Rewind 公开发布",
+      "f": "苹果 12 月 14 日向 The Verge 和 TechCrunch 确认，原计划随 27.3 软件更新提供的 Siri Recap 和 Live Rewind 暂缓公开发布，两项功能继续留在开发者及公开测试版。它们分别支持生成谈话摘要和回看刚才的语音转写。",
+      "k": "正式版用户暂时无法把这两项功能纳入日常记录流程。后续值得关注苹果如何处理录音提示、摘要保存和参与者的隐私。",
+      "fs": [
+        [
+          "The Verge",
+          "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          0
+        ],
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          0
         ]
       ],
       "ks": [],
