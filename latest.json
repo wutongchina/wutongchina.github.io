@@ -1,99 +1,28 @@
 {
   "issue": {
-    "date": "2026 年 12 月 16 日 · 星期三",
-    "span": "覆盖 2026 年 12 月 15 日 07:30 至 12 月 16 日 07:30（北京时间）",
-    "updated": "北京时间 08:23 更新"
+    "date": "2026 年 12 月 17 日 · 星期四",
+    "span": "覆盖 2026 年 12 月 16 日 07:30 至 12 月 17 日 07:30（北京时间）",
+    "updated": "北京时间 07:57 更新"
   },
   "news": [
     {
-      "t": "海光发布深算四号，工程样片已送至部分客户",
-      "f": "海光信息 12 月 15 日披露，已发布采用多芯粒架构的深度计算处理器深算四号（DCU-4G）及配套超节点设计方案。产品面向大模型训练和高并发推理，部分重点客户及生态伙伴已拿到工程样片。",
-      "k": "客户现在可以用自己的训练框架和推理负载验证芯片与整套超节点。规模供货仍取决于客户验证和软件适配进度，公司披露时尚未形成规模化销售收入。",
+      "t": "意法半导体与 AWS 达成数十亿美元数据中心激光器供应合作",
+      "f": "意法半导体 12 月 16 日宣布，与亚马逊云科技（AWS）扩大合作，达成一项为期多年的数十亿美元协议，为 AWS 数据中心的光互连供应激光器。公司同日向美国证交会提交了相关披露。",
+      "k": "这笔协议锁定的是服务器之间传输数据所需的光器件。实际能缓解多少供应压力，取决于激光器的量产进度，以及 AWS 将光互连部署到多少系统。",
       "fs": [
         [
-          "海光信息公告（新浪财经转载）",
-          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760441&stockid=688041",
+          "意法半导体",
+          "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
           1
         ],
         [
-          "IT之家",
-          "https://www.ithome.com/1/042/043.htm",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "路透社称英伟达暂停向中国供应部分获准出口的 AI 芯片",
-      "f": "路透社 12 月 15 日援引知情人士报道，英伟达已通知中国客户暂停多款产品的发货，涉及 L20 和 RTX Pro 6000D 等型号。南华早报也援引消息人士报道了这项暂停措施，持续时间仍不明确。",
-      "k": "采购影响首先落在依赖这些型号交付来扩容推理服务的团队。实际缺口要按客户订单、库存和替代硬件的部署进度判断。",
-      "fs": [
-        [
-          "路透社",
-          "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
-          0
-        ],
-        [
-          "南华早报",
-          "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国量子与半导体技术出口许可新规正式生效",
-      "f": "美国商务部工业与安全局的临时最终规则于 12 月 15 日在《联邦公报》刊登并生效，涵盖符合条件的大型氦制冷系统、低温电子设计自动化软件和背面供电相关技术等。此前披露的是规则预览。",
-      "k": "供应商现在需要按生效文本核对相关设备、软件及技术交付是否纳入许可范围。现有订单的处理取决于具体分类和规则所列的适用条件。",
-      "fs": [
-        [
-          "美国《联邦公报》",
-          "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=32",
-          1
-        ],
-        [
-          "规则全文",
-          "https://thefederalregister.org/documents/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "《纽约时报》与 Google 扩大合作，纳入 AI 内容许可",
-      "f": "纽约时报公司 12 月 15 日宣布，扩大与 Google 的现有商业合作，授权其在 AI 产品和服务中使用相关内容。双方公告披露了合作方向，未公布交易金额。",
-      "k": "对新闻出版商，商业许可提供了明确约定使用范围和回报的渠道。对读者和出版商流量的实际影响，要看产品上线后的归因、引用方式和跳转设计。",
-      "fs": [
-        [
-          "纽约时报公司公告（PublicNow 转发）",
-          "https://www.publicnow.com/view/4C1FAC6DC7CDE4680AED3BC76017CA3A78A14F61",
-          1
-        ],
-        [
-          "华盛顿邮报",
-          "https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "G20 发布《多拉尔宣言》，提出推进 AI 国际合作",
-      "f": "白宫于 12 月 15 日公布二十国集团《多拉尔宣言》，其中纳入 AI 相关表述。路透社报道，峰会第二天继续讨论 AI 治理，中美双方表达了合作意愿，会上未公布新的双边 AI 协议。",
-      "k": "声明提供了后续政策对话的依据。企业面向不同市场部署模型时，具体义务仍取决于各地采取的规则与执行措施。",
-      "fs": [
-        [
-          "白宫",
-          "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "美国证交会披露",
+          "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm",
           1
         ],
         [
           "路透社",
-          "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/",
+          "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
           0
         ]
       ],
@@ -101,18 +30,18 @@
       "p": 0
     },
     {
-      "t": "Google 发布 Lyria 4，支持按段落编辑生成音乐",
-      "f": "Google 12 月 15 日推出音乐生成模型 Lyria 4，可先规划带时间标记的歌曲结构，再生成 48 kHz 音频。用户可以针对部分段落或乐器做调整，模型已在 Flow Music 等入口提供。",
-      "k": "逐段修改有望减少局部不满意时重做整首的次数。实际节省的编曲时间取决于修改段落与原有节奏、和声的衔接效果。",
+      "t": "苹果与美光扩大内存合作，披露约 85 亿美元直接财务承诺",
+      "f": "苹果和美光 12 月 16 日宣布扩大合作，涉及约 85 亿美元的直接财务承诺，用于从美光弗吉尼亚州马纳萨斯工厂采购内存产品。双方预计，用于蜂窝调制解调器的 LPDDR5X 将从 2028 年开始生产。",
+      "k": "对苹果，这项安排提前锁定了部分低功耗内存的本土供应。对近期内存紧张的缓解有限，供货还要等工厂扩产和产品验证完成。",
       "fs": [
         [
-          "Google DeepMind",
-          "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "苹果",
+          "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
           1
         ],
         [
-          "Google Labs",
-          "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "美光投资者关系",
+          "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/",
           1
         ]
       ],
@@ -120,18 +49,94 @@
       "p": 0
     },
     {
-      "t": "阿里发布交互式视频模型 HappyOyster 1.5",
-      "f": "阿里巴巴 ATH 于 12 月 15 日发布 HappyOyster 1.5。新版允许用户在视频生成过程中通过文字指令改变角色行动或编辑场景，团队称指令到画面响应最快约一秒。",
-      "k": "交互式编辑可以让创作者在生成时试不同的情节走向。做可交互样片时，持续生成过程中能否保持空间与角色一致，比单次最快响应更重要。",
+      "t": "欧盟普通法院撤销欧委会审查英伟达收购 Run:ai 的决定",
+      "f": "欧盟普通法院 12 月 16 日裁定，意大利竞争监管机构有权请求欧盟委员会审查这笔交易，但其移送申请超过了 15 个工作日的时限，因此撤销欧委会接受移送并开展审查的决定。Run:ai 开发用于管理 GPU 算力的软件。",
+      "k": "这项裁决保留了符合条件的小型并购被移送审查的可能，也明确了移送时限的约束。收购 AI 基础设施初创公司的买方仍需核对各成员国适用的程序和起算时间。",
       "fs": [
+        [
+          "欧盟法院官方通报",
+          "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Google 发布 Gemini Live 1 和全双工语音模型",
+      "f": "Google 12 月 16 日发布 Gemini Live 1 和 Gemini Live Duplex 1。后者可同时接收音视频输入和输出语音。两款均可通过 Google AI Studio 和 Live Interactions API 试用，移动端 Gemini 应用已可使用 Gemini Live 1。",
+      "k": "对语音产品开发者，全双工模型可以减少依赖固定轮次的交互。真实环境里能否听清打断、处理背景噪声并避免误响应，仍需用实际通话验证。",
+      "fs": [
+        [
+          "Google",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "美国众议院民主党公布 AI 权利政策框架",
+      "f": "美国众议院民主党人工智能与创新经济委员会 12 月 16 日发布《AI 权利法案》政策框架。框架列出十项政策支柱，涉及先进模型安全评估、劳动者及儿童保护和数据中心影响等。",
+      "k": "这为下一届国会讨论 AI 立法列出了议题。模型开发商新增哪些义务，以及哪些系统需要接受发布前评估，要等具体立法文本和表决。",
+      "fs": [
+        [
+          "美国众议员杰弗里斯办公室",
+          "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Arm 与 Anthropic 公布智能体连接实体设备的标准合作",
+      "f": "Arm 与 Anthropic 于 12 月 16 日披露，双方正与 HHMI 杰内利亚研究园区推进模型硬件标准（MHS），目标是让智能体通过通用接口识别和操作设备。Arm 表示，AWS 正在为 Strands Agents 加入原生支持，标准仍在筹备开源。",
+      "k": "设备厂商采用共同接口后，开发者有望少写一部分专用适配代码。实际互操作性要看开源后的实现、支持设备范围和权限控制。",
+      "fs": [
+        [
+          "Arm",
+          "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+          1
+        ],
+        [
+          "Anthropic",
+          "https://www.anthropic.com/news/model-hardware-standard-arm",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "宇树科技说明 35 亿元为闲置募资现金管理额度上限",
+      "f": "宇树科技董事会 12 月 14 日审议通过阶段性现金管理安排，15 日盘后披露，拟对最高 35 亿元暂时闲置的募集资金购买期限不超过 12 个月的保本型产品。公司证券部门 16 日回应称，实际额度将随募投项目建设进度调整。",
+      "k": "披露金额是可循环使用的额度上限。判断机器人研发和产能建设的推进速度，应关注后续募投项目的实际投入与交付节点。",
+      "fs": [
+        [
+          "宇树科技公告（新浪财经转载）",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82494861&gather=1&id=12764708",
+          1
+        ],
         [
           "IT之家",
-          "https://www.ithome.com/1/042/270.htm",
+          "https://www.ithome.com/1/042/776.htm",
           0
         ],
         [
-          "凤凰网科技",
-          "https://tech.ifeng.com/c/8ysVqfsfmZU",
+          "新华财经",
+          "https://www.cnfin.com/gs-lb/detail/20261215/4509466_1.html",
           0
         ]
       ],
@@ -139,52 +144,14 @@
       "p": 0
     },
     {
-      "t": "英伟达开放 Nemotron 3.5 Decision 模型权重",
-      "f": "英伟达 12 月 15 日发布此前预告过的 Nemotron 3.5 Decision 开放权重，面向模型路由、工单分类、工具选择等范围明确的决策任务。模型资料标注支持最长 128K 词元上下文。",
-      "k": "开发者可以用小模型处理高频分类，把复杂任务交给能力更强的模型。是否省钱，要同时算上错误路由造成的重试与复核成本。",
+      "t": "亚马逊 Echo Show 16 开始发货",
+      "f": "亚马逊 12 月 16 日宣布，搭载 Alexa+ 的 Echo Show 16 开始在美国发货。该设备可用于查看家庭日历、管理购物清单和控制兼容的智能家居设备。",
+      "k": "家庭成员可以共用一个语音与触屏入口处理日常安排。使用体验取决于日历和设备能否顺利接入，以及不同成员的账号权限如何配置。",
       "fs": [
         [
-          "英伟达开发者博客",
-          "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "亚马逊",
+          "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
           1
-        ],
-        [
-          "英伟达模型卡",
-          "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Meta 开始推出 Muse 的 Windows 客户端",
-      "f": "The Verge 12 月 15 日报道，Meta 开始推出 Muse 的 Windows 应用，用户可在 Microsoft Store 下载。Meta 此前已发布 Mac 版客户端。",
-      "k": "Windows 用户增加了直接使用 Muse 的入口。企业部署前仍要分别核对桌面应用可用的权限、地区与功能范围。",
-      "fs": [
-        [
-          "The Verge",
-          "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-          0
-        ],
-        [
-          "窓の杜",
-          "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "AI 可解释性公司 Goodfire 融资 2 亿美元",
-      "f": "Goodfire 向 Semafor 确认已获得 2 亿美元新融资，投后估值为 21 亿美元。该公司研发用于理解模型内部行为的工具，并计划开展针对开源模型的研究。",
-      "k": "融资可以扩大可解释性研究的算力和人员投入。工具对使用方的价值取决于研究结论能否复现，以及能否用于查明具体模型故障。",
-      "fs": [
-        [
-          "Semafor（Yahoo Finance 转载）",
-          "https://finance.yahoo.com/technology/ai/articles/goodfire-raises-200-million-bid-170013579.html",
-          0
         ]
       ],
       "ks": [],
