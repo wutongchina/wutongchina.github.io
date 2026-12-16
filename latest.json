@@ -1,122 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 15 日 · 星期二",
-    "span": "覆盖 2026 年 12 月 14 日 07:30 至 12 月 15 日 07:30（北京时间）",
-    "updated": "北京时间 07:40 更新"
+    "date": "2026 年 12 月 16 日 · 星期三",
+    "span": "覆盖 2026 年 12 月 15 日 07:30 至 12 月 16 日 07:30（北京时间）",
+    "updated": "北京时间 08:23 更新"
   },
   "news": [
     {
-      "t": "DeepSeek 更新 V4.1 Flash，披露英伟达与昇腾芯片联合训练",
-      "f": "DeepSeek 12 月 14 日发布 V4.1 Flash-1214，更新 Flash API 所用模型并公开权重。公司称，该模型由英伟达芯片和华为昇腾 950DT 联合训练。",
-      "k": "国产加速器参与了公开发布模型的训练，为模型团队评估混合算力集群提供了一个实例。实际采购仍要看两种芯片分别承担了多少计算量，以及同等训练规模下的耗时、成本和稳定性。",
+      "t": "海光发布深算四号，工程样片已送至部分客户",
+      "f": "海光信息 12 月 15 日披露，已发布采用多芯粒架构的深度计算处理器深算四号（DCU-4G）及配套超节点设计方案。产品面向大模型训练和高并发推理，部分重点客户及生态伙伴已拿到工程样片。",
+      "k": "客户现在可以用自己的训练框架和推理负载验证芯片与整套超节点。规模供货仍取决于客户验证和软件适配进度，公司披露时尚未形成规模化销售收入。",
       "fs": [
         [
-          "DeepSeek API 更新日志",
-          "https://api-docs.deepseek.com/updates/",
+          "海光信息公告（新浪财经转载）",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760441&stockid=688041",
           1
         ],
         [
-          "DeepSeek 模型卡",
-          "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Google 推出 Gemini 智能体，升级移动端 Gemini Live",
-      "f": "Google 12 月 14 日宣布，Gemini 应用中的 Agent 标签页率先在美国、加拿大、澳大利亚和韩国推出。基于 Gemini 4 Live 的新功能也开始在 Android 和 iOS 推出，在 Gemini Live 已覆盖的市场支持 70 多种语言或方言，并可在用户结束语音会话后继续处理交办的任务。",
-      "k": "移动端用户可以在看着实物或共享屏幕时交代任务，随后离开语音界面等待结果。实际能完成的操作取决于所在地区和已连接的服务，Agent 标签页与 Live 功能的开放范围也不同。",
-      "fs": [
-        [
-          "Google",
-          "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "Cloudflare 签下逾 86 亿美元 AI 基础设施协议",
-      "f": "Cloudflare 12 月 14 日宣布与一家未具名的美国 AI 公司签订七年期协议，总额超过 86 亿美元。协议包括 79 亿美元的 CPU 算力基础设施合同和逾 7.5 亿美元的云服务承诺。",
-      "k": "这笔订单把智能体执行工作流所需的通用算力单独列了出来。签约金额跨越七年，近期收入贡献仍取决于算力交付和上线节奏。",
-      "fs": [
-        [
-          "Cloudflare",
-          "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-          1
-        ],
-        [
-          "美国证交会披露文件",
-          "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "英国监管机构要求 Meta 暂时允许竞品 AI 智能体接入 WhatsApp",
-      "f": "英国竞争与市场管理局（CMA）12 月 14 日发布临时措施，要求 Meta 在英国允许第三方 AI 智能体按 12 月 9 日调查启动前适用的条件在 WhatsApp 上运营。监管机构仍在调查 Meta 是否违反英国竞争法。",
-      "k": "在英国运营的第三方服务因此可以暂时保留原有分发入口。长期接入条件仍取决于调查结论，其他市场的可用性需看当地规则。",
-      "fs": [
-        [
-          "英国竞争与市场管理局",
-          "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "OpenAI 开始向部分 Mac 用户推出桌面操作功能 Skydive",
-      "f": "OpenAI 12 月 14 日宣布，Skydive 开始在 macOS 版 ChatGPT 推出，可观察屏幕并在应用中点击、输入和操作。首批覆盖欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户。",
-      "k": "只能通过图形界面操作的旧软件也有机会进入自动化流程。OpenAI 公布的提速来自自测，实际使用时还需验证应用兼容性和操作出错后的恢复能力。",
-      "fs": [
-        [
-          "OpenAI",
-          "https://openai.com/index/meet-skydive/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "甲骨文云基础设施季收入达 100 亿美元，得州 AI 园区完工",
-      "f": "甲骨文在 12 月 14 日公布的 2027 财年第二财季财报中披露，云基础设施收入达 100 亿美元，同比增长 146%。公司同时宣布，得州阿比林的吉瓦级 AI 数据中心园区已经完工，部分云容量提前交付。",
-      "k": "园区完工给客户提供了可核对的交付节点。后续能带来多少持续收入，还要看已部署算力的使用率、运营成本和回款。",
-      "fs": [
-        [
-          "甲骨文投资者关系",
-          "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
-          1
-        ],
-        [
-          "美国证交会披露文件",
-          "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "商汤发布 SenseNova 6.9 Flash，API 输入每百万词元 1 元",
-      "f": "商汤 12 月 14 日发布 SenseNova 6.9 Flash，提供三维及动态视觉创作等能力。官方公布的 API 价格为每百万词元输入 1 元、输出 4 元，命中缓存的输入为 0.1 元。",
-      "k": "反复使用相同参考资料的应用更容易受益于缓存价。成本评估还要把生成长度、返工次数和实际缓存命中率算进去。",
-      "fs": [
-        [
-          "商汤科技",
-          "https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
-          1
-        ],
-        [
-          "科创板日报",
-          "https://api3.cls.cn/share/article/2561799?app=&os=ios&sv=861",
+          "IT之家",
+          "https://www.ithome.com/1/042/043.htm",
           0
         ]
       ],
@@ -124,13 +25,18 @@
       "p": 0
     },
     {
-      "t": "G20 首场会议讨论 AI 风险，英国提出明年推动全球协议",
-      "f": "美联社报道，12 月 14 日在迈阿密举行的 G20 首场会议上，英国、芬兰等国领导人发言讨论 AI 风险。英国首相伯纳姆表示，希望各方在 2027 年曼彻斯特峰会上签署全球 AI 协议。",
-      "k": "首场会议明确了英国推动协议的时间目标。对跨国部署 AI 的企业，更直接的变化要等联合文本和各国落实措施公开。",
+      "t": "路透社称英伟达暂停向中国供应部分获准出口的 AI 芯片",
+      "f": "路透社 12 月 15 日援引知情人士报道，英伟达已通知中国客户暂停多款产品的发货，涉及 L20 和 RTX Pro 6000D 等型号。南华早报也援引消息人士报道了这项暂停措施，持续时间仍不明确。",
+      "k": "采购影响首先落在依赖这些型号交付来扩容推理服务的团队。实际缺口要按客户订单、库存和替代硬件的部署进度判断。",
       "fs": [
         [
-          "美联社",
-          "https://apnews.com/article/16f0bec01ed72b81d1e79657cd195fb4",
+          "路透社",
+          "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+          0
+        ],
+        [
+          "南华早报",
+          "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
           0
         ]
       ],
@@ -138,13 +44,75 @@
       "p": 0
     },
     {
-      "t": "联合国独立科学小组发布 AI 与儿童权利报告",
-      "f": "联合国人工智能独立国际科学小组于 12 月 14 日发布专题报告，梳理与 AI 有关的 10 类儿童风险，并把现有证据与《儿童权利公约》所列权利对应。报告也覆盖儿童并未直接使用 AI 时受到的影响。",
-      "k": "平台和学校可用这份报告检查设计与采购中的风险。不同风险的证据成熟度有差异，后续政策和产品措施仍需分别验证效果。",
+      "t": "美国量子与半导体技术出口许可新规正式生效",
+      "f": "美国商务部工业与安全局的临时最终规则于 12 月 15 日在《联邦公报》刊登并生效，涵盖符合条件的大型氦制冷系统、低温电子设计自动化软件和背面供电相关技术等。此前披露的是规则预览。",
+      "k": "供应商现在需要按生效文本核对相关设备、软件及技术交付是否纳入许可范围。现有订单的处理取决于具体分类和规则所列的适用条件。",
       "fs": [
         [
-          "联合国独立国际科学小组",
-          "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+          "美国《联邦公报》",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=32",
+          1
+        ],
+        [
+          "规则全文",
+          "https://thefederalregister.org/documents/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "《纽约时报》与 Google 扩大合作，纳入 AI 内容许可",
+      "f": "纽约时报公司 12 月 15 日宣布，扩大与 Google 的现有商业合作，授权其在 AI 产品和服务中使用相关内容。双方公告披露了合作方向，未公布交易金额。",
+      "k": "对新闻出版商，商业许可提供了明确约定使用范围和回报的渠道。对读者和出版商流量的实际影响，要看产品上线后的归因、引用方式和跳转设计。",
+      "fs": [
+        [
+          "纽约时报公司公告（PublicNow 转发）",
+          "https://www.publicnow.com/view/4C1FAC6DC7CDE4680AED3BC76017CA3A78A14F61",
+          1
+        ],
+        [
+          "华盛顿邮报",
+          "https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "G20 发布《多拉尔宣言》，提出推进 AI 国际合作",
+      "f": "白宫于 12 月 15 日公布二十国集团《多拉尔宣言》，其中纳入 AI 相关表述。路透社报道，峰会第二天继续讨论 AI 治理，中美双方表达了合作意愿，会上未公布新的双边 AI 协议。",
+      "k": "声明提供了后续政策对话的依据。企业面向不同市场部署模型时，具体义务仍取决于各地采取的规则与执行措施。",
+      "fs": [
+        [
+          "白宫",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Google 发布 Lyria 4，支持按段落编辑生成音乐",
+      "f": "Google 12 月 15 日推出音乐生成模型 Lyria 4，可先规划带时间标记的歌曲结构，再生成 48 kHz 音频。用户可以针对部分段落或乐器做调整，模型已在 Flow Music 等入口提供。",
+      "k": "逐段修改有望减少局部不满意时重做整首的次数。实际节省的编曲时间取决于修改段落与原有节奏、和声的衔接效果。",
+      "fs": [
+        [
+          "Google DeepMind",
+          "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          1
+        ],
+        [
+          "Google Labs",
+          "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
           1
         ]
       ],
@@ -152,18 +120,70 @@
       "p": 0
     },
     {
-      "t": "苹果推迟 Siri Recap 与 Live Rewind 公开发布",
-      "f": "苹果 12 月 14 日向 The Verge 和 TechCrunch 确认，原计划随 27.3 软件更新提供的 Siri Recap 和 Live Rewind 暂缓公开发布，两项功能继续留在开发者及公开测试版。它们分别支持生成谈话摘要和回看刚才的语音转写。",
-      "k": "正式版用户暂时无法把这两项功能纳入日常记录流程。后续值得关注苹果如何处理录音提示、摘要保存和参与者的隐私。",
+      "t": "阿里发布交互式视频模型 HappyOyster 1.5",
+      "f": "阿里巴巴 ATH 于 12 月 15 日发布 HappyOyster 1.5。新版允许用户在视频生成过程中通过文字指令改变角色行动或编辑场景，团队称指令到画面响应最快约一秒。",
+      "k": "交互式编辑可以让创作者在生成时试不同的情节走向。做可交互样片时，持续生成过程中能否保持空间与角色一致，比单次最快响应更重要。",
+      "fs": [
+        [
+          "IT之家",
+          "https://www.ithome.com/1/042/270.htm",
+          0
+        ],
+        [
+          "凤凰网科技",
+          "https://tech.ifeng.com/c/8ysVqfsfmZU",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "英伟达开放 Nemotron 3.5 Decision 模型权重",
+      "f": "英伟达 12 月 15 日发布此前预告过的 Nemotron 3.5 Decision 开放权重，面向模型路由、工单分类、工具选择等范围明确的决策任务。模型资料标注支持最长 128K 词元上下文。",
+      "k": "开发者可以用小模型处理高频分类，把复杂任务交给能力更强的模型。是否省钱，要同时算上错误路由造成的重试与复核成本。",
+      "fs": [
+        [
+          "英伟达开发者博客",
+          "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          1
+        ],
+        [
+          "英伟达模型卡",
+          "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Meta 开始推出 Muse 的 Windows 客户端",
+      "f": "The Verge 12 月 15 日报道，Meta 开始推出 Muse 的 Windows 应用，用户可在 Microsoft Store 下载。Meta 此前已发布 Mac 版客户端。",
+      "k": "Windows 用户增加了直接使用 Muse 的入口。企业部署前仍要分别核对桌面应用可用的权限、地区与功能范围。",
       "fs": [
         [
           "The Verge",
-          "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "https://www.theverge.com/games/1056824/meta-muse-windows-app",
           0
         ],
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "窓の杜",
+          "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "AI 可解释性公司 Goodfire 融资 2 亿美元",
+      "f": "Goodfire 向 Semafor 确认已获得 2 亿美元新融资，投后估值为 21 亿美元。该公司研发用于理解模型内部行为的工具，并计划开展针对开源模型的研究。",
+      "k": "融资可以扩大可解释性研究的算力和人员投入。工具对使用方的价值取决于研究结论能否复现，以及能否用于查明具体模型故障。",
+      "fs": [
+        [
+          "Semafor（Yahoo Finance 转载）",
+          "https://finance.yahoo.com/technology/ai/articles/goodfire-raises-200-million-bid-170013579.html",
           0
         ]
       ],
