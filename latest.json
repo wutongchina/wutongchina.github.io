@@ -1,28 +1,23 @@
 {
   "issue": {
-    "date": "2026 年 12 月 17 日 · 星期四",
-    "span": "覆盖 2026 年 12 月 16 日 07:30 至 12 月 17 日 07:30（北京时间）",
-    "updated": "北京时间 07:57 更新"
+    "date": "2026 年 12 月 18 日 · 星期五",
+    "span": "覆盖 2026 年 12 月 17 日 07:30 至 12 月 18 日 07:30（北京时间）",
+    "updated": "北京时间 08:27 更新"
   },
   "news": [
     {
-      "t": "意法半导体与 AWS 达成数十亿美元数据中心激光器供应合作",
-      "f": "意法半导体 12 月 16 日宣布，与亚马逊云科技（AWS）扩大合作，达成一项为期多年的数十亿美元协议，为 AWS 数据中心的光互连供应激光器。公司同日向美国证交会提交了相关披露。",
-      "k": "这笔协议锁定的是服务器之间传输数据所需的光器件。实际能缓解多少供应压力，取决于激光器的量产进度，以及 AWS 将光互连部署到多少系统。",
+      "t": "Mistral 发布两款低成本开放权重模型 Mistral 5 Nano 与 Flash",
+      "f": "12 月 17 日，法国 AI 公司 Mistral 发布与英伟达合作开发的 Mistral 5 Nano 和 Flash 预览版，总参数量分别为 950 亿和 4220 亿，激活参数量分别为 70 亿和 240 亿。Flash 的 API 每百万输入、输出 token 分别收费 0.21 和 0.60 美元，Nano 为其一半。模型权重采用带商业使用条件的许可证。",
+      "k": "低激活参数和低价 API 有利于高频智能体任务及企业私有部署。实际使用成本还取决于硬件、上下文长度和任务成功率，商业部署也需要审查授权条款。",
       "fs": [
         [
-          "意法半导体",
-          "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+          "Mistral",
+          "https://mistral.ai/news/mistral-5/",
           1
         ],
         [
-          "美国证交会披露",
-          "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm",
-          1
-        ],
-        [
-          "路透社",
-          "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+          "WIRED",
+          "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china",
           0
         ]
       ],
@@ -30,37 +25,18 @@
       "p": 0
     },
     {
-      "t": "苹果与美光扩大内存合作，披露约 85 亿美元直接财务承诺",
-      "f": "苹果和美光 12 月 16 日宣布扩大合作，涉及约 85 亿美元的直接财务承诺，用于从美光弗吉尼亚州马纳萨斯工厂采购内存产品。双方预计，用于蜂窝调制解调器的 LPDDR5X 将从 2028 年开始生产。",
-      "k": "对苹果，这项安排提前锁定了部分低功耗内存的本土供应。对近期内存紧张的缓解有限，供货还要等工厂扩产和产品验证完成。",
+      "t": "美光季度营收达 636.1 亿美元，预计下一季度继续增长",
+      "f": "美光于美国当地 12 月 17 日公布截至 12 月 3 日的 2027 财年第一季度业绩，营收 636.1 亿美元，上年同期为 136.4 亿美元，GAAP 净利润为 472.1 亿美元。公司预计第二季度营收约 680 亿美元，上下浮动 15 亿美元。",
+      "k": "AI 数据中心需求推动存储业务收入及利润大幅增长，内存已经成为 AI 基础设施的重要成本项。下一步需观察新增产能、客户采购节奏和出口限制对订单的影响。",
       "fs": [
         [
-          "苹果",
-          "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-          1
-        ],
-        [
-          "美光投资者关系",
-          "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "欧盟普通法院撤销欧委会审查英伟达收购 Run:ai 的决定",
-      "f": "欧盟普通法院 12 月 16 日裁定，意大利竞争监管机构有权请求欧盟委员会审查这笔交易，但其移送申请超过了 15 个工作日的时限，因此撤销欧委会接受移送并开展审查的决定。Run:ai 开发用于管理 GPU 算力的软件。",
-      "k": "这项裁决保留了符合条件的小型并购被移送审查的可能，也明确了移送时限的约束。收购 AI 基础设施初创公司的买方仍需核对各成员国适用的程序和起算时间。",
-      "fs": [
-        [
-          "欧盟法院官方通报",
-          "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+          "美光财报",
+          "https://micron.gcs-web.com/node/51311/pdf",
           1
         ],
         [
           "路透社",
-          "https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/",
+          "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
           0
         ]
       ],
@@ -68,32 +44,13 @@
       "p": 0
     },
     {
-      "t": "Google 发布 Gemini Live 1 和全双工语音模型",
-      "f": "Google 12 月 16 日发布 Gemini Live 1 和 Gemini Live Duplex 1。后者可同时接收音视频输入和输出语音。两款均可通过 Google AI Studio 和 Live Interactions API 试用，移动端 Gemini 应用已可使用 Gemini Live 1。",
-      "k": "对语音产品开发者，全双工模型可以减少依赖固定轮次的交互。真实环境里能否听清打断、处理背景噪声并避免误响应，仍需用实际通话验证。",
+      "t": "美国商务部长称拟推出芯片位置验证规定",
+      "f": "12 月 17 日，美国商务部长卢特尼克在参议院银行委员会听证会上表示，其部门正在起草要求芯片制造商加入位置验证软件的规则，并称芯片流入中国后应被停用，预计未来数周公布相关规则。路透社报道，相关立法的通过时间仍不明确。",
+      "k": "如果规则正式落地，芯片交付后的位置验证能力可能成为出口合规的重要环节，跨境云服务和转售渠道也会受到影响。具体适用芯片、技术实现及执行机制仍须等待正式文本。",
       "fs": [
-        [
-          "Google",
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          1
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "美国众议院民主党公布 AI 权利政策框架",
-      "f": "美国众议院民主党人工智能与创新经济委员会 12 月 16 日发布《AI 权利法案》政策框架。框架列出十项政策支柱，涉及先进模型安全评估、劳动者及儿童保护和数据中心影响等。",
-      "k": "这为下一届国会讨论 AI 立法列出了议题。模型开发商新增哪些义务，以及哪些系统需要接受发布前评估，要等具体立法文本和表决。",
-      "fs": [
-        [
-          "美国众议员杰弗里斯办公室",
-          "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
-          1
-        ],
         [
           "路透社",
-          "https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/",
+          "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
           0
         ]
       ],
@@ -101,18 +58,56 @@
       "p": 0
     },
     {
-      "t": "Arm 与 Anthropic 公布智能体连接实体设备的标准合作",
-      "f": "Arm 与 Anthropic 于 12 月 16 日披露，双方正与 HHMI 杰内利亚研究园区推进模型硬件标准（MHS），目标是让智能体通过通用接口识别和操作设备。Arm 表示，AWS 正在为 Strands Agents 加入原生支持，标准仍在筹备开源。",
-      "k": "设备厂商采用共同接口后，开发者有望少写一部分专用适配代码。实际互操作性要看开源后的实现、支持设备范围和权限控制。",
+      "t": "Anthropic 开放数百项生物学研究假设，提供最高 1 亿美元资助",
+      "f": "12 月 17 日，Anthropic 推出 Claude Conjectures，公开由 Claude 智能体分析公共基因组数据后筛选出的数百项待验证假设，并计划提供最高 1 亿美元研究资助。入选项目可获得初始 12 万美元现金及 10 万美元 Claude 使用额度。",
+      "k": "智能体有望帮助研究人员扩大文献和数据筛选范围，实验资助则将部分计算发现推进到实际验证环节。假设仍可能被证伪，后续应关注可重复实验结果及独立研究团队发表的成果。",
       "fs": [
-        [
-          "Arm",
-          "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
-          1
-        ],
         [
           "Anthropic",
-          "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "https://www.anthropic.com/conjectures",
+          1
+        ],
+        [
+          "路透社",
+          "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "腾讯混元图像 3.5 上线，2K API 输出定价 0.20 元每张",
+      "f": "12 月 17 日，腾讯发布 Hy Image 3.5，支持最多 5 张参考图、最高 2K 分辨率和基于上下文的连续编辑，新增透明图像、组图生成与视觉指代能力。据智通财经报道，腾讯云 API 对 2K 输出图像收费 0.20 元每张，模型已接入元宝、WorkBuddy 等应用。",
+      "k": "连续编辑与组图输出可减少电商物料和设计项目中重复生成的工作。能否降低实际交付成本，仍取决于素材一致性、编辑成功率和返工次数。",
+      "fs": [
+        [
+          "证券时报",
+          "https://www.stcn.com/article/detail/4384827.html",
+          0
+        ],
+        [
+          "智通财经",
+          "https://cn.investing.com/news/stock-market-news/article-3718346",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "Meta 向开发者开放 Muse Realtime Voice 语音模型",
+      "f": "12 月 17 日，Meta 宣布 Muse Realtime Voice 可通过 Meta Model API 调用，支持 11 种语言和超过 200 种声音，可将复杂任务异步委托给 Muse 或开发者自己的智能体。语音会话费用为每分钟 0.02 美元，委托推理的 token 另行计费。",
+      "k": "语音接口与后台任务执行可以并行，这有利于客服、语音助手等场景减少等待时间。开发者仍需评估长连接时长及后台推理的完整成本。",
+      "fs": [
+        [
+          "Meta AI 研究",
+          "https://research.meta.ai/blog/muse-realtime-voice",
+          1
+        ],
+        [
+          "Meta 开发者公告",
+          "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice?project_id=1775916636764246",
           1
         ]
       ],
@@ -120,38 +115,71 @@
       "p": 0
     },
     {
-      "t": "宇树科技说明 35 亿元为闲置募资现金管理额度上限",
-      "f": "宇树科技董事会 12 月 14 日审议通过阶段性现金管理安排，15 日盘后披露，拟对最高 35 亿元暂时闲置的募集资金购买期限不超过 12 个月的保本型产品。公司证券部门 16 日回应称，实际额度将随募投项目建设进度调整。",
-      "k": "披露金额是可循环使用的额度上限。判断机器人研发和产能建设的推进速度，应关注后续募投项目的实际投入与交付节点。",
+      "t": "Claude 桌面端推出跨应用语音输入，手机端加入实时翻译",
+      "f": "12 月 17 日，Anthropic 发布 Quick Write 测试版，支持在 Mac、Windows 和 Linux 的多数应用中按快捷键口述、润色或修改文字。移动端实时翻译也进入测试阶段，向 Pro、Max 和 Ultra 用户开放。",
+      "k": "语音输入将 Claude 的使用范围延伸到日常办公软件，减少切换应用的操作成本。桌面工具暂不支持终端和密码输入框，实时翻译的准确性也需结合实际使用验证。",
       "fs": [
         [
-          "宇树科技公告（新浪财经转载）",
-          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82494861&gather=1&id=12764708",
+          "Claude 官方公告",
+          "https://claude.com/resources/articles/talk-instead-of-type",
           1
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "上海公开 2026—2028 年人工智能消费行动方案",
+      "f": "上海市商务委等八部门于 12 月 11 日印发、12 月 17 日公开《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》，部署 18 项措施，涉及消费级机器人、智能终端、教育养老及电商智能体，并提出推动订单、库存和支付流程跨平台协同。",
+      "k": "政策将 AI 应用扩展至零售、服务和实体消费场景。企业能获得多少实际支持，需要观察专项资金细则及示范项目的落地情况。",
+      "fs": [
+        [
+          "上海市商务委员会",
+          "https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html",
+          1
+        ],
+        [
+          "21世纪经济报道",
+          "https://m.21jingji.com/article/20261217/herald/8e6d7c2b02ae3f3d157870cbc19afd64.html",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "AI 数据供应商 Mercor 确认本年度第二次网络攻击",
+      "f": "12 月 17 日，Mercor 首席执行官证实公司遭遇网络攻击，部分客户项目临时暂停，预计多数暂停项目最快本周恢复。据福布斯报道，攻击发生在 11 月下旬，Anthropic 曾暂停与其合作。公司尚未披露受影响数据的具体范围。",
+      "k": "外部数据供应商的安全问题会影响模型训练、评估及项目进度。客户是否恢复合作，取决于安全审查和受影响数据范围的确认。",
+      "fs": [
+        [
+          "路透社",
+          "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
+          0
+        ],
+        [
+          "福布斯",
+          "https://tollbit.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
+          0
+        ]
+      ],
+      "ks": [],
+      "p": 0
+    },
+    {
+      "t": "赛力斯首款消费级四足机器人 Brio 公开亮相",
+      "f": "12 月 17 日，赛力斯旗下 AIROB 在火山引擎 FORCE 大会上首次公开展示消费级四足机器人 Brio，采用轮足设计，搭载豆包模型，结合端侧运动控制与云端推理完成交互和任务。具体配置及上市时间尚未公开。",
+      "k": "汽车企业正在将运动控制、感知和人机交互经验延伸到家庭机器人。实际消费需求还要通过售价、续航、安全及长期使用体验来检验。",
+      "fs": [
+        [
+          "每日经济新闻",
+          "https://www.nbd.com.cn/articles/2026-12-17/4681049.html",
+          0
         ],
         [
           "IT之家",
-          "https://www.ithome.com/1/042/776.htm",
+          "https://www.ithome.com/1/043/534.htm",
           0
-        ],
-        [
-          "新华财经",
-          "https://www.cnfin.com/gs-lb/detail/20261215/4509466_1.html",
-          0
-        ]
-      ],
-      "ks": [],
-      "p": 0
-    },
-    {
-      "t": "亚马逊 Echo Show 16 开始发货",
-      "f": "亚马逊 12 月 16 日宣布，搭载 Alexa+ 的 Echo Show 16 开始在美国发货。该设备可用于查看家庭日历、管理购物清单和控制兼容的智能家居设备。",
-      "k": "家庭成员可以共用一个语音与触屏入口处理日常安排。使用体验取决于日历和设备能否顺利接入，以及不同成员的账号权限如何配置。",
-      "fs": [
-        [
-          "亚马逊",
-          "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
-          1
         ]
       ],
       "ks": [],
